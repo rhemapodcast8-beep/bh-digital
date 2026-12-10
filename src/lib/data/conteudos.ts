@@ -1,6 +1,6 @@
 import { ConteudoItem } from '@/types';
 
-export const MOCK_CONTEUDOS: ConteudoItem[] = [
+const CONTEUDOS_SOURCE: ConteudoItem[] = [
   {
     "id": "cont_o_misterio_do_u_1",
     "categoria": "Curiosidades Bíblicas",
@@ -4102,33 +4102,37 @@ export const MOCK_CONTEUDOS: ConteudoItem[] = [
     "titulo": "Deixando um legado espiritual",
     "slug": "deixando-um-legado-espiritual",
     "imagem": "/images/conteudos/deixando-um-legado-espiritual.jpg",
-    "resumo": "Um estudo aprofundado sobre Deixando um legado espiritual, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "A memória da fé de Loide e Eunice e a formação de Timóteo, conforme 2 Timóteo.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "4 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Deixando um legado espiritual\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "2 Timóteo 1:3–7; 2 Timóteo 3:14–17",
+    "introducao": "Em 2 Timóteo 1:5, o autor recorda a fé sincera que havia primeiro em Loide, avó de Timóteo, e em Eunice, sua mãe. Em 2 Timóteo 3:14–17, diz que Timóteo conhecia desde a infância as sagradas Escrituras. O relato oferece um exemplo de transmissão e formação da fé, mas não promete que toda criança seguirá a mesma trajetória da família.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Deixando um legado espiritual\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "A lembrança da família — 2 Timóteo 1:3–5",
+        "conteudo": "O autor menciona as orações por Timóteo e recorda sua fé sincera, presente antes em Loide e Eunice. A passagem identifica essas mulheres pelo nome e reconhece seu papel na história de Timóteo, sem descrever todos os detalhes de como o ensinaram."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Deixando um legado espiritual\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Aprender desde a infância — 2 Timóteo 3:14–15",
+        "conteudo": "A carta encoraja Timóteo a permanecer no que aprendeu e lembra que conhece as sagradas letras desde a infância. O texto relaciona essa formação às Escrituras, que podem torná-lo sábio para a salvação pela fé em Cristo."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Formação e responsabilidade — 2 Timóteo 3:16–17",
+        "conteudo": "A carta afirma a utilidade das Escrituras para ensinar, repreender, corrigir e educar na justiça, a fim de preparar a pessoa de Deus para boas obras. A passagem liga formação a uma vida preparada para agir, não apenas a uma tradição familiar nominal."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Deixando um legado espiritual\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Compartilhe histórias e leituras que sejam importantes para sua família, deixando espaço para perguntas e respostas próprias. A passagem encoraja a formação, mas não autoriza controlar a consciência de outra pessoa nem garante um resultado idêntico ao de Timóteo.",
+    "conclusao": "2 Timóteo recorda a fé de Loide e Eunice e a formação de Timóteo nas Escrituras desde a infância. É um exemplo particular de legado espiritual, não uma garantia de que a fé será transmitida automaticamente.",
     "relacionados": [
       "cont_o_papel_dos_pai_113",
       "cont_honrando_pai_e__114",
       "cont_o_perdao_no_lar_115"
+    ],
+    "referenciasBiblicas": [
+      "2 Timóteo 1:3–7",
+      "2 Timóteo 3:14–17"
     ]
   },
   {
@@ -4487,33 +4491,36 @@ export const MOCK_CONTEUDOS: ConteudoItem[] = [
     "titulo": "A Grande Comissão hoje",
     "slug": "a-grande-comissao-hoje",
     "imagem": "/images/conteudos/a-grande-comissao-hoje.svg",
-    "resumo": "Um estudo aprofundado sobre A Grande Comissão hoje, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "O envio dos discípulos em Mateus 28:16–20: autoridade, fazer discípulos, batizar, ensinar e a promessa de Jesus.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "11 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"A Grande Comissão hoje\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Mateus 28:16–20",
+    "introducao": "Mateus 28:16–20 encerra o Evangelho com Jesus encontrando os onze discípulos na Galileia e confiando-lhes uma missão. A passagem reúne a autoridade de Jesus, o chamado a fazer discípulos de todas as nações, o batismo, o ensino e a promessa de sua presença. “Hoje” é uma aplicação para comunidades cristãs atuais; a cena original pertence ao relato de Mateus.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"A Grande Comissão hoje\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "O encontro e a autoridade — Mateus 28:16–18",
+        "conteudo": "Os onze vão para a Galileia, adoram Jesus e alguns duvidam. Jesus então declara que toda autoridade lhe foi dada no céu e na terra. O texto não esconde a resposta mista do grupo: adoração e dúvida aparecem na mesma cena."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"A Grande Comissão hoje\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Fazer discípulos — Mateus 28:19–20a",
+        "conteudo": "Jesus manda fazer discípulos de todas as nações, batizando em nome do Pai, do Filho e do Espírito Santo e ensinando a guardar tudo o que ordenou. A missão inclui formação e prática, não apenas persuadir alguém a tomar uma decisão momentânea."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "A promessa de presença — Mateus 28:20b",
+        "conteudo": "Jesus promete estar com os discípulos todos os dias até o fim dos tempos. A promessa encerra o envio e o sustenta. O texto não especifica um único método, formato de organização ou resultado numérico para as comunidades atuais."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"A Grande Comissão hoje\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Uma comunidade pode traduzir o ensino em relações de acompanhamento, ensino bíblico e serviço respeitoso. Apresente essas atividades como aplicações atuais, não como um método detalhado prescrito pela passagem.",
+    "conclusao": "Mateus 28:16–20 apresenta a missão como fazer discípulos entre todas as nações, batizar e ensinar sob a autoridade de Jesus e com a promessa de sua presença. A aplicação atual deve permanecer ligada a esses elementos.",
     "relacionados": [
       "cont_o_poder_do_test_130",
       "cont_o_que_e_discipu_131",
       "cont_evangelismo_rel_132"
+    ],
+    "referenciasBiblicas": [
+      "Mateus 28:16–20"
     ]
   },
   {
@@ -4522,33 +4529,36 @@ export const MOCK_CONTEUDOS: ConteudoItem[] = [
     "titulo": "O poder do testemunho",
     "slug": "o-poder-do-testemunho",
     "imagem": "/images/conteudos/o-poder-do-testemunho.jpg",
-    "resumo": "Um estudo aprofundado sobre O poder do testemunho, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Como o homem curado em João 9 relata o que sabe e responde às perguntas sobre Jesus.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "4 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"O poder do testemunho\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "João 9:1–38",
+    "introducao": "João 9:1–38 narra a cura de um homem cego de nascença e as perguntas que surgem depois. O homem relata o que aconteceu e, ao longo do capítulo, responde a interrogadores com o conhecimento que tem. O relato mostra um testemunho situado; não é um roteiro de debate nem uma promessa de que toda experiência pessoal convencerá outras pessoas.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"O poder do testemunho\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "O acontecimento — João 9:1–12",
+        "conteudo": "Jesus encontra um homem cego de nascença, faz lodo, aplica-o aos olhos e manda que se lave no tanque de Siloé. O homem volta vendo. Quando os vizinhos perguntam o que ocorreu, ele conta o que Jesus fez e diz que o homem se chama Jesus."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"O poder do testemunho\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "As perguntas e respostas — João 9:13–27",
+        "conteudo": "O capítulo relata interrogatórios por fariseus, divergência sobre o sábado e a convocação dos pais do homem. Diante das perguntas repetidas, o homem distingue o que sabe do que não sabe: afirma que era cego e agora vê. O texto constrói a cena por meio desse confronto."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "A conclusão do encontro — João 9:28–38",
+        "conteudo": "O homem questiona os interrogadores, é expulso e depois encontra Jesus. A conversa final leva ao reconhecimento de Jesus como Filho de Deus. Esse desfecho pertence ao relato de João e não deve ser convertido em garantia de que todo testemunho terá o mesmo resultado social."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"O poder do testemunho\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Ao contar uma experiência, descreva com honestidade o que aconteceu e diferencie observação de interpretação. Respeite perguntas e limites de quem ouve; o capítulo não exige que alguém invente certeza sobre o que não sabe.",
+    "conclusao": "João 9 apresenta o testemunho de um homem sobre uma cura e sua compreensão progressiva de Jesus. A narrativa valoriza dizer a verdade sobre a própria experiência, sem prometer que toda conversa terminará do mesmo modo.",
     "relacionados": [
       "cont_a_grande_comiss_129",
       "cont_o_que_e_discipu_131",
       "cont_evangelismo_rel_132"
+    ],
+    "referenciasBiblicas": [
+      "João 9:1–38"
     ]
   },
   {
@@ -4694,36 +4704,39 @@ export const MOCK_CONTEUDOS: ConteudoItem[] = [
   {
     "id": "cont_compaixao_pelas_135",
     "categoria": "Evangelismo",
-    "titulo": "Compaixão pelas almas",
+    "titulo": "A compaixão de Jesus pelas multidões",
     "slug": "compaixao-pelas-almas",
     "imagem": "/images/conteudos/compaixao-pelas-almas.svg",
-    "resumo": "Um estudo aprofundado sobre Compaixão pelas almas, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "A compaixão de Jesus, o ensino e a imagem da colheita em Mateus 9:35–38.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "5 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Compaixão pelas almas\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Mateus 9:35–38",
+    "introducao": "Mateus 9:35–38 resume Jesus percorrendo cidades e aldeias, ensinando, anunciando o evangelho do Reino e curando. Ao ver as multidões, ele se compadece porque estão aflitas e desamparadas, como ovelhas sem pastor. A passagem liga compaixão a ensino, cuidado e oração por trabalhadores para a colheita.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Compaixão pelas almas\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "A atuação de Jesus — Mateus 9:35",
+        "conteudo": "Jesus percorre cidades e aldeias, ensina nas sinagogas, anuncia o evangelho do Reino e cura enfermidades. O versículo resume ações do ministério de Jesus; não prescreve que todo indivíduo ou organização reproduza cada função da mesma maneira."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Compaixão pelas almas\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "A multidão e a compaixão — Mateus 9:36",
+        "conteudo": "Ao ver as pessoas, Jesus se compadece e o texto descreve sua condição com a imagem de ovelhas sem pastor. A passagem dirige o olhar para a vulnerabilidade da multidão, não para classificá-la como alvo impessoal de uma campanha."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Colheita e oração — Mateus 9:37–38",
+        "conteudo": "Jesus compara a multidão a uma grande colheita e diz que os trabalhadores são poucos. Em seguida, manda pedir ao Senhor da colheita que envie trabalhadores. A resposta explícita à necessidade apresentada é compaixão e oração por pessoas que sirvam."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Compaixão pelas almas\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Ao planejar uma ação cristã, comece ouvindo as necessidades que as pessoas expressam e ofereça ajuda respeitosa, sem reduzir ninguém a uma meta de conversão. A imagem da passagem desemboca em oração por trabalhadores.",
+    "conclusao": "Mateus 9:35–38 une o ministério de Jesus, sua compaixão pelas multidões e a oração por trabalhadores. A missão cristã deve conservar a dignidade das pessoas descritas no texto.",
     "relacionados": [
       "cont_a_grande_comiss_129",
       "cont_o_poder_do_test_130",
       "cont_o_que_e_discipu_131"
+    ],
+    "referenciasBiblicas": [
+      "Mateus 9:35–38"
     ]
   },
   {
@@ -6442,3 +6455,12 @@ export const MOCK_CONTEUDOS: ConteudoItem[] = [
     ]
   }
 ];
+
+const CONSOLIDATED_ARTICLE_SLUGS = new Set([
+  'identidade-em-cristo',
+  'o-tempo-de-deus-e-perfeito',
+]);
+
+export const MOCK_CONTEUDOS: ConteudoItem[] = CONTEUDOS_SOURCE.filter(
+  (item) => !CONSOLIDATED_ARTICLE_SLUGS.has(item.slug),
+);

@@ -1,15 +1,26 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Sparkles, ChevronRight } from 'lucide-react';
-import { MOCK_DEVOCIONAIS } from '@/lib/data/devocionais';
+import {
+  getCanonicalDevotional,
+  getCanonicalDevotionalSlug,
+  MOCK_DEVOCIONAIS,
+  MOCK_DEVOCIONAIS_CANONICOS,
+} from '@/lib/data/devocionais';
 import { Pagination } from '@/components/ui/Pagination';
 import { PremiumPageBackground } from '@/components/ui/PremiumPageBackground';
 import { PageHero } from '@/components/ui/PageHero';
 import { AnimatedSection } from '@/components/ui/AnimatedSection';
+import { isEditoriallyApproved } from '@/lib/content-indexing';
 
 export const metadata: Metadata = {
   title: 'Devocionais',
   description: 'Mensagens curtas diárias para reflexão e renovação espiritual baseadas nas Sagradas Escrituras.',
+  robots: MOCK_DEVOCIONAIS_CANONICOS.length > 0 && MOCK_DEVOCIONAIS_CANONICOS.every((devocional) =>
+    isEditoriallyApproved(`/devocionais/${getCanonicalDevotionalSlug(devocional.slug)}`),
+  )
+    ? { index: true, follow: true }
+    : { index: false, follow: true },
 };
 
 function formatDatePtBR(dateString: string) {
@@ -38,7 +49,10 @@ export default async function DevocionalPage({
   if (todayIndex === -1) todayIndex = 0;
 
   const destaque = MOCK_DEVOCIONAIS[todayIndex];
-  const todosAnteriores = MOCK_DEVOCIONAIS.slice(0, todayIndex).reverse();
+  const destaqueCanonico = getCanonicalDevotional(destaque.slug);
+  const todosAnteriores = MOCK_DEVOCIONAIS_CANONICOS
+    .filter((devocional) => devocional.data < todayStr && devocional.slug !== destaqueCanonico?.slug)
+    .reverse();
   const totalItems = todosAnteriores.length;
   const totalPages = Math.ceil(totalItems / ITEMS_PER_PAGE);
   const startIndex = (currentPage - 1) * ITEMS_PER_PAGE;
@@ -64,7 +78,7 @@ export default async function DevocionalPage({
         {currentPage === 1 && destaque && (
           <AnimatedSection delay={80}>
             <Link
-              href={`/devocionais/${destaque.slug}`}
+              href={`/devocionais/${getCanonicalDevotionalSlug(destaque.slug)}`}
               className="block rounded-3xl overflow-hidden group transition-all premium-card"
               style={{
                 background: 'linear-gradient(135deg, rgba(12,24,51,0.95) 0%, rgba(9,18,38,0.95) 50%, rgba(7,13,28,0.95) 100%)',
@@ -129,7 +143,7 @@ export default async function DevocionalPage({
               {anteriores.map((dev, idx) => (
                 <AnimatedSection key={dev.id} delay={140 + idx * 35} as="article">
                   <Link
-                    href={`/devocionais/${dev.slug}`}
+                    href={`/devocionais/${getCanonicalDevotionalSlug(dev.slug)}`}
                     className="group rounded-2xl overflow-hidden flex flex-col h-full premium-card"
                   >
                     <div className="relative h-40 w-full overflow-hidden">

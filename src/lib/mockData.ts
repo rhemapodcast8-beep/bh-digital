@@ -19,8 +19,34 @@ export { MOCK_LICOES_JOVENS } from './mockLicoesJovens';
 import { MOCK_ESTUDOS_COMPLETOS } from './data/estudos';
 import { MOCK_ESTUDOS_GERADOS } from './data/estudos_gerados';
 import { MOCK_ESBOCOS_GERADOS } from './data/esbocos_gerados';
-export const MOCK_ESTUDOS = [...MOCK_ESTUDOS_COMPLETOS, ...MOCK_ESTUDOS_GERADOS, ...MOCK_ESBOCOS_GERADOS];
-export { MOCK_DEVOCIONAIS } from './data/devocionais';
+const slugifyStudyCategory = (category: string) => category.toLowerCase()
+  .normalize('NFD')
+  .replace(/[\u0300-\u036f]/g, '')
+  .replace(/[^a-z0-9]+/g, '-')
+  .replace(/(^-|-$)+/g, '');
+
+const studyRoutes = new Set<string>();
+export const MOCK_ESTUDOS = [
+  ...MOCK_ESTUDOS_COMPLETOS,
+  ...MOCK_ESTUDOS_GERADOS,
+  ...MOCK_ESBOCOS_GERADOS,
+].filter((study) => {
+  const route = `${slugifyStudyCategory(study.categoria)}/${study.slug}`;
+  if (studyRoutes.has(route)) return false;
+  studyRoutes.add(route);
+  return true;
+});
+export const MOCK_ESTUDO_CATEGORIAS = [...new Map(
+  MOCK_ESTUDOS.map((study) => {
+    const slug = slugifyStudyCategory(study.categoria);
+    return [slug, { slug, label: study.categoria }] as const;
+  }),
+).values()];
+export {
+  MOCK_DEVOCIONAIS,
+  MOCK_DEVOCIONAIS_CANONICOS,
+  getCanonicalDevotionalSlug,
+} from './data/devocionais';
 export { MOCK_MATERIAIS_COMPLETOS as MOCK_MATERIAIS } from './data/materiais';
 export { MOCK_LIVROS_COMPLETOS as MOCK_LIVROS } from './data/livros';
 export { MOCK_CONTEUDOS } from './data/conteudos';

@@ -26,7 +26,8 @@ import {
 } from 'lucide-react';
 import {
   MOCK_ESTUDOS,
-  MOCK_DEVOCIONAIS,
+  MOCK_DEVOCIONAIS_CANONICOS,
+  getCanonicalDevotionalSlug,
   MOCK_LIVROS,
   SERIE_LICOES,
   MOCK_LICOES,
@@ -37,23 +38,8 @@ import { useI18n } from '@/lib/i18n/I18nContext';
 
 export default function HomePage() {
   const { t, localizePath } = useI18n();
-  const [newsletterNome, setNewsletterNome] = useState('');
-  const [newsletterEmail, setNewsletterEmail] = useState('');
-  const [newsletterEnviado, setNewsletterEnviado] = useState(false);
   const [isAppModalOpen, setIsAppModalOpen] = useState(false);
   const [isApoioModalOpen, setIsApoioModalOpen] = useState(false);
-
-  const handleNewsletterSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (newsletterNome.trim() && newsletterEmail.trim()) {
-      setNewsletterEnviado(true);
-      setTimeout(() => {
-        setNewsletterNome('');
-        setNewsletterEmail('');
-        setNewsletterEnviado(false);
-      }, 4000);
-    }
-  };
 
   const scrollToSection = (sectionId: string) => {
     const el = document.getElementById(sectionId);
@@ -367,10 +353,10 @@ export default function HomePage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
-            {MOCK_DEVOCIONAIS.map((dev) => (
+            {MOCK_DEVOCIONAIS_CANONICOS.map((dev) => (
               <Link
                 key={dev.id}
-                href={localizePath(`/devocionais/${dev.slug}`)}
+                href={localizePath(`/devocionais/${getCanonicalDevotionalSlug(dev.slug)}`)}
                 className="rounded-2xl bg-[#080E1B] border border-slate-800 hover:border-slate-700 overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 shadow-md group cursor-pointer"
               >
                 <div>
@@ -836,44 +822,15 @@ export default function HomePage() {
               </p>
             </div>
 
-            <form onSubmit={handleNewsletterSubmit} className="max-w-xl mx-auto space-y-4">
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <div>
-                  <label className="text-xs font-semibold text-slate-300 block mb-1">{t.auth.fullName}</label>
-                  <input
-                    type="text"
-                    required
-                    value={newsletterNome}
-                    onChange={(e) => setNewsletterNome(e.target.value)}
-                    placeholder={t.home.communityNamePlaceholder}
-                    className="w-full px-4 py-3 bg-slate-900 border border-slate-700/80 rounded-xl text-xs text-white placeholder-slate-500 focus:outline-none focus:border-[#D4AF37] transition-colors"
-                  />
-                </div>
-                <div>
-                  <label className="text-xs font-semibold text-slate-300 block mb-1">{t.auth.email}</label>
-                  <input
-                    type="email"
-                    required
-                    value={newsletterEmail}
-                    onChange={(e) => setNewsletterEmail(e.target.value)}
-                    placeholder={t.home.communityEmailPlaceholder}
-                    className="w-full px-4 py-3 bg-slate-900 border border-slate-700/80 rounded-xl text-xs text-white placeholder-slate-500 focus:outline-none focus:border-[#D4AF37] transition-colors"
-                  />
-                </div>
-              </div>
-              <button
-                type="submit"
-                className="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-[#D4AF37] to-[#E5C05B] hover:brightness-110 text-slate-950 font-extrabold text-xs uppercase tracking-wider shadow-lg transition-all flex items-center justify-center gap-2"
-              >
+            <div className="max-w-xl mx-auto flex flex-col sm:flex-row justify-center gap-3">
+              <a href="https://www.youtube.com/channel/UC0iUfFE9lOdzj_ycZGzkIdg" target="_blank" rel="noopener noreferrer" className="px-6 py-3.5 rounded-xl bg-gradient-to-r from-[#D4AF37] to-[#E5C05B] hover:brightness-110 text-slate-950 font-extrabold text-xs uppercase tracking-wider shadow-lg transition-all flex items-center justify-center gap-2">
                 <Send className="w-3.5 h-3.5" />
-                <span>{t.home.communityBtnSubmit}</span>
-              </button>
-              {newsletterEnviado && (
-                <div className="p-3 rounded-xl bg-emerald-950/80 border border-emerald-500/60 text-emerald-200 text-xs text-center animate-fadeIn">
-                  {t.home.communitySuccess}
-                </div>
-              )}
-            </form>
+                <span>Acompanhar no YouTube</span>
+              </a>
+              <Link href={localizePath('/contato')} className="px-6 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-xs border border-slate-700 transition-all flex items-center justify-center gap-2">
+                Falar com o projeto
+              </Link>
+            </div>
           </div>
         </section>
 

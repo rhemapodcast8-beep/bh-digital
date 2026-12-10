@@ -28,10 +28,17 @@ export async function generateMetadata({ params }: { params: Promise<{ categoria
   if (!nomeCategoria) {
     return { title: 'Categoria Não Encontrada' };
   }
+
+  const studiesInCategory = MOCK_ESTUDOS.filter((estudo) => slugify(estudo.categoria) === categoria);
   
   return {
     title: `${nomeCategoria} | Estudos Bíblicos`,
     description: `Navegue pelos estudos bíblicos da categoria ${nomeCategoria}.`,
+    robots: studiesInCategory.length > 0 && studiesInCategory.every((estudo) =>
+      isEditoriallyApproved(`/estudos/${categoria}/${estudo.slug}`),
+    )
+      ? { index: true, follow: true }
+      : { index: false, follow: true },
   };
 }
 

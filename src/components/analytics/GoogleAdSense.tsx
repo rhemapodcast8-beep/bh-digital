@@ -9,7 +9,7 @@
  * e os bots de auditoria encontrem a tag literal exata dentro de <head> sem depender de JavaScript/hidratação.
  *
  * Requisito:
- *   - Defina NEXT_PUBLIC_ADSENSE_PUBLISHER_ID no ambiente (ex.: ca-pub-1513920784666809).
+ *   - Defina NEXT_PUBLIC_ADSENSE_PUBLISHER_ID no ambiente com o publisher ID da conta AdSense.
  *   - Validação explícita: emite alerta claro se a variável estiver ausente ou fora do formato ca-pub-XXXXXXXXXXXXXXXX.
  */
 export function GoogleAdSense() {
@@ -18,7 +18,7 @@ export function GoogleAdSense() {
   if (!publisherId) {
     console.error(
       '[GoogleAdSense] ERRO DE CONFIGURAÇÃO: A variável NEXT_PUBLIC_ADSENSE_PUBLISHER_ID não está definida. ' +
-      'O script do Google AdSense NÃO foi carregado. Defina a variável nas configurações de ambiente com o ID oficial ca-pub-1513920784666809.'
+      'O script do Google AdSense NÃO foi carregado. Defina a variável nas configurações de ambiente com o ID da conta AdSense.'
     );
     return null;
   }

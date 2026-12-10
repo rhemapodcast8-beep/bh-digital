@@ -17,21 +17,12 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://bhdigitaltech.com'),
-  alternates: {
-    canonical: '/',
-    languages: {
-      'pt-BR': '/',
-      'en': '/en',
-      'es': '/es',
-      'x-default': '/',
-    },
-  },
   title: {
     default: 'BH DIGITAL — Palavra, Estudos, Livros e Ferramentas',
     template: '%s | BH DIGITAL',
   },
   description:
-    'Plataforma digital cristã profissional reunindo conteúdos edificantes, estudos bíblicos, devocionais, livros e ferramentas tecnológicas em um ecossistema seguro e inspirador.',
+    'O BH Digital reúne Bíblia Online, estudos e devocionais, lições para adultos e jovens, livros e ferramentas de apoio ao estudo bíblico.',
   keywords: [
     'bíblia sagrada',
     'estudos bíblicos',
@@ -48,7 +39,7 @@ export const metadata: Metadata = {
     locale: 'pt_BR',
     title: 'BH DIGITAL — Ecossistema Cristão Digital',
     description:
-      'Palavra, Estudos, Devocionais, Livros e Ferramentas em uma única plataforma.',
+      'Bíblia Online, estudos, devocionais, lições, livros e ferramentas de apoio ao estudo bíblico.',
     siteName: 'BH DIGITAL',
   },
   robots: {

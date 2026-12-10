@@ -6,10 +6,16 @@ import { Pagination } from '@/components/ui/Pagination';
 import { PremiumPageBackground } from '@/components/ui/PremiumPageBackground';
 import { PageHero } from '@/components/ui/PageHero';
 import { AnimatedSection } from '@/components/ui/AnimatedSection';
+import { isEditoriallyApproved } from '@/lib/content-indexing';
 
 export const metadata: Metadata = {
   title: 'Estudos Bíblicos',
   description: 'Conteúdos bíblicos organizados por eixos temáticos: exegese, teologia, vida cristã, liderança, família e oração.',
+  robots: MOCK_ESTUDOS.length > 0 && MOCK_ESTUDOS.every((estudo) =>
+    isEditoriallyApproved(`/estudos/${slugify(estudo.categoria)}/${estudo.slug}`),
+  )
+    ? { index: true, follow: true }
+    : { index: false, follow: true },
 };
 
 const CATEGORIAS = [

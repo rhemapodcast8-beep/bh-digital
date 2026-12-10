@@ -5,16 +5,14 @@ import { BookOpen } from 'lucide-react';
 import { useI18n } from '@/lib/i18n/I18nContext';
 
 export default function TermosPage() {
-  const { t, locale, localizePath } = useI18n();
+  const { t, localizePath } = useI18n();
 
   return (
     <div className="min-h-screen bg-[#080E1B] py-16 px-4">
       <div className="max-w-4xl mx-auto space-y-8">
         <div className="text-center space-y-4 pb-8 border-b border-slate-800">
           <h1 className="text-4xl font-extrabold text-white">{t.termos.pageTitle}</h1>
-          <p className="text-lg text-slate-400">
-            {t.termos.lastUpdate}: {new Date().toLocaleDateString(locale)}
-          </p>
+          <p className="text-lg text-slate-400">Condições gerais para navegação e uso dos recursos do BH Digital.</p>
         </div>
 
         <div className="prose prose-invert prose-slate max-w-none text-slate-300 space-y-6">
@@ -36,6 +34,11 @@ export default function TermosPage() {
           <section className="space-y-3">
             <h2 className="text-2xl font-bold text-white">{t.termos.sec4Title}</h2>
             <p>{t.termos.sec4Text}</p>
+          </section>
+
+          <section className="space-y-3">
+            <h2 className="text-2xl font-bold text-white">{t.termos.sec5Title}</h2>
+            <p>{t.termos.sec5Text}</p>
           </section>
         </div>
 

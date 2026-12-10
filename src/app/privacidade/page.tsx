@@ -5,16 +5,14 @@ import { BookOpen } from 'lucide-react';
 import { useI18n } from '@/lib/i18n/I18nContext';
 
 export default function PrivacidadePage() {
-  const { t, locale, localizePath } = useI18n();
+  const { t, localizePath } = useI18n();
 
   return (
     <div className="min-h-screen bg-[#080E1B] py-16 px-4">
       <div className="max-w-4xl mx-auto space-y-8">
         <div className="text-center space-y-4 pb-8 border-b border-slate-800">
           <h1 className="text-4xl font-extrabold text-white">{t.privacidade.pageTitle}</h1>
-          <p className="text-lg text-slate-400">
-            {t.privacidade.lastUpdate}: {new Date().toLocaleDateString(locale)}
-          </p>
+          <p className="text-lg text-slate-400">Informações sobre os dados tratados pelos recursos atualmente disponíveis no site.</p>
         </div>
 
         <div className="prose prose-invert prose-slate max-w-none text-slate-300 space-y-6">
@@ -41,6 +39,16 @@ export default function PrivacidadePage() {
           <section className="space-y-3">
             <h2 className="text-2xl font-bold text-white">{t.privacidade.sec5Title}</h2>
             <p>{t.privacidade.sec5Text}</p>
+          </section>
+
+          <section className="space-y-3">
+            <h2 className="text-2xl font-bold text-white">{t.privacidade.sec6Title}</h2>
+            <p>{t.privacidade.sec6Text}</p>
+            <p>
+              <a className="text-[#E5C05B] underline" href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google: publicidade e tecnologias relacionadas</a>
+              {' · '}
+              <a className="text-[#E5C05B] underline" href="https://support.google.com/adsense/answer/1348695" target="_blank" rel="noopener noreferrer">Informações exigidas pelo Google AdSense</a>
+            </p>
           </section>
         </div>
 

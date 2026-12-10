@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { MOCK_ESTUDOS } from '@/lib/mockData';
 import { EstudoDetailClient } from '@/components/estudos/EstudoDetailClient';
+import { editorialRobots } from '@/lib/content-indexing';
 
 function slugify(text: string) {
   return text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)+/g, '');
@@ -21,6 +22,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${estudo.titulo} | BH Digital`,
     description: estudo.resumo,
+    robots: editorialRobots(`/estudos/${categoria}/${estudo.slug}`),
   };
 }
 

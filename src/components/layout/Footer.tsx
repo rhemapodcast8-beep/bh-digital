@@ -202,6 +202,11 @@ export function Footer() {
             <h4 className="font-bold text-white tracking-wider text-xs uppercase">{t.footer.legalTitle}</h4>
             <ul className="space-y-2 text-xs text-slate-400">
               <li>
+                <Link href={localizePath('/quem-somos')} className="hover:text-white transition-colors">
+                  Quem Somos
+                </Link>
+              </li>
+              <li>
                 <Link href={localizePath('/contato')} className="hover:text-white transition-colors">
                   {t.footer.contactLink}
                 </Link>

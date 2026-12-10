@@ -3,12 +3,20 @@ import { MOCK_CONTEUDOS } from '@/lib/mockData';
 import { ConteudoItem } from '@/types';
 import { ConteudoDetailClient } from './ConteudoDetailClient';
 import { Metadata } from 'next';
+import { editorialRobots } from '@/lib/content-indexing';
 
 interface Props {
   params: Promise<{
     slug: string;
   }>;
 }
+
+const FIRST_RELEASE_CANDIDATE_SLUGS = new Set([
+  'a-grande-comissao-hoje',
+  'o-poder-do-testemunho',
+  'compaixao-pelas-almas',
+  'deixando-um-legado-espiritual',
+]);
 
 export async function generateStaticParams() {
   const conteudos = MOCK_CONTEUDOS as unknown as ConteudoItem[];
@@ -28,9 +36,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     };
   }
 
+  const isFirstReleaseCandidate = FIRST_RELEASE_CANDIDATE_SLUGS.has(item.slug);
+
   return {
-    title: `${item.titulo} | BH DIGITAL`,
+    title: isFirstReleaseCandidate ? item.titulo : `${item.titulo} | BH DIGITAL`,
     description: item.resumo,
+    ...(isFirstReleaseCandidate && {
+      alternates: {
+        canonical: `/conteudos/${item.slug}`,
+      },
+    }),
+    robots: editorialRobots(`/conteudos/${item.slug}`),
   };
 }
 

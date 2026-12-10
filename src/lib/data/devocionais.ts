@@ -6207,3 +6207,42 @@ export const MOCK_DEVOCIONAIS: DevocionalItem[] = [
     "imagem": "/images/devocionais/natureza_2.jpg"
   }
 ];
+
+function devotionalEditorialKey(devocional: DevocionalItem): string {
+  return JSON.stringify([
+    devocional.titulo,
+    devocional.categoria,
+    devocional.referenciaBiblica,
+  ]);
+}
+
+function devotionalSlugFromTitle(title: string): string {
+  return title.toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/(^-|-$)+/g, '');
+}
+
+const canonicalDevotionalByKey = new Map<string, DevocionalItem>();
+const canonicalDevotionalBySlug = new Map<string, DevocionalItem>();
+
+for (const devotional of MOCK_DEVOCIONAIS) {
+  const key = devotionalEditorialKey(devotional);
+  const canonical = canonicalDevotionalByKey.get(key) ?? devotional;
+  canonicalDevotionalByKey.set(key, canonical);
+  canonicalDevotionalBySlug.set(devotional.slug, canonical);
+  canonicalDevotionalBySlug.set(devotionalSlugFromTitle(canonical.titulo), canonical);
+}
+
+/** One public page per distinct devotional text; duplicate dates remain aliases. */
+export const MOCK_DEVOCIONAIS_CANONICOS = [...canonicalDevotionalByKey.values()];
+
+export function getCanonicalDevotional(slug: string): DevocionalItem | undefined {
+  return canonicalDevotionalBySlug.get(slug);
+}
+
+export function getCanonicalDevotionalSlug(slug: string): string | undefined {
+  const canonical = getCanonicalDevotional(slug);
+  return canonical ? devotionalSlugFromTitle(canonical.titulo) : undefined;
+}

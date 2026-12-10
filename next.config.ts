@@ -16,6 +16,20 @@ const nextConfig = {
       },
     ],
   },
+  async redirects() {
+    return [
+      {
+        source: '/conteudos/identidade-em-cristo',
+        destination: '/estudos/jovens/identidade-em-cristo',
+        permanent: true,
+      },
+      {
+        source: '/conteudos/o-tempo-de-deus-e-perfeito',
+        destination: '/devocionais/o-tempo-de-deus-e-perfeito',
+        permanent: true,
+      },
+    ];
+  },
   async rewrites() {
     return [
       {

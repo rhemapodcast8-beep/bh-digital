@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { BookMarked, ChevronRight } from 'lucide-react';
 import { MOCK_ESTUDOS } from '@/lib/mockData';
 import { Pagination } from '@/components/ui/Pagination';
+import { isEditoriallyApproved } from '@/lib/content-indexing';
 
 const CATEGORIAS_MAP: Record<string, string> = {
   'parabolas': 'Parábolas',

@@ -1,227 +1,58 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { Layers, ChevronRight, CheckCircle2, BookOpen } from 'lucide-react';
-import { MOCK_LICOES, SERIE_LICOES } from '@/lib/mockData';
-import { Pagination } from '@/components/ui/Pagination';
-import { PremiumPageBackground } from '@/components/ui/PremiumPageBackground';
-import { PageHero } from '@/components/ui/PageHero';
-import { AnimatedSection } from '@/components/ui/AnimatedSection';
+import Image from 'next/image';
+import { ArrowUpRight, BookOpen, Download, ExternalLink } from 'lucide-react';
+import { LICOES_ADULTOS_2027, SERIE_ADULTOS_2027 } from '@/lib/licoes-adultos-2027';
+import { editorialRobots } from '@/lib/content-indexing';
 
 export const metadata: Metadata = {
-  title: 'Lições Bíblicas',
-  description: 'Série de estudos bíblicos estruturados: O Deus da Aliança — Advertências, promessas e bênçãos no livro de Deuteronômio.',
+  title: 'Lições Bíblicas Adultos — 1º Trimestre de 2027 | BH Digital',
+  description: 'Treze estudos originais sobre arrependimento, restauração e o Reino de Cristo no livro de Zacarias. Referência editorial: revista CPAD, comentarista Esequias Soares.',
+  robots: editorialRobots('/licoes'),
+  alternates: { canonical: '/licoes' },
 };
 
-const ITEMS_PER_PAGE = 12;
-
-export default async function LicoesPage({
-  searchParams,
-}: {
-  searchParams: Promise<{ [key: string]: string | string[] | undefined }>
-}) {
-  const resolvedSearchParams = await searchParams;
-  const currentPage = Number(resolvedSearchParams.page) || 1;
-  
-  const totalItems = MOCK_LICOES.length;
-  const totalPages = Math.ceil(totalItems / ITEMS_PER_PAGE);
-  const startIndex = (currentPage - 1) * ITEMS_PER_PAGE;
-  const endIndex = startIndex + ITEMS_PER_PAGE;
-  
-  const currentItems = MOCK_LICOES.slice(startIndex, endIndex);
-
-  return (
-    <>
-      {/* ── Background exclusivo da página ── */}
-      <PremiumPageBackground variant="licoes" />
-
-      <div className="page-content max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20 space-y-10">
-
-        {/* ── Page Hero ── */}
-        <PageHero
-          badge="Série de Estudos Bíblicos"
-          title="LIÇÕES BÍBLICAS"
-          description="Estudos expositivos estruturados semana a semana para crescimento teológico, edificação pessoal e preparo para o ensino."
-          accentColor="#D4AF37"
-          decorationVariant="lines"
-        >
-          <div className="flex flex-wrap gap-3 text-xs text-slate-400">
-            <span className="flex items-center gap-1.5 font-semibold text-[#E5C05B]">
-              <Layers className="w-3.5 h-3.5" />
-              {SERIE_LICOES.totalLicoes} Lições Completas
-            </span>
-            <span>·</span>
-            <span>Livro de Deuteronômio</span>
-            <span>·</span>
-            <span>4º Trimestre de 2026</span>
-            <span>·</span>
-            <span className="text-[#E5C05B]">Comentarista: Osiel Gomes</span>
-          </div>
-        </PageHero>
-
-        {/* ── Header da Série (Apenas na página 1) ── */}
-        {currentPage === 1 && (
-          <AnimatedSection delay={80}>
-            <Link
-              href="/licoes"
-              className="block relative p-8 sm:p-12 rounded-3xl overflow-hidden group premium-card"
-              style={{
-                background: 'linear-gradient(135deg, rgba(15,30,58,0.95) 0%, rgba(10,19,38,0.95) 50%, rgba(7,13,24,0.95) 100%)',
-                borderColor: 'rgba(212,175,55,0.4)',
-              }}
-            >
-              {/* Subtle inner glow */}
-              <div
-                className="absolute inset-0 rounded-3xl pointer-events-none"
-                style={{
-                  background: 'radial-gradient(ellipse 60% 50% at 80% 50%, rgba(212,175,55,0.06) 0%, transparent 70%)',
-                }}
-              />
-              {/* Gold top border */}
-              <div
-                className="absolute top-0 inset-x-0 h-px rounded-t-3xl"
-                style={{
-                  background: 'linear-gradient(90deg, transparent, rgba(212,175,55,0.5) 40%, rgba(229,192,91,0.8) 50%, rgba(212,175,55,0.5) 60%, transparent)',
-                }}
-              />
-
-              <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12 relative z-10">
-                <div className="flex-1 space-y-4">
-                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#D4AF37]/15 border border-[#D4AF37]/30 text-[#E5C05B] text-xs font-bold uppercase tracking-wider">
-                    <Layers className="w-3.5 h-3.5" />
-                    <span>SÉRIE DE ESTUDOS EM DESTAQUE</span>
-                  </div>
-                  <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">
-                    {SERIE_LICOES.titulo}
-                  </h2>
-                  <p className="text-lg text-[#E5C05B] font-semibold">{SERIE_LICOES.subtitulo}</p>
-                  <p className="text-sm text-slate-300 leading-relaxed max-w-3xl">{SERIE_LICOES.descricao}</p>
-                  <div className="flex flex-wrap items-center gap-4 pt-2 text-xs">
-                    <span className="font-bold text-[#E5C05B] flex items-center gap-1.5">
-                      <BookOpen className="w-3.5 h-3.5" />
-                      {SERIE_LICOES.totalLicoes} Lições Completas
-                    </span>
-                    <span className="text-slate-500">·</span>
-                    <span className="text-slate-400">Livro de Deuteronômio</span>
-                    <span className="text-slate-500">·</span>
-                    <span className="text-slate-400">4º Trimestre de 2026</span>
-                    <span className="text-slate-500">·</span>
-                    <span className="text-[#E5C05B] font-semibold">Comentarista: Osiel Gomes</span>
-                  </div>
-                </div>
-                <div className="shrink-0 w-48 sm:w-64">
-                  <img
-                    src="/images/licoes/adultos/capa-o-deus-da-alianca.png"
-                    alt="Lições Bíblicas Adultos — 4º Trimestre 2026 — O Deus da Aliança"
-                    className="w-full h-auto object-contain rounded-xl shadow-2xl border border-slate-700/50 group-hover:scale-[1.03] transition-transform duration-500"
-                    style={{ filter: 'drop-shadow(0 20px 40px rgba(0,0,0,0.6)) drop-shadow(0 0 20px rgba(212,175,55,0.1))' }}
-                  />
-                </div>
-              </div>
-            </Link>
-          </AnimatedSection>
-        )}
-
-        {/* ── Índice das Lições ── */}
-        <AnimatedSection delay={160} className="space-y-4">
-          <div className="flex items-center justify-between">
-            <h2 className="text-xl font-bold text-white">
-              {currentPage === 1
-                ? `Índice Completo das ${SERIE_LICOES.totalLicoes} Lições`
-                : `Índice das Lições (Página ${currentPage})`}
-            </h2>
-            <div className="text-xs text-slate-500 font-mono">
-              {currentItems.length}/{totalItems} lições
-            </div>
-          </div>
-
-          <div className="divider-gold" />
-
-          <div className="space-y-3">
-            {currentItems.map((licao, idx) => (
-              <AnimatedSection key={licao.numero} delay={200 + idx * 30}>
-                <Link
-                  href={`/licoes/${licao.slug}`}
-                  className="group p-5 rounded-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-4 premium-card"
-                  style={{ borderColor: 'rgba(30,58,138,0.3)' }}
-                >
-                  <div className="flex items-start gap-4 flex-1">
-                    {licao.imagemCapa ? (
-                      <div className="w-14 h-14 rounded-xl overflow-hidden border border-slate-700/50 shrink-0 bg-slate-900 shadow-lg">
-                        <img
-                          src={licao.imagemCapa}
-                          alt={licao.titulo}
-                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                        />
-                      </div>
-                    ) : (
-                      <div className="w-10 h-10 rounded-xl bg-[#D4AF37]/15 text-[#E5C05B] font-bold text-sm flex items-center justify-center shrink-0 group-hover:bg-[#D4AF37] group-hover:text-slate-950 transition-colors border border-[#D4AF37]/20">
-                        {licao.numero < 10 ? `0${licao.numero}` : licao.numero}
-                      </div>
-                    )}
-                    <div className="flex-1 space-y-1.5">
-                      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                        <h3 className="text-base font-bold text-white group-hover:text-[#E5C05B] transition-colors">
-                          {licao.titulo}
-                        </h3>
-                        <span className="text-[10px] font-mono text-slate-400 shrink-0 bg-slate-900/80 px-2 py-0.5 rounded border border-slate-800 self-start sm:self-auto">
-                          {licao.referenciaBiblica}
-                        </span>
-                      </div>
-                      <p className="text-xs text-slate-400 leading-relaxed">{licao.subtitulo}</p>
-                      <div className="flex items-center gap-3 pt-1">
-                        {licao.status === 'Disponível para Estudo' ? (
-                          <span className="flex items-center gap-1.5 text-[11px] font-semibold text-emerald-400">
-                            <CheckCircle2 className="w-3.5 h-3.5" />
-                            {licao.status}
-                          </span>
-                        ) : (
-                          <span className="text-[11px] text-amber-400">{licao.status}</span>
-                        )}
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="pt-2 sm:pt-0 shrink-0">
-                    <span className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-gradient-to-r from-[#D4AF37] to-[#E5C05B] text-slate-950 font-bold text-xs shadow-md group-hover:shadow-[#D4AF37]/30 group-hover:brightness-110 transition-all uppercase tracking-wider">
-                      <span>ESTUDAR LIÇÃO</span>
-                      <ChevronRight className="w-4 h-4" />
-                    </span>
-                  </div>
-                </Link>
-              </AnimatedSection>
-            ))}
-          </div>
-
-          <Pagination totalPages={totalPages} />
-        </AnimatedSection>
-
-        {/* ── CTA Material PDF ── */}
-        <AnimatedSection delay={100}>
-          <div
-            className="p-8 rounded-3xl text-center space-y-4 premium-card"
-            style={{ borderColor: 'rgba(30,58,138,0.35)' }}
-          >
-            <div
-              className="w-10 h-10 rounded-xl mx-auto flex items-center justify-center"
-              style={{ background: 'rgba(212,175,55,0.12)', border: '1px solid rgba(212,175,55,0.25)' }}
-            >
-              <BookOpen className="w-5 h-5 text-[#E5C05B]" />
-            </div>
-            <h3 className="text-xl font-bold text-white">Comentário Completo da Série</h3>
-            <p className="text-sm text-slate-400">
-              Baixe o material de apoio com o comentário teológico completo das 13 lições.
-            </p>
-            <Link
-              href="/materiais"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-[#D4AF37] to-[#E5C05B] text-slate-950 font-bold text-xs uppercase tracking-wider shadow-lg transition-all hover:brightness-110 hover:shadow-[#D4AF37]/30"
-            >
-              <span>VER MATERIAIS DISPONÍVEIS</span>
-              <ChevronRight className="w-4 h-4" />
-            </Link>
-          </div>
-        </AnimatedSection>
-
+export default function LicoesPage() {
+  return <main className="mx-auto max-w-7xl space-y-12 px-4 py-8 sm:px-6 sm:py-14 lg:px-8">
+    <section className="overflow-hidden rounded-3xl border border-[#D4AF37]/40 bg-gradient-to-br from-[#0F1E3A] via-[#0A1326] to-[#070D18] p-6 shadow-2xl sm:p-10 lg:p-12">
+      <div className="grid items-center gap-9 md:grid-cols-[1fr_260px] lg:gap-14">
+        <div className="space-y-5">
+          <p className="inline-flex rounded-full border border-[#D4AF37]/30 bg-[#D4AF37]/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-[#E5C05B]">Lições Bíblicas • Adultos • 1º Trimestre 2027</p>
+          <h1 className="text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">{SERIE_ADULTOS_2027.titulo}</h1>
+          <p className="max-w-3xl text-lg font-semibold leading-relaxed text-[#E5C05B]">{SERIE_ADULTOS_2027.subtitulo}</p>
+          <p className="max-w-3xl text-sm leading-7 text-slate-300">{SERIE_ADULTOS_2027.descricao}</p>
+          <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-slate-300"><span>Comentarista: <b className="text-white">{SERIE_ADULTOS_2027.comentarista}</b></span><span>Editora: <b className="text-white">{SERIE_ADULTOS_2027.editora}</b></span><span>13 comentários do BH Digital</span></div>
+          <nav aria-label="Navegação da coleção" className="flex flex-wrap gap-3 pt-2">
+            <a href="#licoes" className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#D4AF37] to-[#E5C05B] px-5 py-3 text-sm font-bold text-slate-950">Ver as 13 lições <BookOpen size={16}/></a>
+            <a href="#pdf" className="inline-flex items-center gap-2 rounded-xl border border-slate-600 bg-slate-950/50 px-5 py-3 text-sm font-bold text-white hover:border-[#D4AF37]"><Download size={16}/> Baixar Revista em PDF</a>
+          </nav>
+          <Link href="/licoes/adultos/arquivo" className="inline-flex text-sm text-slate-400 underline decoration-slate-600 underline-offset-4 hover:text-slate-200">
+            Consultar arquivo histórico de lições anteriores
+          </Link>
+        </div>
+        <div className="mx-auto w-48 sm:w-56 md:w-full">
+          <Image src={SERIE_ADULTOS_2027.capa} alt="Capa de Lições Bíblicas Professor, Adultos, 1º Trimestre de 2027: Tornai para mim e Eu Tornarei para vós" width={839} height={1280} priority sizes="(max-width: 768px) 224px, 260px" className="h-auto w-full rounded-xl border border-white/15 shadow-2xl" />
+        </div>
       </div>
-    </>
-  );
+    </section>
+
+    <section id="licoes" className="scroll-mt-24 space-y-5">
+      <div><p className="text-xs font-bold uppercase tracking-[.2em] text-[#E5C05B]">Índice de estudos</p><h2 className="mt-2 text-2xl font-bold text-white sm:text-3xl">As 13 lições de Zacarias</h2><p className="mt-2 max-w-3xl text-sm leading-6 text-slate-400">Abra cada comentário para consultar contexto, texto-base, objetivos, tópicos e aplicações para o preparo da aula.</p></div>
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{LICOES_ADULTOS_2027.map((licao) => <article key={licao.slug} className="group flex flex-col rounded-2xl border border-slate-800 bg-[#080E1B] p-5 transition hover:-translate-y-0.5 hover:border-[#D4AF37]/50">
+        <div className="flex items-center justify-between"><span className="text-xs font-bold tracking-wider text-[#E5C05B]">LIÇÃO {String(licao.numero).padStart(2,'0')}</span><span className="font-mono text-xs text-slate-400">{licao.texto}</span></div>
+        <h3 className="mt-3 flex-1 text-lg font-bold leading-snug text-white group-hover:text-[#E5C05B]">{licao.titulo}</h3>
+        <p className="mt-3 line-clamp-3 text-sm leading-6 text-slate-400">{licao.verdade}</p>
+        <Link href={`/licoes/${licao.slug}`} className="mt-5 inline-flex items-center gap-2 self-start rounded-lg bg-slate-900 px-4 py-2.5 text-sm font-bold text-white ring-1 ring-slate-700 hover:text-[#E5C05B]">Acessar comentário <ArrowUpRight size={16}/></Link>
+      </article>)}</div>
+    </section>
+
+    <section id="pdf" className="scroll-mt-24 rounded-3xl border border-[#D4AF37]/30 bg-[#080E1B] p-6 sm:p-9">
+      <div className="max-w-3xl space-y-4"><p className="text-xs font-bold uppercase tracking-[.2em] text-[#E5C05B]">Material da editora</p><h2 className="text-2xl font-bold text-white">Baixar Revista em PDF</h2>
+        <p className="text-sm leading-7 text-slate-300">A revista é uma publicação da CPAD. Não identificamos autorização pública para hospedar e distribuir gratuitamente o arquivo; por isso, o PDF não é disponibilizado nesta página. Consulte a edição e as opções de acesso diretamente na fonte oficial.</p>
+        <p className="text-xs text-slate-500">Referência bibliográfica: Lições Bíblicas Adultos, Professor, 1º trimestre de 2027. Comentarista: Esequias Soares. CPAD.</p>
+        <a href={SERIE_ADULTOS_2027.fontePdf} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#D4AF37] to-[#E5C05B] px-5 py-3 text-sm font-bold text-slate-950">Acessar fonte oficial da CPAD <ExternalLink size={16}/></a>
+      </div>
+    </section>
+    <p className="text-center text-xs leading-6 text-slate-500">Os comentários são produção original do BH Digital e não representam texto oficial da CPAD nem do comentarista indicado na referência editorial.</p>
+  </main>;
 }

@@ -287,33 +287,37 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "A Arca da Aliança tinha anéis e varas",
     "slug": "a-arca-da-alianca-tinha-aneis-e-varas",
     "imagem": "/images/conteudos/a-arca-da-alianca-tinha-aneis-e-varas.svg",
-    "resumo": "Um estudo aprofundado sobre A Arca da Aliança tinha anéis e varas, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura guiada de Êxodo 25:10–22; 37:1–9, limitada aos detalhes e às instruções descritos no texto.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "11 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"A Arca da Aliança tinha anéis e varas\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Êxodo 25:10–22; Êxodo 37:1–9",
+    "introducao": "As instruções para a arca em Êxodo 25 especificam argolas e varas para transportá-la. Quando o relato da construção aparece em Êxodo 37, esses elementos também são descritos. O texto fornece medidas e materiais, mas não detalha um sistema para transportar o objeto de outras formas nem uma biografia histórica da arca.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"A Arca da Aliança tinha anéis e varas\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "As instruções — Êxodo 25:10–15",
+        "conteudo": "A arca deveria ser feita de madeira de acácia e revestida de ouro. O texto manda fundir quatro argolas, colocá-las nos cantos e inserir varas para o transporte. Também diz que as varas não deveriam ser retiradas das argolas."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"A Arca da Aliança tinha anéis e varas\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "A tampa e os querubins — Êxodo 25:16–22",
+        "conteudo": "A passagem continua com instruções para a tampa e as figuras de querubins. O texto relaciona o lugar acima da tampa à comunicação de Deus com Moisés. Esses detalhes pertencem às instruções do santuário e não devem ser tratados como decoração sem função narrativa."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "A execução — Êxodo 37:1–9",
+        "conteudo": "O relato da fabricação repete a arca, as argolas, as varas e os querubins. Comparar instrução e execução permite verificar o que foi feito, sem acrescentar hipóteses sobre objetos ou práticas que o trecho não menciona."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"A Arca da Aliança tinha anéis e varas\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Compare Êxodo 25:10–22 com 37:1–9 e marque quais detalhes aparecem nas instruções e quais retornam na execução. Separe observação do texto de qualquer hipótese arqueológica sobre a arca.",
+    "conclusao": "Êxodo descreve argolas e varas como parte das instruções de transporte e registra esses elementos na construção. O artigo limita-se a esses dados do texto.",
     "relacionados": [
       "cont_davi_nao_foi_o__10",
       "cont_havia_mais_de_u_11",
       "cont_o_significado_d_12"
+    ],
+    "referenciasBiblicas": [
+      "Êxodo 25:10–22",
+      "Êxodo 37:1–9"
     ]
   },
   {
@@ -427,33 +431,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Os diferentes tipos de sacrifícios",
     "slug": "os-diferentes-tipos-de-sacrificios",
     "imagem": "/images/conteudos/os-diferentes-tipos-de-sacrificios.svg",
-    "resumo": "Um estudo aprofundado sobre Os diferentes tipos de sacrifícios, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura guiada de Levítico 1–7, limitada aos detalhes e às instruções descritos no texto.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "9 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Os diferentes tipos de sacrifícios\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Levítico 1–7",
+    "introducao": "Levítico 1–7 reúne instruções sobre diferentes ofertas e sacrifícios. Os capítulos apresentam procedimentos, animais ou produtos envolvidos e papéis dos sacerdotes e ofertantes. As designações variam conforme a tradução; este guia acompanha a organização dos capítulos e evita atribuir a cada rito um significado único que o texto não formule.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Os diferentes tipos de sacrifícios\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Ofertas descritas nos capítulos iniciais — Levítico 1–3",
+        "conteudo": "Levítico 1 trata da oferta queimada; o capítulo 2 apresenta ofertas de cereal; e o capítulo 3, ofertas de comunhão ou paz, conforme a tradução. Cada seção descreve materiais e procedimentos próprios."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Os diferentes tipos de sacrifícios\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Ofertas por pecado e culpa — Levítico 4–5",
+        "conteudo": "Os capítulos 4 e 5 descrevem ofertas relacionadas a pecados e situações de culpa, com procedimentos que variam conforme a pessoa ou circunstância indicada. A leitura deve preservar essas distinções em vez de resumir tudo como um único rito."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Orientações aos sacerdotes e repetição — Levítico 6–7",
+        "conteudo": "As instruções seguintes detalham responsabilidades sacerdotais e retomam tipos de oferta já apresentados. A repetição organiza o serviço do santuário. Para compreender termos e diferenças, compare os títulos e notas da tradução utilizada e leia cada unidade por inteiro."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Os diferentes tipos de sacrifícios\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Leia um capítulo por vez e faça uma tabela com nome da oferta, materiais, quem participa e instruções descritas. Anote qual tradução está usando; diferentes versões podem nomear as ofertas de forma distinta.",
+    "conclusao": "Levítico 1–7 organiza instruções sobre várias ofertas e responsabilidades sacerdotais. A passagem oferece procedimentos específicos; a explicação de seus sentidos deve evitar generalizações além do texto.",
     "relacionados": [
       "cont_a_arca_da_alian_9",
       "cont_davi_nao_foi_o__10",
       "cont_havia_mais_de_u_11"
+    ],
+    "referenciasBiblicas": [
+      "Levítico 1–7"
     ]
   },
   {
@@ -462,33 +469,37 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "O tabernáculo era desmontável",
     "slug": "o-tabernaculo-era-desmontavel",
     "imagem": "/images/conteudos/o-tabernaculo-era-desmontavel.jpg",
-    "resumo": "Um estudo aprofundado sobre O tabernáculo era desmontável, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura guiada de Números 4:1–33; Êxodo 40:34–38, limitada aos detalhes e às instruções descritos no texto.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "10 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"O tabernáculo era desmontável\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Números 4:1–33; Êxodo 40:34–38",
+    "introducao": "Números 4 descreve tarefas de famílias levíticas para cobrir, desmontar e transportar partes do santuário durante as jornadas. Êxodo 40 encerra com a nuvem cobrindo a tenda e orientando quando o povo devia partir. O próprio texto, portanto, apresenta o santuário como estrutura ligada ao deslocamento de Israel, sem exigir uma reconstrução arqueológica.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"O tabernáculo era desmontável\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Preparação dos objetos — Números 4:1–20",
+        "conteudo": "Os descendentes de Coate recebem tarefas relacionadas ao transporte de objetos sagrados, depois que sacerdotes os cobrissem. O texto determina quem pode tocar nos objetos e descreve coberturas específicas."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"O tabernáculo era desmontável\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Coberturas e transporte — Números 4:21–28",
+        "conteudo": "Os descendentes de Gérson ficam responsáveis por cortinas, coberturas e outros tecidos, sob supervisão indicada na passagem. A lista mostra que o transporte era organizado por tarefas e grupos, não improvisado."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Estrutura e jornada — Números 4:29–33; Êxodo 40:34–38",
+        "conteudo": "As tarefas dos descendentes de Merari incluem estruturas, barras, colunas e bases. Êxodo 40 relata que o povo partia quando a nuvem se levantava e permanecia quando ela não se levantava. Os textos associam o santuário à jornada narrada."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"O tabernáculo era desmontável\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Leia Números 4 observando a divisão de responsabilidades entre os grupos e os limites sobre quem podia manusear os objetos. Depois compare com Êxodo 40:34–38 para entender a relação entre a tenda e as jornadas descritas.",
+    "conclusao": "Números 4 detalha a desmontagem e o transporte do santuário por grupos designados. Êxodo 40 relaciona a nuvem às partidas e permanências do povo. A conclusão se restringe ao quadro apresentado nesses textos.",
     "relacionados": [
       "cont_a_arca_da_alian_9",
       "cont_davi_nao_foi_o__10",
       "cont_havia_mais_de_u_11"
+    ],
+    "referenciasBiblicas": [
+      "Números 4:1–33",
+      "Êxodo 40:34–38"
     ]
   },
   {
@@ -672,33 +683,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Elias e o desafio no Carmelo",
     "slug": "elias-e-o-desafio-no-carmelo",
     "imagem": "/images/conteudos/elias-e-o-desafio-no-carmelo.jpg",
-    "resumo": "Um estudo aprofundado sobre Elias e o desafio no Carmelo, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de 1 Reis 18:20–40 acompanhando o contexto e os detalhes apresentados no texto.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "6 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Elias e o desafio no Carmelo\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "1 Reis 18:20–40",
+    "introducao": "Durante o reinado de Acabe, Elias reúne Israel e os profetas de Baal no Carmelo. Cada lado prepara uma oferta sem acender fogo. O relato acompanha o desafio, a preparação do altar e a resposta que atribui ao Senhor. O capítulo seguinte continua a história; o confronto não encerra todos os conflitos de Elias.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Elias e o desafio no Carmelo\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "O desafio (18:20–29)",
+        "conteudo": "Elias propõe que o deus que responder com fogo seja reconhecido. Os profetas clamam sem resposta. A provocação de Elias é fala de personagem, não regra para debates religiosos."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Elias e o desafio no Carmelo\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "O altar (18:30–35)",
+        "conteudo": "Elias repara o altar do Senhor, organiza a oferta e manda derramar água. Esses detalhes compõem a cena e deixam claro que Elias não acendeu o fogo."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Resposta e alcance (18:36–40)",
+        "conteudo": "Elias ora para que o povo reconheça o Senhor. O texto relata o fogo e a reação do povo. É um evento específico na história de Israel, não um método para provar a fé hoje."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Elias e o desafio no Carmelo\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Leia o conflito em 18:17–19 e a continuação em 1 Reis 19. Observe o pedido de Elias e a reação do povo; não transforme o evento numa promessa universal.",
+    "conclusao": "O episódio confronta a infidelidade religiosa de Israel. Seu sentido depende da situação narrada e da continuação da história.",
     "relacionados": [
       "cont_a_fe_inabalavel_17",
       "cont_moises_de_princ_18",
       "cont_davi_um_homem_s_19"
+    ],
+    "referenciasBiblicas": [
+      "1 Reis 18:20–40"
     ]
   },
   {
@@ -707,33 +721,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Daniel na corte da Babilônia",
     "slug": "daniel-na-corte-da-babilonia",
     "imagem": "/images/conteudos/daniel-na-corte-da-babilonia.svg",
-    "resumo": "Um estudo aprofundado sobre Daniel na corte da Babilônia, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Daniel 1:1–21 acompanhando o contexto e os detalhes apresentados no texto.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "5 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Daniel na corte da Babilônia\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Daniel 1:1–21",
+    "introducao": "Daniel 1 situa a história durante a deportação para a Babilônia. Daniel e outros jovens de Judá são selecionados para formação na corte e aprendem a língua e a literatura dos caldeus. O capítulo acompanha a tensão entre essa formação e a decisão de Daniel sobre a comida e o vinho oferecidos.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Daniel na corte da Babilônia\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "A deportação e a formação (1:1–7)",
+        "conteudo": "O relato descreve a transferência de jovens e utensílios do templo, novos nomes e instrução para o serviço real. Não é uma biografia completa de Daniel."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Daniel na corte da Babilônia\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "A decisão de Daniel (1:8–16)",
+        "conteudo": "Daniel pede uma alternativa à comida e ao vinho do rei. O responsável teme por sua posição; Daniel propõe um período de avaliação. A narrativa apresenta convicção e negociação numa situação de exílio."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "O resultado (1:17–21)",
+        "conteudo": "O texto atribui a Deus conhecimento e inteligência concedidos aos jovens e relata a avaliação diante do rei. Não afirma que uma dieta específica garanta sucesso acadêmico ou profissional."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Daniel na corte da Babilônia\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Acompanhe a decisão e a conversa com o responsável. Evite converter o episódio em prescrição alimentar ou promessa universal de ascensão profissional.",
+    "conclusao": "Daniel 1 apresenta jovens exilados na corte sem abandonar a decisão narrada sobre a alimentação. O capítulo atribui a Deus o resultado dentro daquela história.",
     "relacionados": [
       "cont_a_fe_inabalavel_17",
       "cont_moises_de_princ_18",
       "cont_davi_um_homem_s_19"
+    ],
+    "referenciasBiblicas": [
+      "Daniel 1:1–21"
     ]
   },
   {
@@ -777,33 +794,37 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Pedro: O pescador transformado",
     "slug": "pedro-o-pescador-transformado",
     "imagem": "/images/conteudos/pedro-o-pescador-transformado.svg",
-    "resumo": "Um estudo aprofundado sobre Pedro: O pescador transformado, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Lucas 5:1–11; João 21:15–19 acompanhando o contexto e os detalhes apresentados no texto.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "6 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Pedro: O pescador transformado\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Lucas 5:1–11; João 21:15–19",
+    "introducao": "A história de Pedro atravessa diferentes episódios. Em Lucas 5, Jesus o chama depois de uma pesca extraordinária; em João 21, após a ressurreição, conversa com ele e lhe confia o cuidado de suas ovelhas. São momentos distintos da narrativa.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Pedro: O pescador transformado\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "O chamado junto ao lago (Lucas 5:1–11)",
+        "conteudo": "Depois da pesca, Pedro reconhece sua condição diante de Jesus. Jesus lhe diz para não temer e anuncia que passará a pescar pessoas. O relato termina com os pescadores deixando tudo para segui-lo."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Pedro: O pescador transformado\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "A conversa após a ressurreição (João 21:15–17)",
+        "conteudo": "Jesus pergunta três vezes se Pedro o ama e associa as respostas ao cuidado de suas ovelhas. A cena ocorre após as negações de Pedro narradas no Evangelho."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Seguir e servir (João 21:18–19)",
+        "conteudo": "Jesus anuncia que Pedro enfrentará uma morte que glorificará a Deus e o chama a segui-lo. João explica que a fala indicava como Pedro morreria; o trecho não promete vida sem dificuldades."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Pedro: O pescador transformado\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Compare as passagens sem fundi-las numa cena. João relaciona o cuidado do rebanho ao amor e ao seguimento de Jesus.",
+    "conclusao": "Os episódios retratam chamado e responsabilidade em momentos diferentes da vida de Pedro. O texto enfatiza seguimento, cuidado e fidelidade.",
     "relacionados": [
       "cont_a_fe_inabalavel_17",
       "cont_moises_de_princ_18",
       "cont_davi_um_homem_s_19"
+    ],
+    "referenciasBiblicas": [
+      "Lucas 5:1–11",
+      "João 21:15–19"
     ]
   },
   {
@@ -812,33 +833,37 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Maria de Betânia: Aos pés de Jesus",
     "slug": "maria-de-betania-aos-pes-de-jesus",
     "imagem": "/images/conteudos/maria-de-betania-aos-pes-de-jesus.jpg",
-    "resumo": "Um estudo aprofundado sobre Maria de Betânia: Aos pés de Jesus, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura das cenas de Maria de Betânia em Lucas 10:38–42 e João 12:1–8, preservando o contexto próprio de cada Evangelho.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "9 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Maria de Betânia: Aos pés de Jesus\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Lucas 10:38–42; João 12:1–8",
+    "introducao": "Os Evangelhos registram mais de uma cena com Maria de Betânia. Em Lucas 10, ela se senta para ouvir Jesus enquanto Marta serve. Em João 12, Maria unge os pés de Jesus durante uma refeição. As cenas têm contextos próprios e devem ser distinguidas antes de serem comparadas.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Maria de Betânia: Aos pés de Jesus\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Maria e Marta — Lucas 10:38–42",
+        "conteudo": "Marta recebe Jesus e se ocupa com o serviço; Maria se senta para ouvi-lo. Jesus responde à inquietação de Marta e afirma que Maria escolheu a boa parte. O trecho não declara que hospitalidade ou serviço sejam inúteis."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Maria de Betânia: Aos pés de Jesus\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "A refeição em Betânia — João 12:1–3",
+        "conteudo": "João situa a refeição seis dias antes da Páscoa, identifica Lázaro entre os presentes e descreve Maria ungindo os pés de Jesus com perfume. Esses detalhes pertencem à cena narrada por João."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "O sentido do gesto — João 12:4–8",
+        "conteudo": "Judas critica o uso do perfume; Jesus relaciona o gesto ao dia de seu sepultamento. Essa interpretação é dada no diálogo e contexto específicos de João."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Maria de Betânia: Aos pés de Jesus\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Compare primeiro o que cada Evangelho relata e em que momento. Em Lucas, o foco é escuta e inquietação; em João, Jesus relaciona o gesto ao sepultamento. Não transforme relatos distintos numa única cena.",
+    "conclusao": "As passagens mostram aspectos diferentes de Maria: escuta em Lucas e um gesto ligado ao sepultamento em João. Manter os contextos separados preserva o que cada texto afirma.",
     "relacionados": [
       "cont_a_fe_inabalavel_17",
       "cont_moises_de_princ_18",
       "cont_davi_um_homem_s_19"
+    ],
+    "referenciasBiblicas": [
+      "Lucas 10:38–42",
+      "João 12:1–8"
     ]
   },
   {
@@ -1124,36 +1149,39 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
   {
     "id": "cont_graca_o_favor_i_33",
     "categoria": "Palavras da Bíblia",
-    "titulo": "Graça: O favor imerecido",
+    "titulo": "A graça de Deus em Tito 2:11–14",
     "slug": "graca-o-favor-imerecido",
     "imagem": "/images/conteudos/graca-o-favor-imerecido.svg",
-    "resumo": "Um estudo aprofundado sobre Graça: O favor imerecido, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Tito 2:11–14 com atenção ao argumento e ao alcance da passagem.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "11 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Graça: O favor imerecido\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Tito 2:11–14",
+    "introducao": "Tito 2:11–14 descreve a graça de Deus como manifestada para a salvação e como aquilo que ensina os leitores a renunciar à impiedade e viver com domínio próprio, justiça e piedade. O trecho não trata graça como licença para qualquer conduta; sua própria sequência liga graça e formação de uma vida coerente.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Graça: O favor imerecido\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "A graça que se manifestou — Tito 2:11",
+        "conteudo": "O autor afirma que a graça de Deus se manifestou trazendo salvação a todos. O versículo abre o argumento, sem definir a graça por uma tradução lexical de uma palavra isolada."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Graça: O favor imerecido\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Ensino para a vida presente — Tito 2:12",
+        "conteudo": "A graça é descrita como educadora: ela ensina a renunciar à impiedade e aos desejos mundanos e a viver de modo sensato, justo e piedoso. A imagem une dádiva e transformação, não desempenho como preço de salvação."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Esperança e pertencimento — Tito 2:13–14",
+        "conteudo": "O trecho associa a espera pela manifestação da glória de Cristo à redenção de toda iniquidade e à formação de um povo zeloso de boas obras. O argumento prossegue nos versículos seguintes com a orientação de ensinar essas coisas."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Graça: O favor imerecido\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Leia Tito 2:11–15 e marque os verbos que descrevem o que a graça realiza e o que ensina. Isso ajuda a evitar tanto reduzir graça a uma palavra abstrata quanto tratá-la como justificativa para indiferença ética.",
+    "conclusao": "Em Tito 2, a graça aparece como fonte de salvação e como formação para uma vida justa e piedosa. Essa síntese acompanha o argumento da carta, sem pretender esgotar todas as interpretações cristãs do termo.",
     "relacionados": [
       "cont_alianca_o_pacto_34",
       "cont_redencao_o_resg_35",
       "cont_santidade_separ_36"
+    ],
+    "referenciasBiblicas": [
+      "Tito 2:11–14"
     ]
   },
   {
@@ -1299,106 +1327,116 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
   {
     "id": "cont_arrependimento__38",
     "categoria": "Palavras da Bíblia",
-    "titulo": "Arrependimento: Mudança de mente",
+    "titulo": "Arrependimento e frutos coerentes",
     "slug": "arrependimento-mudanca-de-mente",
     "imagem": "/images/conteudos/arrependimento-mudanca-de-mente.jpg",
-    "resumo": "Um estudo aprofundado sobre Arrependimento: Mudança de mente, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Lucas 3:7–14; Atos 3:19 com atenção ao argumento e ao alcance da passagem.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "4 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Arrependimento: Mudança de mente\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Lucas 3:7–14; Atos 3:19",
+    "introducao": "O título antigo definia arrependimento como “mudança de mente”, uma simplificação que pode confundir o leitor com uma afirmação lexical. Lucas 3:7–14 registra João Batista chamando seus ouvintes a produzir frutos coerentes com o arrependimento e oferece exemplos concretos. Atos 3:19 também liga arrependimento a voltar-se para Deus.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Arrependimento: Mudança de mente\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "O chamado de João — Lucas 3:7–9",
+        "conteudo": "João fala a quem vem para ser batizado e adverte contra confiar apenas na descendência de Abraão. Ele pede frutos dignos do arrependimento. O foco do trecho está na resposta prática, não numa definição por etimologia."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Arrependimento: Mudança de mente\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Exemplos concretos — Lucas 3:10–14",
+        "conteudo": "As pessoas perguntam o que devem fazer. João orienta quem tem roupas ou alimento a compartilhar, cobradores de impostos a não exigir além do determinado e soldados a não extorquir nem acusar falsamente. A narrativa ilustra frutos em situações específicas."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Arrependimento em Atos — Atos 3:19",
+        "conteudo": "Pedro chama os ouvintes a arrepender-se e voltar-se para Deus, no contexto de seu discurso sobre Jesus. A passagem usa a linguagem de mudança de rumo; deve ser lida dentro do apelo dirigido àquela audiência."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Arrependimento: Mudança de mente\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Ao estudar o tema, anote as ações concretas que a passagem associa ao arrependimento. Não transforme os exemplos de João em uma lista universal exaustiva; eles ilustram o chamado diante das situações relatadas.",
+    "conclusao": "Lucas apresenta arrependimento ligado a frutos observáveis, e Atos o associa a voltar-se para Deus. Por isso, o título foi ajustado para descrever o recorte textual, sem depender de uma definição lexical simplista.",
     "relacionados": [
       "cont_graca_o_favor_i_33",
       "cont_alianca_o_pacto_34",
       "cont_redencao_o_resg_35"
+    ],
+    "referenciasBiblicas": [
+      "Lucas 3:7–14",
+      "Atos 3:19"
     ]
   },
   {
     "id": "cont_misericordia_o__39",
     "categoria": "Palavras da Bíblia",
-    "titulo": "Misericórdia: O amor que poupa",
+    "titulo": "A misericórdia de Deus no Salmo 103",
     "slug": "misericordia-o-amor-que-poupa",
     "imagem": "/images/conteudos/misericordia-o-amor-que-poupa.svg",
-    "resumo": "Um estudo aprofundado sobre Misericórdia: O amor que poupa, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Salmos 103:8–14 com atenção ao argumento e ao alcance da passagem.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "4 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Misericórdia: O amor que poupa\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Salmos 103:8–14",
+    "introducao": "Salmos 103:8–14 descreve o Senhor como compassivo e misericordioso, paciente e grande em amor. O poema usa imagens de distância, perdão e cuidado para falar da relação de Deus com os que o temem. A leitura deve acompanhar as comparações do salmista, sem convertê-las em promessa de que toda consequência ou sofrimento desaparecerá.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Misericórdia: O amor que poupa\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "O caráter descrito no poema — Salmos 103:8–10",
+        "conteudo": "O salmista declara que o Senhor é compassivo e misericordioso, lento para a ira e grande em amor. Diz também que Deus não acusa para sempre nem retribui segundo as iniquidades. Essas linhas são louvor poético e não uma negação de responsabilidade ou justiça."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Misericórdia: O amor que poupa\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Imagens de distância — Salmos 103:11–12",
+        "conteudo": "O poema compara a grandeza do amor de Deus à altura dos céus e diz que as transgressões são afastadas como o oriente do ocidente. As imagens comunicam amplitude do perdão; não são medidas físicas ou uma teoria sobre a localização do pecado."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Compaixão e fragilidade humana — Salmos 103:13–14",
+        "conteudo": "O salmista compara a compaixão do Senhor à de um pai e recorda que Deus conhece a formação humana e sabe que as pessoas são pó. O trecho combina cuidado e reconhecimento da fragilidade, sem dizer que a vida será isenta de dificuldade."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Misericórdia: O amor que poupa\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Leia os versículos anteriores e posteriores para notar que o salmo alterna louvor, lembrança dos benefícios de Deus e reconhecimento da fragilidade humana. Use suas imagens como poesia, respeitando o que cada comparação comunica.",
+    "conclusao": "Salmos 103 louva a misericórdia e o cuidado de Deus por meio de imagens poéticas. A passagem fala de perdão e compaixão sem prometer ausência de consequências ou sofrimento.",
     "relacionados": [
       "cont_graca_o_favor_i_33",
       "cont_alianca_o_pacto_34",
       "cont_redencao_o_resg_35"
+    ],
+    "referenciasBiblicas": [
+      "Salmos 103:8–14"
     ]
   },
   {
     "id": "cont_reconciliacao_p_40",
     "categoria": "Palavras da Bíblia",
-    "titulo": "Reconciliação: Paz com Deus",
+    "titulo": "Reconciliação com Deus em 2 Coríntios 5",
     "slug": "reconciliacao-paz-com-deus",
     "imagem": "/images/conteudos/reconciliacao-paz-com-deus.jpg",
-    "resumo": "Um estudo aprofundado sobre Reconciliação: Paz com Deus, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de 2 Coríntios 5:16–21 com atenção ao argumento e ao alcance da passagem.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "9 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Reconciliação: Paz com Deus\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "2 Coríntios 5:16–21",
+    "introducao": "Em 2 Coríntios 5:16–21, Paulo descreve a reconciliação como obra de Deus por meio de Cristo e fala do ministério confiado aos apóstolos. O contexto é a missão que Paulo exerce e a mensagem que anuncia. O texto trata diretamente da relação entre Deus e a humanidade; não deve ser usado como ordem automática para vítimas retomarem uma relação insegura com quem lhes fez mal.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Reconciliação: Paz com Deus\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Nova criação e nova perspectiva — 2 Coríntios 5:16–17",
+        "conteudo": "Paulo diz que já não considera ninguém segundo critérios anteriores e que, em Cristo, há nova criação. A afirmação faz parte de seu argumento sobre a mudança inaugurada em Cristo, não de uma negação de memória, discernimento ou responsabilidade."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Reconciliação: Paz com Deus\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Reconciliação como iniciativa de Deus — 2 Coríntios 5:18–19",
+        "conteudo": "O texto atribui a Deus a reconciliação por Cristo e diz que foi confiado aos apóstolos o ministério da reconciliação. Paulo descreve a mensagem de que Deus não imputa aos reconciliados as suas transgressões."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "O apelo apostólico — 2 Coríntios 5:20–21",
+        "conteudo": "Paulo se apresenta como embaixador e apela para que os ouvintes se reconciliem com Deus. O foco imediato é o anúncio apostólico. Aplicar o termo a conflitos interpessoais exige outra análise; esta passagem, por si só, não manda retomar contato em situação de abuso."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Reconciliação: Paz com Deus\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Ao ler o trecho, identifique quem reconcilia, por meio de quem e a quem Paulo dirige seu apelo. Não transfira automaticamente a reconciliação entre Deus e humanidade para decisões de segurança em relações pessoais.",
+    "conclusao": "2 Coríntios 5 apresenta a reconciliação com Deus como iniciativa divina em Cristo e relaciona essa mensagem ao ministério apostólico de Paulo. O texto não deve ser usado para pressionar alguém a voltar a uma relação insegura.",
     "relacionados": [
       "cont_graca_o_favor_i_33",
       "cont_alianca_o_pacto_34",
       "cont_redencao_o_resg_35"
+    ],
+    "referenciasBiblicas": [
+      "2 Coríntios 5:16–21"
     ]
   },
   {
@@ -1442,33 +1480,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Por que Jesus ensinava por parábolas?",
     "slug": "por-que-jesus-ensinava-por-parabolas",
     "imagem": "/images/conteudos/por-que-jesus-ensinava-por-parabolas.jpg",
-    "resumo": "Um estudo aprofundado sobre Por que Jesus ensinava por parábolas?, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Mateus 13:10–17 com atenção ao contexto, às imagens e à conclusão apresentada no próprio texto.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "6 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Por que Jesus ensinava por parábolas?\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Mateus 13:10–17",
+    "introducao": "Os discípulos perguntam por que Jesus fala ao povo por parábolas. A resposta de Mateus 13 relaciona as histórias à recepção do ensino sobre o Reino, cita Isaías a respeito de quem ouve sem compreender e declara bem-aventurados os discípulos que veem e ouvem. A passagem deve ser lida junto da parábola do semeador e de sua explicação.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Por que Jesus ensinava por parábolas?\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "A pergunta — Mateus 13:10–12",
+        "conteudo": "Os discípulos perguntam por que Jesus fala em parábolas. Jesus responde distinguindo a recepção dos mistérios do Reino e cita o princípio de que a quem tem será dado. A resposta surge imediatamente após a parábola do semeador."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Por que Jesus ensinava por parábolas?\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "A citação de Isaías — Mateus 13:13–15",
+        "conteudo": "Jesus descreve pessoas que ouvem sem compreender e cita Isaías. No argumento de Mateus, a citação caracteriza a resposta daquele público à mensagem. Lida isoladamente, ela pode levar a uma conclusão mais ampla que o próprio contexto não estabelece."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "O privilégio dos discípulos — Mateus 13:16–17",
+        "conteudo": "Jesus chama bem-aventurados os olhos e ouvidos dos discípulos, que veem e ouvem aquilo que profetas e justos desejaram. Ainda assim, eles fazem perguntas ao longo do capítulo. A passagem apresenta o privilégio de testemunhar o Reino sem dizer que já compreendiam tudo."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Por que Jesus ensinava por parábolas?\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "No contexto do capítulo, ouvir e compreender são temas centrais: a parábola do semeador apresenta diferentes respostas e os versículos 18–23 explicam as imagens. Mateus 13:10–17 não deve ser convertido numa regra isolada para todas as parábolas dos Evangelhos nem numa afirmação de que toda pessoa está impedida de compreender.",
+    "conclusao": "A resposta de Jesus aborda uma pergunta situada em Mateus 13. Ler o capítulo, incluindo a parábola e sua explicação, ajuda a entender como revelação e resposta dos ouvintes se relacionam.",
     "relacionados": [
       "cont_por_que_existem_41",
       "cont_o_que_significa_43",
       "cont_por_que_o_antig_44"
+    ],
+    "referenciasBiblicas": [
+      "Mateus 13:10–17"
     ]
   },
   {
@@ -1477,33 +1518,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "O que significa nascer de novo?",
     "slug": "o-que-significa-nascer-de-novo",
     "imagem": "/images/conteudos/o-que-significa-nascer-de-novo.svg",
-    "resumo": "Um estudo aprofundado sobre O que significa nascer de novo?, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de João 3:1–21 com atenção ao contexto, às imagens e à conclusão apresentada no próprio texto.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "8 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"O que significa nascer de novo?\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "João 3:1–21",
+    "introducao": "Nicodemos procura Jesus e ouve que é necessário nascer de novo para ver o Reino de Deus. Ele entende a frase literalmente e pergunta como isso seria possível. Jesus esclarece que fala do nascimento da água e do Espírito, compara a ação do Espírito ao vento e conduz a conversa à missão do Filho e à resposta de fé.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"O que significa nascer de novo?\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "A incompreensão de Nicodemos — João 3:1–4",
+        "conteudo": "Nicodemos reconhece os sinais de Jesus, mas interpreta “nascer de novo” literalmente e pergunta como isso poderia ocorrer com um adulto. O diálogo usa essa pergunta para esclarecer que Jesus fala de um nascimento que não é produzido por ação física humana."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"O que significa nascer de novo?\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Água, Espírito e vento — João 3:5–8",
+        "conteudo": "Jesus relaciona a entrada no Reino ao nascimento da água e do Espírito e compara a ação do Espírito ao vento: seus efeitos são percebidos, mas sua direção não é controlada pelo observador. O trecho enfatiza a necessidade dessa ação."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "O Filho e a resposta — João 3:9–21",
+        "conteudo": "A conversa avança para a imagem do Filho do Homem levantado, o amor de Deus ao mundo e a resposta de fé. João conclui com a imagem da luz: as obras são expostas ou evitadas. A passagem reúne a ação de Deus e a responsabilidade diante da mensagem."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"O que significa nascer de novo?\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "A passagem não apresenta uma técnica humana para produzir o novo nascimento. Jesus associa essa necessidade à ação do Espírito (João 3:5–8), fala do Filho enviado para salvar o mundo (3:14–17) e descreve a resposta à luz (3:18–21). Acompanhar o diálogo evita separar a expressão do argumento em que aparece.",
+    "conclusao": "João 3 apresenta o novo nascimento, a ação do Espírito e a missão do Filho como partes do mesmo diálogo. Leia as perguntas de Nicodemos e as respostas de Jesus antes de usar a expressão como resumo doutrinário.",
     "relacionados": [
       "cont_por_que_existem_41",
       "cont_por_que_jesus_e_42",
       "cont_por_que_o_antig_44"
+    ],
+    "referenciasBiblicas": [
+      "João 3:1–21"
     ]
   },
   {
@@ -1512,33 +1556,37 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Por que o Antigo Testamento é importante?",
     "slug": "por-que-o-antigo-testamento-e-importante",
     "imagem": "/images/conteudos/por-que-o-antigo-testamento-e-importante.jpg",
-    "resumo": "Um estudo aprofundado sobre Por que o Antigo Testamento é importante?, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Resposta bíblica delimitada a Lucas 24:25–27, 44–47; 2 Timóteo 3:14–17, com atenção ao gênero e ao contexto de cada passagem.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "8 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Por que o Antigo Testamento é importante?\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Lucas 24:25–27, 44–47; 2 Timóteo 3:14–17",
+    "introducao": "Na Bíblia cristã, o Antigo Testamento reúne as Escrituras que Jesus e os primeiros cristãos liam e citavam. Em Lucas 24, Jesus interpreta acontecimentos à luz de Moisés e dos Profetas; em 2 Timóteo 3, o autor lembra a Timóteo as Escrituras conhecidas desde a infância e afirma seu valor para ensinar e preparar. Os textos mostram continuidade de leitura, sem exigir que cada passagem seja retirada de seu contexto original.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Por que o Antigo Testamento é importante?\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "As Escrituras no relato de Lucas — Lucas 24:25–27, 44–47",
+        "conteudo": "Jesus conversa com os discípulos sobre Moisés, os Profetas e os Salmos, relacionando as Escrituras ao sofrimento e à ressurreição do Cristo. O trecho mostra uma leitura cristã dessas Escrituras à luz dos acontecimentos narrados no Evangelho."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Por que o Antigo Testamento é importante?\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "As Escrituras na formação de Timóteo — 2 Timóteo 3:14–17",
+        "conteudo": "A carta lembra que Timóteo conhece desde a infância as “sagradas letras” e afirma que elas podem torná-lo sábio para a salvação pela fé em Cristo. Também descreve seu uso para ensinar, corrigir e instruir."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Importância com leitura contextual",
+        "conteudo": "Essas passagens mostram que as Escrituras de Israel eram fundamentais para Jesus e para a formação cristã. Isso não significa que cada lei, poema ou narrativa tenha o mesmo gênero ou seja aplicada sem atenção ao contexto e à forma literária."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Por que o Antigo Testamento é importante?\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Ao estudar uma passagem do Antigo Testamento, observe primeiro seu lugar no próprio livro e gênero. Depois, se fizer uma leitura cristológica, compare com o modo como o Novo Testamento retoma a passagem e identifique a ligação textual apresentada.",
+    "conclusao": "Lucas e 2 Timóteo demonstram a importância das Escrituras de Israel para a interpretação de Jesus e para o ensino cristão primitivo. A leitura deve preservar tanto essa relevância quanto os contextos próprios dos textos.",
     "relacionados": [
       "cont_por_que_existem_41",
       "cont_por_que_jesus_e_42",
       "cont_o_que_significa_43"
+    ],
+    "referenciasBiblicas": [
+      "Lucas 24:25–27, 44–47",
+      "2 Timóteo 3:14–17"
     ]
   },
   {
@@ -1547,33 +1595,37 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "O que significa Reino de Deus?",
     "slug": "o-que-significa-reino-de-deus",
     "imagem": "/images/conteudos/o-que-significa-reino-de-deus.svg",
-    "resumo": "Um estudo aprofundado sobre O que significa Reino de Deus?, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Resposta bíblica delimitada a Marcos 1:14–15; Lucas 4:43, com atenção ao gênero e ao contexto de cada passagem.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "4 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"O que significa Reino de Deus?\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Marcos 1:14–15; Lucas 4:43",
+    "introducao": "Nos Evangelhos, “Reino de Deus” aparece como tema central da pregação de Jesus. Marcos 1:14–15 relata o anúncio de que o Reino se aproximou e chama à conversão e à fé no evangelho. Em Lucas 4:43, Jesus diz que foi enviado para anunciar o Reino. Esses trechos mostram sua importância, embora não ofereçam uma definição abstrata única.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"O que significa Reino de Deus?\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "O anúncio em Marcos — Marcos 1:14–15",
+        "conteudo": "Depois da prisão de João, Jesus anuncia que o tempo se cumpriu e o Reino de Deus se aproximou. O chamado que acompanha o anúncio é arrepender-se e crer no evangelho. O texto liga Reino à missão pública de Jesus."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"O que significa Reino de Deus?\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "A missão em Lucas — Lucas 4:42–44",
+        "conteudo": "Quando a multidão tenta retê-lo, Jesus afirma que deve anunciar o Reino também a outras cidades, pois para isso foi enviado. A passagem apresenta o Reino como parte de sua missão itinerante, não como um lugar geográfico que o trecho descreva em detalhes."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Uma síntese delimitada",
+        "conteudo": "Os dois textos associam o Reino à ação e à mensagem de Jesus e à resposta de seus ouvintes. Outras passagens desenvolvem aspectos distintos por parábolas, curas e instruções; por isso, não reduza o tema a uma definição baseada num único versículo."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"O que significa Reino de Deus?\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Leia Marcos 1:14–15 e Lucas 4:42–44 e registre o que cada texto diz sobre anúncio, missão e resposta. Ao estudar outras passagens, confira se o foco é parábola, ação ou ensino antes de montar uma definição mais ampla.",
+    "conclusao": "Os trechos apresentam o Reino de Deus como tema da missão e do anúncio de Jesus. Esta síntese é limitada a essas passagens e não substitui uma leitura mais ampla dos Evangelhos.",
     "relacionados": [
       "cont_por_que_existem_41",
       "cont_por_que_jesus_e_42",
       "cont_o_que_significa_43"
+    ],
+    "referenciasBiblicas": [
+      "Marcos 1:14–15",
+      "Lucas 4:43"
     ]
   },
   {
@@ -1617,33 +1669,38 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Por que a Bíblia possui diferentes gêneros?",
     "slug": "por-que-a-biblia-possui-diferentes-generos",
     "imagem": "/images/conteudos/por-que-a-biblia-possui-diferentes-generos.svg",
-    "resumo": "Um estudo aprofundado sobre Por que a Bíblia possui diferentes gêneros?, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Resposta bíblica delimitada a Salmos 1:1–3; Lucas 10:25–37; Romanos 12:1–2, com atenção ao gênero e ao contexto de cada passagem.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "8 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Por que a Bíblia possui diferentes gêneros?\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Salmos 1:1–3; Lucas 10:25–37; Romanos 12:1–2",
+    "introducao": "A Bíblia contém textos de formas diversas: narrativas, poemas, leis, profecias, parábolas e cartas, entre outras. Essa variedade aparece no modo como os próprios livros falam. Salmos 1 usa imagens poéticas; Lucas 10 contém uma parábola dentro de um diálogo; Romanos 12 apresenta exortações numa carta. Reconhecer a forma ajuda a entender como ler cada passagem.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Por que a Bíblia possui diferentes gêneros?\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Poema e imagem — Salmos 1:1–3",
+        "conteudo": "O salmo compara a pessoa que medita na instrução do Senhor a uma árvore plantada junto a correntes de água. A imagem comunica estabilidade e fruto; não é uma descrição botânica nem uma promessa de prosperidade material."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Por que a Bíblia possui diferentes gêneros?\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Parábola dentro de uma conversa — Lucas 10:25–37",
+        "conteudo": "A história do samaritano responde a perguntas feitas a Jesus e termina com uma ordem. Perceber que é uma parábola dentro de um diálogo ajuda a acompanhar sua função e evita transformar cada detalhe em símbolo independente."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Exortação numa carta — Romanos 12:1–2",
+        "conteudo": "Paulo dirige uma exortação aos leitores sobre oferecer a vida a Deus e renovar a mente. Como parte de uma carta, o trecho se conecta ao argumento anterior e às orientações seguintes; não é um provérbio solto."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Por que a Bíblia possui diferentes gêneros?\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Antes de interpretar um trecho, identifique sua forma e leia a unidade completa. Pergunte se as imagens são poéticas, se a história responde a uma pergunta ou se o autor desenvolve um argumento para seus leitores.",
+    "conclusao": "Gêneros diferentes usam recursos diferentes. Reconhecê-los não resolve sozinho toda interpretação, mas ajuda a evitar leituras literais inadequadas ou aplicações fora do argumento.",
     "relacionados": [
       "cont_por_que_existem_41",
       "cont_por_que_jesus_e_42",
       "cont_o_que_significa_43"
+    ],
+    "referenciasBiblicas": [
+      "Salmos 1:1–3",
+      "Lucas 10:25–37",
+      "Romanos 12:1–2"
     ]
   },
   {
@@ -1652,33 +1709,37 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "O que significa temer a Deus?",
     "slug": "o-que-significa-temer-a-deus",
     "imagem": "/images/conteudos/o-que-significa-temer-a-deus.jpg",
-    "resumo": "Um estudo aprofundado sobre O que significa temer a Deus?, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Resposta bíblica delimitada a Provérbios 1:7; Eclesiastes 12:13–14, com atenção ao gênero e ao contexto de cada passagem.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "11 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"O que significa temer a Deus?\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Provérbios 1:7; Eclesiastes 12:13–14",
+    "introducao": "“Temer a Deus” aparece em diferentes gêneros e contextos bíblicos. Provérbios 1:7 liga o temor do Senhor ao princípio do conhecimento; Eclesiastes 12:13–14 conclui o livro com o chamado a temer a Deus e guardar seus mandamentos. Lidos em conjunto, os textos associam o tema à sabedoria e à conduta, não apenas a uma sensação de pavor.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"O que significa temer a Deus?\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Sabedoria e conhecimento — Provérbios 1:7",
+        "conteudo": "O provérbio afirma que o temor do Senhor é o princípio do conhecimento e contrasta essa postura com a rejeição da sabedoria e da instrução. O versículo abre uma coleção de conselhos; não funciona como definição psicológica completa da expressão."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"O que significa temer a Deus?\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "O encerramento de Eclesiastes — Eclesiastes 12:13–14",
+        "conteudo": "A conclusão do livro une temer a Deus e guardar seus mandamentos, lembrando que Deus julgará as obras. A expressão aparece em ligação com reverência e responsabilidade diante de Deus."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Ler pelo contexto",
+        "conteudo": "A síntese entre esses textos é que temor de Deus orienta a busca de sabedoria e uma vida responsável. Como a Bíblia usa o tema em diversos gêneros, leia cada ocorrência em sua unidade, sem assumir que todas descrevem exatamente a mesma emoção."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"O que significa temer a Deus?\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Ao encontrar a expressão em outro livro, anote o que vem junto dela: sabedoria, obediência, culto ou julgamento. Esse contexto ajuda a perceber o sentido naquela passagem antes de aplicar o termo a uma situação atual.",
+    "conclusao": "Provérbios e Eclesiastes conectam o temor de Deus a sabedoria, instrução e conduta. O contexto de cada passagem deve guiar uma interpretação mais específica.",
     "relacionados": [
       "cont_por_que_existem_41",
       "cont_por_que_jesus_e_42",
       "cont_o_que_significa_43"
+    ],
+    "referenciasBiblicas": [
+      "Provérbios 1:7",
+      "Eclesiastes 12:13–14"
     ]
   },
   {
@@ -2807,33 +2868,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "A parábola do Semeador",
     "slug": "a-parabola-do-semeador",
     "imagem": "/images/conteudos/a-parabola-do-semeador.svg",
-    "resumo": "Um estudo aprofundado sobre A parábola do Semeador, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Mateus 13:1–23 com atenção ao contexto, às imagens e à conclusão apresentada no próprio texto.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "6 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"A parábola do Semeador\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Mateus 13:1–23",
+    "introducao": "A parábola descreve uma mesma semeadura em quatro terrenos e, nos versículos 18–23, Jesus explica as imagens. O tema não é uma mudança na semente, mas diferentes respostas à palavra do Reino: há quem não compreenda, quem não crie raiz, quem seja sufocado por preocupações e quem ouça, compreenda e frutifique.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"A parábola do Semeador\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "A narrativa — Mateus 13:1–9",
+        "conteudo": "A semente cai em quatro terrenos e os resultados diferem. O convite “quem tem ouvidos, ouça” prepara a explicação. A parábola não compara sementes distintas: o contraste está na recepção."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"A parábola do Semeador\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "A explicação de Jesus — Mateus 13:18–23",
+        "conteudo": "Jesus identifica a semente como a palavra do Reino. O caminho representa falta de compreensão; o terreno pedregoso, ausência de raiz; os espinhos, sufocamento por preocupações; a boa terra, escuta que frutifica."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "O contraste central",
+        "conteudo": "A explicação menciona compreensão, perseverança durante a aflição e preocupações que sufocam. Ela não quantifica uma medida obrigatória de fruto. Esses limites vêm do texto e ajudam a evitar aplicações que a passagem não faz."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"A parábola do Semeador\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Leia primeiro a cena (13:1–9) e depois a explicação de Jesus (13:18–23). O caminho, o terreno pedregoso, os espinhos e a boa terra recebem correspondências explícitas; não é necessário inventar sentidos para cada detalhe. A passagem menciona falta de compreensão, aflição, preocupação e fruto.",
+    "conclusao": "A parábola chama a examinar como a palavra é ouvida e que fruto resulta dessa recepção. Sua interpretação deve permanecer ligada à explicação fornecida no próprio capítulo.",
     "relacionados": [
       "cont_o_bom_samaritan_82",
       "cont_o_filho_prodigo_83",
       "cont_a_ovelha_perdid_84"
+    ],
+    "referenciasBiblicas": [
+      "Mateus 13:1–23"
     ]
   },
   {
@@ -2842,33 +2906,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "O Bom Samaritano",
     "slug": "o-bom-samaritano",
     "imagem": "/images/conteudos/o-bom-samaritano.jpg",
-    "resumo": "Um estudo aprofundado sobre O Bom Samaritano, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Lucas 10:25–37 com atenção ao contexto, às imagens e à conclusão apresentada no próprio texto.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "6 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"O Bom Samaritano\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Lucas 10:25–37",
+    "introducao": "A conversa começa com uma pergunta sobre a vida eterna e segue com a tentativa de definir quem é o próximo. Jesus narra o encontro de um homem ferido com três viajantes e conclui perguntando qual deles agiu como próximo. A resposta desloca o foco da classificação de pessoas para a prática da misericórdia.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"O Bom Samaritano\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "A pergunta — Lucas 10:25–29",
+        "conteudo": "O interlocutor pergunta sobre a vida eterna, cita o amor a Deus e ao próximo e pergunta quem é seu próximo. Lucas observa que queria justificar-se. Jesus responde com uma história em vez de estabelecer uma lista de grupos."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"O Bom Samaritano\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "O cuidado na estrada — Lucas 10:30–35",
+        "conteudo": "O samaritano vê o homem ferido, compadece-se, trata as feridas, transporta-o, paga a hospedagem e combina cuidado continuado. Sacerdote e levita passam adiante. A narrativa descreve ações, sem atribuir a mesma conduta a todos os membros desses grupos."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "A conclusão — Lucas 10:36–37",
+        "conteudo": "Jesus pergunta quem se tornou próximo do homem ferido. O interlocutor responde que foi quem agiu com misericórdia; Jesus conclui: “vai e faze o mesmo”. O foco se desloca da definição abstrata do próximo para a ação misericordiosa."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"O Bom Samaritano\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "O sacerdote e o levita passam adiante. O samaritano vê o homem, compadece-se, trata suas feridas, leva-o a uma hospedaria e providencia continuidade para o cuidado. Jesus encerra com a ordem “vai e faze o mesmo”. A narrativa não autoriza generalizações sobre grupos étnicos atuais; seu exemplo é uma sequência concreta de cuidado.",
+    "conclusao": "Lucas 10:25–37 liga a pergunta “quem é o meu próximo?” à ação de quem demonstra misericórdia. Leia também as perguntas que antecedem a parábola para acompanhar o argumento completo.",
     "relacionados": [
       "cont_a_parabola_do_s_81",
       "cont_o_filho_prodigo_83",
       "cont_a_ovelha_perdid_84"
+    ],
+    "referenciasBiblicas": [
+      "Lucas 10:25–37"
     ]
   },
   {
@@ -2877,33 +2944,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "O Filho Pródigo",
     "slug": "o-filho-prodigo",
     "imagem": "/images/conteudos/o-filho-prodigo.svg",
-    "resumo": "Um estudo aprofundado sobre O Filho Pródigo, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Lucas 15:11–32 com atenção ao contexto, às imagens e à conclusão apresentada no próprio texto.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "7 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"O Filho Pródigo\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Lucas 15:11–32",
+    "introducao": "Esta parábola integra a resposta de Jesus à crítica de que recebe pecadores e come com eles (Lucas 15:1–2). O filho mais novo parte, perde os bens e retorna; o pai o recebe e celebra. A narrativa, porém, não termina aí: o filho mais velho se recusa a entrar na festa, e o pai também vai ao seu encontro.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"O Filho Pródigo\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "A saída — Lucas 15:11–16",
+        "conteudo": "O filho mais novo pede sua parte da herança, parte para longe e a desperdiça. A fome e o trabalho cuidando de porcos mostram sua situação. A narrativa descreve as escolhas desse personagem; não explica todo sofrimento ou pobreza por uma causa moral."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"O Filho Pródigo\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "O retorno — Lucas 15:17–24",
+        "conteudo": "O filho decide voltar e reconhece seu pecado. O pai corre ao encontro, abraça-o e organiza uma festa. A roupa, o anel, as sandálias e a refeição expressam a recepção que o pai oferece; ele resume o reencontro como estar perdido e ser encontrado."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "O filho mais velho — Lucas 15:25–32",
+        "conteudo": "O irmão se irrita e não quer entrar. O pai também sai para falar com ele e explica a celebração. O final mantém aberta a resposta do filho mais velho, ampliando a parábola para quem resiste à alegria pelo retorno."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"O Filho Pródigo\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "O pai descreve o retorno como passagem de estar perdido a ser encontrado e organiza uma celebração. O irmão mais velho protesta por considerar injusto o acolhimento. A resposta do pai reafirma a relação entre eles e explica a alegria. Assim, a história trata tanto do retorno quanto da resistência à celebração da restauração.",
+    "conclusao": "O contexto de Lucas 15 e o diálogo final ampliam a leitura para além do filho mais novo. A parábola responde à crítica inicial e deixa diante do ouvinte o convite do pai para participar da alegria.",
     "relacionados": [
       "cont_a_parabola_do_s_81",
       "cont_o_bom_samaritan_82",
       "cont_a_ovelha_perdid_84"
+    ],
+    "referenciasBiblicas": [
+      "Lucas 15:11–32"
     ]
   },
   {
@@ -2912,33 +2982,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "A Ovelha Perdida",
     "slug": "a-ovelha-perdida",
     "imagem": "/images/conteudos/a-ovelha-perdida.jpg",
-    "resumo": "Um estudo aprofundado sobre A Ovelha Perdida, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Lucas 15:1–7 com atenção ao contexto, às imagens e à conclusão apresentada no próprio texto.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "4 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"A Ovelha Perdida\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Lucas 15:1–7",
+    "introducao": "Publicanos e pecadores se aproximam de Jesus, enquanto fariseus e escribas criticam seu acolhimento. Jesus conta a história de um pastor que procura uma ovelha perdida, encontra-a e chama outros para celebrar. No versículo 7, interpreta a alegria como a alegria no céu por um pecador que se arrepende.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"A Ovelha Perdida\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "A crítica que provoca a resposta — Lucas 15:1–2",
+        "conteudo": "Pecadores se aproximam de Jesus e líderes religiosos criticam que ele os recebe. Esse cenário explica por que a história fala de busca e alegria: Jesus está respondendo a uma acusação sobre seu acolhimento."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"A Ovelha Perdida\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "A busca — Lucas 15:3–6",
+        "conteudo": "O pastor percebe que uma ovelha se perdeu, vai atrás dela até encontrá-la e a carrega de volta. Em seguida, chama amigos e vizinhos para celebrar. A sequência da parábola é iniciativa, encontro e alegria compartilhada."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "A interpretação — Lucas 15:7",
+        "conteudo": "Jesus relaciona a alegria pelo reencontro à alegria no céu por um pecador que se arrepende. Essa aplicação explícita delimita a leitura; a história não promete que toda perda material ou relacional será revertida da mesma forma."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"A Ovelha Perdida\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "A sequência narrativa é busca, encontro e celebração. A conclusão de Jesus fornece a chave de leitura e impede que a parábola seja reduzida a uma promessa sobre recuperar bens ou pessoas em qualquer circunstância. A história responde à reclamação registrada no início do capítulo.",
+    "conclusao": "Leia Lucas 15:1–7 como uma unidade: o público e a crítica dos primeiros versículos ajudam a compreender por que Jesus conta a parábola e como ele mesmo a aplica.",
     "relacionados": [
       "cont_a_parabola_do_s_81",
       "cont_o_bom_samaritan_82",
       "cont_o_filho_prodigo_83"
+    ],
+    "referenciasBiblicas": [
+      "Lucas 15:1–7"
     ]
   },
   {
@@ -2947,68 +3020,74 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "A Dracma Perdida",
     "slug": "a-dracma-perdida",
     "imagem": "/images/conteudos/a-dracma-perdida.svg",
-    "resumo": "Um estudo aprofundado sobre A Dracma Perdida, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Lucas 15:8–10 com atenção ao contexto, às imagens e à conclusão apresentada no próprio texto.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "5 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"A Dracma Perdida\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Lucas 15:8–10",
+    "introducao": "Na segunda parábola de Lucas 15, uma mulher perde uma moeda, acende uma candeia, varre a casa e procura cuidadosamente até encontrá-la. Ela chama amigas e vizinhas para celebrar. Jesus explica a imagem no versículo 10: há alegria diante dos anjos de Deus por um pecador que se arrepende.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"A Dracma Perdida\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "A perda e a procura — Lucas 15:8",
+        "conteudo": "A mulher perde uma de suas dez moedas, acende uma candeia, varre a casa e procura cuidadosamente até encontrá-la. O texto não informa valor exato, salário ou costume matrimonial ligado à moeda; tais dados precisariam de fontes históricas próprias."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"A Dracma Perdida\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "A alegria compartilhada — Lucas 15:9",
+        "conteudo": "Depois de encontrar a moeda, a mulher chama amigas e vizinhas para celebrar. A cena repete o movimento da parábola anterior em Lucas 15: perda, busca, reencontro e alegria."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "A aplicação de Jesus — Lucas 15:10",
+        "conteudo": "Jesus associa a celebração à alegria diante dos anjos de Deus por um pecador que se arrepende. A conclusão é a referência interpretativa principal; o texto não identifica a moeda com riqueza material ou com uma pessoa específica."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"A Dracma Perdida\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "A passagem destaca busca cuidadosa, reencontro e alegria compartilhada. Ela não informa o valor exato da moeda, nem diz que representava dote ou salário; essas afirmações exigiriam fontes externas. A interpretação explícita de Jesus é sobre arrependimento, em continuidade com a parábola anterior.",
+    "conclusao": "A conclusão dada por Jesus deve orientar o estudo: a moeda perdida ilustra alegria pelo arrependimento. Comparar Lucas 15:3–7 e 15:8–10 mostra a repetição desse tema.",
     "relacionados": [
       "cont_a_parabola_do_s_81",
       "cont_o_bom_samaritan_82",
       "cont_o_filho_prodigo_83"
+    ],
+    "referenciasBiblicas": [
+      "Lucas 15:8–10"
     ]
   },
   {
     "id": "cont_os_dez_talentos_86",
     "categoria": "Parábolas",
-    "titulo": "Os Dez Talentos",
+    "titulo": "A parábola dos talentos",
     "slug": "os-dez-talentos",
     "imagem": "/images/conteudos/os-dez-talentos.jpg",
-    "resumo": "Um estudo aprofundado sobre Os Dez Talentos, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Por que a parábola dos talentos apresenta três servos e quantias confiadas, não dez personagens nem uma fórmula de prosperidade.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "7 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Os Dez Talentos\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Mateus 25:14–30",
+    "introducao": "O título tradicional “parábola dos talentos” pode induzir a pensar em dez pessoas ou em aptidões pessoais. Em Mateus 25:14–30, porém, aparecem três servos, e “talentos” são quantias confiadas pelo senhor. A narrativa integra os ensinos de Jesus sobre estar preparado e agir enquanto se aguarda sua volta.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Os Dez Talentos\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "A entrega dos bens — Mateus 25:14–18",
+        "conteudo": "O senhor confia quantias diferentes a três servos, conforme a capacidade de cada um, e parte. Dois negociam o que receberam; o terceiro esconde a quantia. O relato não diz que todos receberam a mesma soma."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Os Dez Talentos\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "O acerto de contas — Mateus 25:19–27",
+        "conteudo": "Depois de muito tempo, o senhor retorna e pede contas. Os dois primeiros apresentam ganhos e recebem elogio; o terceiro explica que teve medo e escondeu o dinheiro. O contraste inclui tanto a ação dos servos quanto a justificativa do que nada fez."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "A conclusão da parábola — Mateus 25:28–30",
+        "conteudo": "O senhor responde à atitude do terceiro servo e encerra com uma imagem de exclusão. A leitura deve respeitar o tom de prestação de contas da narrativa. A palavra “talento” aqui não equivale automaticamente a habilidade artística ou profissional no uso moderno."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Os Dez Talentos\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Ao estudar ou ensinar a parábola, explique que há três servos e que o talento é uma quantia confiada na história. Leia junto de Mateus 25:1–13 e 31–46, sem transformar a narrativa em fórmula de enriquecimento.",
+    "conclusao": "Mateus 25:14–30 destaca responsabilidade pelo que foi confiado e prestação de contas. O contexto trata da vigilância e da resposta enquanto se espera, não de prometer prosperidade financeira.",
     "relacionados": [
       "cont_a_parabola_do_s_81",
       "cont_o_bom_samaritan_82",
       "cont_o_filho_prodigo_83"
+    ],
+    "referenciasBiblicas": [
+      "Mateus 25:14–30"
     ]
   },
   {
@@ -3017,33 +3096,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "As Dez Virgens",
     "slug": "as-dez-virgens",
     "imagem": "/images/conteudos/as-dez-virgens.svg",
-    "resumo": "Um estudo aprofundado sobre As Dez Virgens, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "A demora do noivo, a preparação das dez virgens e o chamado à vigilância em Mateus 25:1–13.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "11 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"As Dez Virgens\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Mateus 25:1–13",
+    "introducao": "Em Mateus 25:1–13, Jesus conta a parábola de dez virgens que saem ao encontro do noivo. Cinco são descritas como prudentes e cinco como insensatas porque algumas levam reserva de óleo e outras não. A demora do noivo e a chegada inesperada estruturam o ensino, que termina com um chamado à vigilância.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"As Dez Virgens\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "A preparação — Mateus 25:1–5",
+        "conteudo": "As dez levam lâmpadas, mas apenas cinco trazem óleo reserva. Como o noivo demora, todas adormecem. O texto não censura o sono: a diferença destacada aparece na preparação, não no fato de terem dormido."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"As Dez Virgens\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "A chegada e a separação — Mateus 25:6–10",
+        "conteudo": "À meia-noite anuncia-se a chegada do noivo. As prudentes conseguem preparar as lâmpadas; as outras saem para comprar óleo e chegam depois que a porta foi fechada. A narrativa ressalta que a oportunidade não fica aberta indefinidamente."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "O chamado final — Mateus 25:11–13",
+        "conteudo": "As que chegam tarde pedem entrada, mas recebem a resposta de que não são conhecidas. Jesus conclui: “vigiai”, pois os discípulos não sabem o dia nem a hora. A passagem não fornece uma data ou cronograma para calcular o momento da chegada."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"As Dez Virgens\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Leia Mateus 24:36–25:13 e observe como a parábola desenvolve o tema de estar preparado. Use a conclusão de Jesus como limite: a ênfase é vigilância, não cálculo de datas ou identificação de personagens atuais.",
+    "conclusao": "A parábola contrasta preparação e despreparo diante de uma chegada cujo momento não é conhecido. Jesus a conclui com um chamado à vigilância, sem oferecer um calendário profético.",
     "relacionados": [
       "cont_a_parabola_do_s_81",
       "cont_o_bom_samaritan_82",
       "cont_o_filho_prodigo_83"
+    ],
+    "referenciasBiblicas": [
+      "Mateus 25:1–13"
     ]
   },
   {
@@ -3052,33 +3134,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "O Fariseu e o Publicano",
     "slug": "o-fariseu-e-o-publicano",
     "imagem": "/images/conteudos/o-fariseu-e-o-publicano.jpg",
-    "resumo": "Um estudo aprofundado sobre O Fariseu e o Publicano, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Lucas 18:9–14 com atenção ao contexto, às imagens e à conclusão apresentada no próprio texto.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "5 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"O Fariseu e o Publicano\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Lucas 18:9–14",
+    "introducao": "Lucas identifica o público: pessoas que confiavam na própria justiça e desprezavam os outros. Na parábola, o fariseu enumera suas práticas e compara-se a outras pessoas; o cobrador de impostos pede misericórdia e reconhece seu pecado. Jesus conclui que este voltou para casa justificado e formula o princípio de que quem se exalta será humilhado.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"O Fariseu e o Publicano\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Dois homens oram — Lucas 18:9–13",
+        "conteudo": "O fariseu enumera suas práticas e agradece por não ser como outras pessoas. O cobrador de impostos fica à distância, não ergue os olhos e pede misericórdia. A narrativa contrasta as falas e a postura dos dois diante de Deus."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"O Fariseu e o Publicano\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "A conclusão — Lucas 18:14",
+        "conteudo": "Jesus diz que o cobrador de impostos voltou para casa justificado e formula o princípio de que quem se exalta será humilhado e quem se humilha será exaltado. Essa conclusão orienta o sentido do contraste."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "O público indicado por Lucas",
+        "conteudo": "O versículo 9 diz que a parábola se dirige a quem confiava na própria justiça e desprezava os outros. Isso impede transformar o relato em condenação de todos os fariseus ou de todos os cobradores de impostos."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"O Fariseu e o Publicano\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "O contraste está nas orações e na postura diante de Deus, não numa condenação automática de todos os fariseus ou cobradores de impostos. O versículo 9 explicita o alvo da parábola. O versículo 14 oferece a conclusão que deve controlar a interpretação: humildade diante de Deus, em vez de confiança acompanhada de desprezo pelo próximo.",
+    "conclusao": "A parábola convida à autoavaliação sem transformar os personagens em estereótipos. Preserve o público indicado em Lucas 18:9 e a conclusão de Jesus no versículo 14.",
     "relacionados": [
       "cont_a_parabola_do_s_81",
       "cont_o_bom_samaritan_82",
       "cont_o_filho_prodigo_83"
+    ],
+    "referenciasBiblicas": [
+      "Lucas 18:9–14"
     ]
   },
   {
@@ -3087,33 +3172,37 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Como tomar decisões bíblicas",
     "slug": "como-tomar-decisoes-biblicas",
     "imagem": "/images/conteudos/como-tomar-decisoes-biblicas.svg",
-    "resumo": "Um estudo aprofundado sobre Como tomar decisões bíblicas, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Princípios para planejar com humildade, examinar motivações e reconhecer limites, com base em Provérbios 16 e Tiago 4.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "11 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": true,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Como tomar decisões bíblicas\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Provérbios 16:1–9; Tiago 4:13–17",
+    "introducao": "A Bíblia oferece conselhos para decidir com sabedoria, mas não um algoritmo que revele automaticamente cada escolha. Provérbios 16:1–9 fala de planos humanos e da soberania de Deus; Tiago 4:13–17 adverte contra presumir controle sobre o futuro. Juntos, os textos sustentam planejamento humilde, não passividade ou certeza sobre resultados.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Como tomar decisões bíblicas\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Planos e motivações — Provérbios 16:1–4",
+        "conteudo": "O poema reconhece que as pessoas fazem planos e que Deus pesa os espíritos. O versículo 3 aconselha confiar as obras ao Senhor. O conjunto pede humildade sobre a própria intenção, mas não diz que um plano dará certo só por ser apresentado em oração."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Como tomar decisões bíblicas\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Caminhos e direção — Provérbios 16:5–9",
+        "conteudo": "Provérbios contrapõe orgulho à confiança em Deus e afirma que o coração planeja o caminho enquanto o Senhor dirige os passos. Como literatura sapiencial, o trecho oferece orientação geral, não uma previsão detalhada do futuro de cada pessoa."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "O limite do controle — Tiago 4:13–17",
+        "conteudo": "Tiago critica comerciantes que anunciam planos como se controlassem o dia seguinte. Ele os chama a reconhecer a dependência de Deus e conclui que saber o bem a fazer e não fazê-lo também tem peso. O alvo é a presunção, não o planejamento responsável."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Como tomar decisões bíblicas\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Para uma decisão, descreva opções e consequências, busque conselho e avalie se a escolha é coerente com o bem conhecido. Ore com humildade, mas não trate uma impressão subjetiva como garantia divina de que não haverá dificuldades.",
+    "conclusao": "Provérbios e Tiago orientam a planejar reconhecendo os limites humanos e a responsabilidade moral. Eles não fornecem uma fórmula que elimine incerteza.",
     "relacionados": [
       "cont_a_importancia_d_90",
       "cont_o_poder_do_perd_91",
       "cont_a_virtude_da_hu_92"
+    ],
+    "referenciasBiblicas": [
+      "Provérbios 16:1–9",
+      "Tiago 4:13–17"
     ]
   },
   {
@@ -3227,33 +3316,37 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Uma visão bíblica do trabalho",
     "slug": "uma-visao-biblica-do-trabalho",
     "imagem": "/images/conteudos/uma-visao-biblica-do-trabalho.svg",
-    "resumo": "Um estudo aprofundado sobre Uma visão bíblica do trabalho, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Como Gênesis 2:15 e 1 Tessalonicenses 4:9–12 relacionam trabalho, cuidado e vida responsável.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "11 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Uma visão bíblica do trabalho\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Gênesis 2:15; 1 Tessalonicenses 4:9–12",
+    "introducao": "A Bíblia fala do trabalho em contextos diferentes. Gênesis 2:15 descreve o ser humano colocado no jardim para cultivá-lo e guardá-lo; 1 Tessalonicenses 4:9–12 orienta uma comunidade sobre amor fraternal, vida tranquila e trabalho com as próprias mãos. Esses textos permitem uma reflexão sobre responsabilidade e cuidado, mas não definem uma única profissão ou medem o valor de alguém pela produtividade.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Uma visão bíblica do trabalho\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Cultivar e guardar — Gênesis 2:15",
+        "conteudo": "O versículo apresenta o ser humano no jardim do Éden com a tarefa de cultivá-lo e guardá-lo. É uma cena no início da narrativa de Gênesis; o artigo não transforma essa descrição em afirmação de que toda pessoa tenha as mesmas condições de trabalho."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Uma visão bíblica do trabalho\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Uma orientação à comunidade — 1 Tessalonicenses 4:9–12",
+        "conteudo": "Paulo elogia o amor fraternal dos tessalonicenses e os exorta a viver tranquilamente, cuidar dos próprios assuntos e trabalhar com as mãos. O propósito indicado inclui comportar-se dignamente diante dos de fora e não depender indevidamente dos outros."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Responsabilidade sem reduzir dignidade a emprego",
+        "conteudo": "Os dois textos falam de tarefa e responsabilidade em situações próprias. Não afirmam que desemprego, doença, deficiência ou cuidado não remunerado diminuam o valor de alguém. Aplicações atuais devem considerar as condições e capacidades de cada pessoa."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Uma visão bíblica do trabalho\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Reflita sobre como sua atividade pode contribuir para cuidado e responsabilidade. Se estiver sem trabalho, doente ou responsável por cuidado não remunerado, não use esses textos para se acusar; eles não definem valor pessoal por produtividade.",
+    "conclusao": "Gênesis descreve uma tarefa no jardim e Paulo aconselha uma comunidade específica a trabalhar e viver com responsabilidade. As passagens não são uma teoria completa sobre emprego moderno.",
     "relacionados": [
       "cont_como_tomar_deci_89",
       "cont_a_importancia_d_90",
       "cont_o_poder_do_perd_91"
+    ],
+    "referenciasBiblicas": [
+      "Gênesis 2:15",
+      "1 Tessalonicenses 4:9–12"
     ]
   },
   {
@@ -3297,33 +3390,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Liderança servidora",
     "slug": "lideranca-servidora",
     "imagem": "/images/conteudos/lideranca-servidora.svg",
-    "resumo": "Um estudo aprofundado sobre Liderança servidora, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "A resposta de Jesus aos discípulos que pedem posições de honra e o contraste entre autoridade dominadora e serviço em Marcos 10:35–45.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "5 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Liderança servidora\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Marcos 10:35–45",
+    "introducao": "Em Marcos 10:35–45, Tiago e João pedem lugares de honra ao lado de Jesus. Ele responde reunindo os discípulos e contrastando a forma como governantes dominam com o chamado entre eles para servir. A passagem critica o poder usado para engrandecer o líder e apresenta o serviço de Jesus como referência.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Liderança servidora\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "O pedido por posições — Marcos 10:35–40",
+        "conteudo": "Tiago e João pedem para sentar à direita e à esquerda de Jesus em sua glória. Jesus pergunta se podem participar do cálice e do batismo que ele enfrentará. Os outros dez ficam indignados; a cena expõe disputa por posição dentro do grupo."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Liderança servidora\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "O contraste com os governantes — Marcos 10:41–44",
+        "conteudo": "Jesus observa que os governantes das nações dominam e exercem autoridade. Em seguida diz que não deve ser assim entre os discípulos: quem quiser tornar-se grande será servidor, e quem quiser ser o primeiro será servo de todos."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "O exemplo de Jesus — Marcos 10:45",
+        "conteudo": "Jesus explica que o Filho do Homem não veio para ser servido, mas para servir e dar a vida em resgate por muitos. O versículo fundamenta a direção do ensino. A passagem não pede que pessoas permaneçam sob abuso ou que líderes abram mão de responsabilidade por quem está sob seu cuidado."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Liderança servidora\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Em uma posição de liderança, pergunte quem recebe os benefícios das decisões, quem pode expressar discordância e como o poder é usado para servir. Serviço não significa ausência de limites, prestação de contas ou proteção contra abuso.",
+    "conclusao": "Marcos 10 critica a dominação e apresenta serviço como marca da grandeza entre os discípulos. A aplicação deve desafiar o uso do poder sem romantizar exploração ou abuso.",
     "relacionados": [
       "cont_como_tomar_deci_89",
       "cont_a_importancia_d_90",
       "cont_o_poder_do_perd_91"
+    ],
+    "referenciasBiblicas": [
+      "Marcos 10:35–45"
     ]
   },
   {
@@ -3367,33 +3463,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "A fé no meio da tempestade",
     "slug": "a-fe-no-meio-da-tempestade",
     "imagem": "/images/conteudos/a-fe-no-meio-da-tempestade.svg",
-    "resumo": "Um estudo aprofundado sobre A fé no meio da tempestade, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Marcos 4:35–41 observando o contexto, a imagem de fé e os limites da conclusão.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "4 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"A fé no meio da tempestade\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Marcos 4:35–41",
+    "introducao": "Marcos 4:35–41 conta que Jesus e os discípulos atravessam o lago, uma tempestade ameaça o barco e Jesus a repreende. O episódio termina com uma pergunta dos discípulos sobre quem é Jesus. A passagem não promete que toda crise termine com uma solução imediata; o relato destaca a reação dos discípulos e a autoridade que atribuem a Jesus.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"A fé no meio da tempestade\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "A travessia — Marcos 4:35–37",
+        "conteudo": "Jesus propõe atravessar para a outra margem e os discípulos partem com ele. Outras embarcações os acompanham. Uma grande tempestade começa e as ondas entram no barco. O texto apresenta a ameaça como parte do cenário da narrativa."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"A fé no meio da tempestade\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Jesus e os discípulos — Marcos 4:38–39",
+        "conteudo": "Jesus dorme na popa. Os discípulos o despertam e perguntam se ele não se importa que pereçam. Jesus repreende o vento e ordena ao mar que se aquiete; a tempestade cessa. O contraste entre o medo dos discípulos e a ação de Jesus conduz a cena."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "A pergunta final — Marcos 4:40–41",
+        "conteudo": "Jesus pergunta por que estão com medo e se ainda não têm fé. Os discípulos, tomados de temor, perguntam quem ele é. A conclusão direciona a leitura para a identidade e autoridade de Jesus, não para uma fórmula que impeça tempestades na vida de cada pessoa."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"A fé no meio da tempestade\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Leia o episódio junto das parábolas anteriores em Marcos 4. Observe as perguntas dos discípulos no início e no fim da cena; a passagem não responsabiliza toda pessoa que sofre por falta de fé.",
+    "conclusao": "O relato associa o medo dos discípulos à pergunta sobre a identidade de Jesus. Ele narra uma travessia específica e não promete que toda crise será removida imediatamente.",
     "relacionados": [
       "cont_fe_e_obediencia_98",
       "cont_o_escudo_da_fe_99",
       "cont_fe_e_oracao_efi_100"
+    ],
+    "referenciasBiblicas": [
+      "Marcos 4:35–41"
     ]
   },
   {
@@ -3402,33 +3501,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Fé e obediência andam juntas",
     "slug": "fe-e-obediencia-andam-juntas",
     "imagem": "/images/conteudos/fe-e-obediencia-andam-juntas.jpg",
-    "resumo": "Um estudo aprofundado sobre Fé e obediência andam juntas, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Tiago 2:14–26, seguindo o argumento e os limites da passagem.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "5 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Fé e obediência andam juntas\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Tiago 2:14–26",
+    "introducao": "Tiago 2:14–26 pergunta que proveito há em alguém dizer que tem fé, mas não agir para ajudar uma pessoa necessitada. O trecho argumenta que a fé sem obras é morta e usa Abraão e Raabe como exemplos. A leitura deve acompanhar a pergunta de Tiago e não reduzir a passagem a uma fórmula de mérito ou a um slogan isolado.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Fé e obediência andam juntas\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "A pergunta sobre uma fé apenas declarada — Tiago 2:14–17",
+        "conteudo": "Tiago pergunta se uma fé sem obras pode salvar e apresenta o caso de alguém que deseja paz e alimento a um irmão ou irmã necessitado, mas não oferece ajuda. A conclusão do exemplo é que palavras sem ação não suprem a necessidade."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Fé e obediência andam juntas\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Fé demonstrada por ações — Tiago 2:18–20",
+        "conteudo": "O texto contrapõe declaração e demonstração: a fé é mostrada pelas obras. Tiago também lembra que crer que Deus é um só, sem uma resposta coerente, não basta no argumento. A passagem critica uma profissão de fé inerte."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Abraão e Raabe — Tiago 2:21–26",
+        "conteudo": "Tiago cita a oferta de Isaque por Abraão e a acolhida dos mensageiros por Raabe como ações relacionadas à fé. Conclui com a imagem do corpo sem espírito. O artigo acompanha o argumento de Tiago; a relação dessa passagem com outros textos sobre fé e obras requer leitura teológica cuidadosa."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Fé e obediência andam juntas\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Leia Tiago 2:14–26 junto de 2:1–13, onde o texto critica favoritismo e fala do cuidado ao próximo. Observe a pergunta, o exemplo da necessidade e as ações citadas antes de formular uma síntese doutrinária.",
+    "conclusao": "Tiago 2 contesta uma declaração de fé que não se expressa em ação, especialmente diante de uma necessidade concreta. O alcance doutrinário do trecho deve ser avaliado no contexto mais amplo da carta e do Novo Testamento.",
     "relacionados": [
       "cont_a_fe_no_meio_da_97",
       "cont_o_escudo_da_fe_99",
       "cont_fe_e_oracao_efi_100"
+    ],
+    "referenciasBiblicas": [
+      "Tiago 2:14–26"
     ]
   },
   {
@@ -3437,33 +3539,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "O escudo da fé",
     "slug": "o-escudo-da-fe",
     "imagem": "/images/conteudos/o-escudo-da-fe.svg",
-    "resumo": "Um estudo aprofundado sobre O escudo da fé, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Efésios 6:10–18 observando o contexto, a imagem de fé e os limites da conclusão.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "4 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"O escudo da fé\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Efésios 6:10–18",
+    "introducao": "Efésios 6:10–18 encerra a carta com a imagem da armadura de Deus. O escudo da fé faz parte de uma metáfora que inclui verdade, justiça, prontidão, salvação e a palavra de Deus. Ler a lista toda evita tratar o escudo como objeto mágico ou como promessa de imunidade a dificuldades.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"O escudo da fé\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "A armadura completa — Efésios 6:10–13",
+        "conteudo": "A carta exorta os leitores a se fortalecerem no Senhor e vestirem a armadura de Deus. A luta descrita não é contra pessoas, mas contra poderes espirituais. A passagem orienta a comunidade a permanecer firme."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"O escudo da fé\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "O escudo e as demais peças — Efésios 6:14–17",
+        "conteudo": "O escudo da fé aparece junto ao cinturão da verdade, à couraça da justiça, ao calçado da prontidão, ao capacete da salvação e à espada do Espírito. A metáfora combina várias imagens; o escudo não deve ser separado do conjunto."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Oração e perseverança — Efésios 6:18",
+        "conteudo": "Depois da lista, Paulo manda orar em todo tempo e permanecer vigilante. O fechamento inclui oração por todos os santos e pelo anúncio do evangelho. A imagem serve à perseverança da comunidade, não à hostilidade contra quem pensa diferente."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"O escudo da fé\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Leia o parágrafo inteiro e liste cada elemento da metáfora. Ao aplicar a imagem, pergunte como verdade, justiça, paz, fé e oração se articulam; não use “armadura” para justificar agressão verbal ou física.",
+    "conclusao": "Efésios 6 apresenta o escudo da fé dentro de uma imagem coletiva de firmeza espiritual e a conecta à oração. O texto não promete ausência de sofrimento nem autoriza tratar pessoas como inimigas.",
     "relacionados": [
       "cont_a_fe_no_meio_da_97",
       "cont_fe_e_obediencia_98",
       "cont_fe_e_oracao_efi_100"
+    ],
+    "referenciasBiblicas": [
+      "Efésios 6:10–18"
     ]
   },
   {
@@ -3472,33 +3577,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Fé e oração eficaz",
     "slug": "fe-e-oracao-eficaz",
     "imagem": "/images/conteudos/fe-e-oracao-eficaz.jpg",
-    "resumo": "Um estudo aprofundado sobre Fé e oração eficaz, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Tiago 5:13–18, seguindo o argumento e os limites da passagem.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "9 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Fé e oração eficaz\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Tiago 5:13–18",
+    "introducao": "Tiago 5:13–18 orienta os leitores a orar em diferentes circunstâncias e descreve a oração comunitária por quem está doente. A passagem menciona os presbíteros, o óleo, a confissão e a oração de Elias. Seu contexto pastoral não autoriza culpar enfermos quando não se recuperam nem tratar oração como substituto de cuidados médicos.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Fé e oração eficaz\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Oração em diferentes situações — Tiago 5:13–15",
+        "conteudo": "Tiago menciona oração para quem sofre, cântico para quem está alegre e a convocação dos presbíteros quando alguém está doente. O texto descreve uma prática comunitária e pede oração em nome do Senhor."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Fé e oração eficaz\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Confissão, intercessão e cura — Tiago 5:15–16",
+        "conteudo": "A passagem associa oração, confissão e cura. Ela não diz que toda doença decorre de pecado pessoal, nem estabelece que a ausência de recuperação prove falta de fé. A orientação é para cuidado e oração dentro da comunidade."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "O exemplo de Elias — Tiago 5:17–18",
+        "conteudo": "Tiago apresenta Elias como pessoa sujeita às mesmas condições humanas e recorda o relato da chuva em 1 Reis 17–18. O exemplo ilustra a oração no argumento da carta; não oferece um mecanismo para controlar o clima ou garantir qualquer resultado pedido."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Fé e oração eficaz\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "A comunidade pode oferecer presença e oração a quem adoece, respeitando também suas escolhas de tratamento e buscando cuidado profissional. Não use o texto para atribuir culpa à pessoa doente ou pressioná-la a interromper tratamento.",
+    "conclusao": "Tiago encoraja oração, apoio comunitário e confissão sem transformar a passagem numa garantia mecânica de cura. O cuidado espiritual não deve ser usado contra a busca de assistência médica.",
     "relacionados": [
       "cont_a_fe_no_meio_da_97",
       "cont_fe_e_obediencia_98",
       "cont_o_escudo_da_fe_99"
+    ],
+    "referenciasBiblicas": [
+      "Tiago 5:13–18"
     ]
   },
   {
@@ -3507,33 +3615,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Superando a dúvida",
     "slug": "superando-a-duvida",
     "imagem": "/images/conteudos/superando-a-duvida.svg",
-    "resumo": "Um estudo aprofundado sobre Superando a dúvida, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Marcos 9:14–29 observando o contexto, a imagem de fé e os limites da conclusão.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "9 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Superando a dúvida\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Marcos 9:14–29",
+    "introducao": "Em Marcos 9:14–29, um pai procura Jesus porque seu filho sofre convulsões que os discípulos não conseguiram impedir. Na conversa, o pai diz: “Eu creio; ajuda a minha incredulidade”. Jesus cura o menino. O episódio apresenta a fala do pai dentro de uma situação dolorosa; não deve ser usado para culpar quem enfrenta sofrimento ou não recebe cura.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Superando a dúvida\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "O pedido do pai — Marcos 9:14–24",
+        "conteudo": "O pai conta a situação do filho e relata que os discípulos não conseguiram ajudá-lo. Jesus responde ao pedido e à frase “se podes”. O pai então reconhece sua fé e pede ajuda para sua incredulidade. O texto permite que fé e luta apareçam juntas na mesma fala."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Superando a dúvida\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "A ação de Jesus — Marcos 9:25–27",
+        "conteudo": "Jesus repreende o espírito e toma o menino pela mão, levantando-o. A narrativa descreve uma cura particular atribuída a Jesus. Ela não apresenta a dúvida do pai como causa da enfermidade nem diz que a cura dependeu de uma declaração perfeita."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "A pergunta dos discípulos — Marcos 9:28–29",
+        "conteudo": "Em particular, os discípulos perguntam por que não conseguiram expulsar o espírito. Jesus responde sobre oração. A resposta encerra o episódio e se dirige à incapacidade dos discípulos, não cria uma fórmula geral para explicar todas as enfermidades."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Superando a dúvida\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Se a passagem expressa sua própria luta, a frase do pai pode ser lida como um pedido sincero por ajuda. Não a transforme em cobrança sobre si ou outra pessoa. Em caso de doença ou crise, a narrativa não substitui cuidado médico e apoio adequado.",
+    "conclusao": "Marcos 9 mostra um pai que expressa fé e dúvida ao mesmo tempo e pede ajuda a Jesus. A cura narrada é um episódio específico; o texto não permite culpar pessoas doentes por falta de fé.",
     "relacionados": [
       "cont_a_fe_no_meio_da_97",
       "cont_fe_e_obediencia_98",
       "cont_o_escudo_da_fe_99"
+    ],
+    "referenciasBiblicas": [
+      "Marcos 9:14–29"
     ]
   },
   {
@@ -3542,68 +3653,74 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Confiança inabalável",
     "slug": "confianca-inabalavel",
     "imagem": "/images/conteudos/confianca-inabalavel.jpg",
-    "resumo": "Um estudo aprofundado sobre Confiança inabalável, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Salmo 46:1–11 observando o contexto, a imagem de fé e os limites da conclusão.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "11 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Confiança inabalável\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Salmos 46:1–11",
+    "introducao": "O Salmo 46 é um poema de confiança que descreve tumultos na criação e conflitos entre povos, contrapondo-os à presença e ao auxílio de Deus. Repetições como “Deus é o nosso refúgio” organizam o salmo. O poema convida à confiança em Deus, mas não afirma que quem confia jamais enfrentará perigo ou perda.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Confiança inabalável\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Refúgio em meio ao tumulto — Salmo 46:1–3",
+        "conteudo": "O salmista declara Deus como refúgio e força e imagina a terra mudando e as águas rugindo. A linguagem poética amplia a sensação de instabilidade; não é uma previsão geológica literal."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Confiança inabalável\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "A cidade e a presença de Deus — Salmo 46:4–7",
+        "conteudo": "A imagem muda para um rio que alegra a cidade de Deus. Na sequência, o salmo diz que Deus está no meio dela e repete que o Senhor dos Exércitos está com o povo. A confiança se expressa como presença divina em meio à ameaça."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Contemplar e reconhecer — Salmo 46:8–11",
+        "conteudo": "O poema convida a observar as obras de Deus, que põe fim às guerras, e termina com a ordem de aquietar-se e reconhecer que Deus é Deus. A conclusão é uma declaração de confiança comunitária, não uma promessa de controle individual sobre acontecimentos."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Confiança inabalável\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Leia o salmo como poema e marque imagens, repetições e mudanças de cena. Ao usá-lo em momentos de medo, acolha sua linguagem de confiança sem exigir de si uma ausência imediata de tristeza ou preocupação.",
+    "conclusao": "O Salmo 46 oferece uma declaração coletiva de confiança na presença de Deus em meio ao tumulto. Suas imagens poéticas não garantem uma vida sem crises.",
     "relacionados": [
       "cont_a_fe_no_meio_da_97",
       "cont_fe_e_obediencia_98",
       "cont_o_escudo_da_fe_99"
+    ],
+    "referenciasBiblicas": [
+      "Salmos 46:1–11"
     ]
   },
   {
     "id": "cont_o_fruto_da_fe_103",
     "categoria": "Fé",
-    "titulo": "O fruto da fé",
+    "titulo": "O fruto do Espírito e a vida de fé",
     "slug": "o-fruto-da-fe",
     "imagem": "/images/conteudos/o-fruto-da-fe.svg",
-    "resumo": "Um estudo aprofundado sobre O fruto da fé, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Gálatas 5:16–26, seguindo o argumento e os limites da passagem.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "8 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"O fruto da fé\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Gálatas 5:16–26",
+    "introducao": "O título tradicional “fruto da fé” não corresponde à expressão de Gálatas 5:22, que fala do fruto do Espírito. O trecho contrasta as obras da carne com o fruto do Espírito e conclui com um chamado a andar e viver pelo Espírito. Este artigo usa “vida de fé” apenas como aplicação; preserva o termo empregado por Paulo.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"O fruto da fé\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Andar pelo Espírito — Gálatas 5:16–18",
+        "conteudo": "Paulo orienta os gálatas a andar pelo Espírito e descreve um conflito entre desejos da carne e do Espírito. O argumento trata da vida da comunidade e não apresenta uma lista de qualidades produzidas apenas por força de vontade."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"O fruto da fé\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Obras da carne e fruto do Espírito — Gálatas 5:19–23",
+        "conteudo": "O texto enumera obras da carne e, em contraste, amor, alegria, paz, paciência, benignidade, bondade, fidelidade, mansidão e domínio próprio como fruto do Espírito. A passagem usa “fruto” no singular e atribui sua origem ao Espírito."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Viver em coerência — Gálatas 5:24–26",
+        "conteudo": "Paulo conclui que os que pertencem a Cristo crucificaram a carne com suas paixões e chama os leitores a viver e andar pelo Espírito, evitando vaidade, provocação e inveja. O fecho mantém o foco nas relações dentro da comunidade."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"O fruto da fé\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Leia a lista como parte do argumento de Gálatas 5, não como um teste para classificar outras pessoas. Escolha uma relação comunitária concreta e reflita como paciência, mansidão ou domínio próprio podem orientar uma resposta.",
+    "conclusao": "Gálatas 5 chama o conjunto de qualidades de fruto do Espírito e liga esse fruto a uma vida comunitária coerente. Por isso, o título foi corrigido para não atribuir ao texto uma expressão que ele não usa.",
     "relacionados": [
       "cont_a_fe_no_meio_da_97",
       "cont_fe_e_obediencia_98",
       "cont_o_escudo_da_fe_99"
+    ],
+    "referenciasBiblicas": [
+      "Gálatas 5:16–26"
     ]
   },
   {
@@ -3612,33 +3729,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "A fé que vence o mundo",
     "slug": "a-fe-que-vence-o-mundo",
     "imagem": "/images/conteudos/a-fe-que-vence-o-mundo.jpg",
-    "resumo": "Um estudo aprofundado sobre A fé que vence o mundo, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de 1 João 5:1–5, seguindo o argumento e os limites da passagem.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "10 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"A fé que vence o mundo\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "1 João 5:1–5",
+    "introducao": "Em 1 João 5:1–5, o autor relaciona crer que Jesus é o Cristo, amar os filhos de Deus, guardar os mandamentos e vencer o mundo. A expressão “vencer o mundo” pertence ao argumento da carta e não significa obter sucesso material ou evitar sofrimento. O próprio escrito fala de amor, obediência e confiança em Jesus.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"A fé que vence o mundo\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Crer e amar — 1 João 5:1–2",
+        "conteudo": "O texto relaciona crer que Jesus é o Cristo ao nascimento de Deus e associa amor a Deus com amor aos seus filhos. A fé descrita tem dimensão relacional e comunitária."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"A fé que vence o mundo\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Amor e mandamentos — 1 João 5:3",
+        "conteudo": "O autor afirma que amar a Deus é guardar seus mandamentos e que eles não são pesados. A frase segue a discussão sobre amar os filhos de Deus e deve ser lida dentro da ética de amor da carta."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Vencer o mundo — 1 João 5:4–5",
+        "conteudo": "A passagem associa vitória sobre o mundo à fé e pergunta quem vence senão aquele que crê que Jesus é o Filho de Deus. O texto não define vitória como riqueza, saúde constante ou ausência de oposição; o foco está na confissão cristológica da carta."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"A fé que vence o mundo\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Leia também 1 João 4:7–21 para perceber como amor a Deus e amor ao próximo se conectam no argumento. Ao falar de vitória, evite usá-la para acusar pessoas que sofrem ou enfrentam dificuldades.",
+    "conclusao": "Em 1 João 5:1–5, vencer o mundo está ligado à fé em Jesus e ao amor que se expressa em obediência. A passagem não promete prosperidade ou imunidade ao sofrimento.",
     "relacionados": [
       "cont_a_fe_no_meio_da_97",
       "cont_fe_e_obediencia_98",
       "cont_o_escudo_da_fe_99"
+    ],
+    "referenciasBiblicas": [
+      "1 João 5:1–5"
     ]
   },
   {
@@ -3647,33 +3767,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "A oração sacerdotal de Jesus",
     "slug": "a-oracao-sacerdotal-de-jesus",
     "imagem": "/images/conteudos/a-oracao-sacerdotal-de-jesus.svg",
-    "resumo": "Um estudo aprofundado sobre A oração sacerdotal de Jesus, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de João 17:1–26, observando o contexto, a estrutura e a conclusão da passagem.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "8 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"A oração sacerdotal de Jesus\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "João 17:1–26",
+    "introducao": "João 17 registra uma oração de Jesus após seus ensinamentos aos discípulos e antes de sua prisão. O capítulo se organiza em pedidos relacionados à missão recebida, aos discípulos presentes e aos que creriam por meio da palavra deles. Chamá-la de oração sacerdotal é uma designação tradicional; a análise abaixo acompanha o conteúdo e a estrutura apresentados no próprio Evangelho.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"A oração sacerdotal de Jesus\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "A missão de Jesus — João 17:1–5",
+        "conteudo": "Jesus fala da hora, da autoridade recebida e da obra que lhe foi dada para realizar. A vida eterna é descrita como conhecer o único Deus verdadeiro e Jesus Cristo, a quem enviou. O trecho situa os pedidos seguintes na missão que Jesus declara ter cumprido."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"A oração sacerdotal de Jesus\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Os discípulos presentes — João 17:6–19",
+        "conteudo": "Jesus fala daqueles que recebeu e pede que sejam guardados, unidos e santificados na verdade. Também menciona que os envia ao mundo, assim como ele foi enviado. O capítulo relaciona proteção e missão; não sugere afastamento físico dos demais."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Os futuros crentes — João 17:20–26",
+        "conteudo": "A oração inclui os que creriam por meio da palavra dos discípulos. Jesus pede unidade e fala do amor de Deus. Essa parte amplia o horizonte do capítulo para além do grupo que estava com ele naquele momento."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"A oração sacerdotal de Jesus\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Leia o capítulo inteiro e destaque a quem se refere cada pedido. Em estudo em grupo, compare os pedidos por proteção, unidade e missão sem reduzi-los a uma frase isolada.",
+    "conclusao": "João 17 percorre a missão de Jesus, a vida dos discípulos e os que viriam a crer. Sua estrutura ajuda a perceber o alcance progressivo da oração.",
     "relacionados": [
       "cont_oracao_e_persev_106",
       "cont_a_importancia_d_107",
       "cont_oracao_de_confi_108"
+    ],
+    "referenciasBiblicas": [
+      "João 17:1–26"
     ]
   },
   {
@@ -3682,33 +3805,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Oração e perseverança",
     "slug": "oracao-e-perseveranca",
     "imagem": "/images/conteudos/oracao-e-perseveranca.jpg",
-    "resumo": "Um estudo aprofundado sobre Oração e perseverança, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Lucas 18:1–8, observando o contexto, a estrutura e a conclusão da passagem.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "10 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Oração e perseverança\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Lucas 18:1–8",
+    "introducao": "Lucas apresenta a parábola da viúva persistente dizendo que Jesus a contou para ensinar os discípulos a orar sempre e não desanimar. A história contrapõe uma viúva que busca justiça e um juiz que não teme a Deus nem respeita pessoas. A conclusão de Jesus explica a comparação e orienta a leitura.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Oração e perseverança\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "A situação da viúva — Lucas 18:1–5",
+        "conteudo": "A viúva procura repetidamente o juiz para obter justiça contra seu adversário. O juiz finalmente atende, não por compaixão ou reverência, mas para que ela deixe de incomodá-lo. A motivação dele é declarada no texto."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Oração e perseverança\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "O argumento de Jesus — Lucas 18:6–7",
+        "conteudo": "Jesus manda considerar o que diz o juiz injusto e contrasta sua atitude com a de Deus diante dos escolhidos que clamam. A comparação parte de um juiz injusto para argumentar sobre a justiça divina; não afirma que Deus seja semelhante ao juiz em caráter."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "A pergunta final — Lucas 18:8",
+        "conteudo": "Jesus conclui perguntando se, quando vier, encontrará fé na terra. A questão liga a perseverança da parábola à fidelidade dos discípulos. A história não define um prazo para a resposta a cada pedido."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Oração e perseverança\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Ao orar por uma situação difícil, a parábola pode encorajar a perseverança sem prometer que toda resposta virá no tempo ou na forma desejados. Leia também a pergunta final de Jesus, que conecta oração e fé.",
+    "conclusao": "Lucas 18:1–8 apresenta a perseverança como propósito da parábola e usa o contraste com o juiz injusto para falar da justiça de Deus. A conclusão inclui uma pergunta sobre fé.",
     "relacionados": [
       "cont_a_oracao_sacerd_105",
       "cont_a_importancia_d_107",
       "cont_oracao_de_confi_108"
+    ],
+    "referenciasBiblicas": [
+      "Lucas 18:1–8"
     ]
   },
   {
@@ -3717,33 +3843,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "A importância da gratidão",
     "slug": "a-importancia-da-gratidao",
     "imagem": "/images/conteudos/a-importancia-da-gratidao.svg",
-    "resumo": "Um estudo aprofundado sobre A importância da gratidão, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Lucas 17:11–19, observando o contexto, a estrutura e a conclusão da passagem.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "8 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"A importância da gratidão\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Lucas 17:11–19",
+    "introducao": "Lucas 17:11–19 narra o encontro de Jesus com dez homens com lepra durante o caminho para Jerusalém. Eles pedem misericórdia, são enviados aos sacerdotes e ficam limpos enquanto vão. Um deles retorna para agradecer, e o narrador informa que era samaritano. A cena contrasta a cura recebida com o retorno de um dos homens.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"A importância da gratidão\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "O pedido e a instrução — Lucas 17:11–14",
+        "conteudo": "Os dez homens mantêm distância e clamam por misericórdia. Jesus manda que se apresentem aos sacerdotes; no caminho, ficam limpos. A narrativa relata uma instrução situada naquela história, não uma orientação médica atual."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"A importância da gratidão\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "O retorno de um homem — Lucas 17:15–16",
+        "conteudo": "Um dos dez percebe que foi curado, volta glorificando a Deus e agradece a Jesus. Lucas destaca que ele era samaritano. Os outros não aparecem retornando na narrativa, mas o texto não descreve o que fizeram depois."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "A pergunta de Jesus — Lucas 17:17–19",
+        "conteudo": "Jesus pergunta pelos outros nove e observa que apenas um voltou para dar glória a Deus. Então dirige ao homem palavras sobre sua fé. A gratidão é destacada dentro do episódio sem transformar a cura em recompensa automática por agradecer."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"A importância da gratidão\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Leia a sequência sem concluir que as pessoas que não retornaram deixaram de ser curadas: o texto diz que os dez ficaram limpos. Observe a pergunta de Jesus e como o retorno do samaritano é descrito.",
+    "conclusao": "A narrativa evidencia o retorno agradecido de um dos dez homens e a pergunta de Jesus pelos demais. O contraste convida à gratidão sem estabelecer uma fórmula para obter cura.",
     "relacionados": [
       "cont_a_oracao_sacerd_105",
       "cont_oracao_e_persev_106",
       "cont_oracao_de_confi_108"
+    ],
+    "referenciasBiblicas": [
+      "Lucas 17:11–19"
     ]
   },
   {
@@ -3752,33 +3881,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Oração de confissão",
     "slug": "oracao-de-confissao",
     "imagem": "/images/conteudos/oracao-de-confissao.jpg",
-    "resumo": "Um estudo aprofundado sobre Oração de confissão, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Salmo 51:1–19, observando o contexto, a estrutura e a conclusão da passagem.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "4 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Oração de confissão\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Salmos 51:1–19",
+    "introducao": "O Salmo 51 é apresentado no título como uma oração de Davi ligada ao episódio com Bate-Seba e Natã, registrado em 2 Samuel 11–12. O poema pede misericórdia, reconhece a gravidade do pecado e expressa desejo de renovação. Sua leitura deve levar em conta tanto as imagens poéticas do salmo quanto a nota que o introduz.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Oração de confissão\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Pedido de misericórdia — Salmo 51:1–6",
+        "conteudo": "O salmista pede que sua transgressão seja apagada e reconhece o pecado diante de Deus. A linguagem concentra a responsabilidade do orante e não transfere culpa a Bate-Seba, que não deve ser culpabilizada pela violência de Davi narrada em 2 Samuel."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Oração de confissão\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Renovação e restauração — Salmo 51:7–12",
+        "conteudo": "O poema pede purificação, coração puro e espírito firme. As imagens expressam desejo de restauração da comunhão e da alegria. São linhas de oração poética, não uma descrição técnica de um rito contemporâneo."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Louvor e resposta — Salmo 51:13–19",
+        "conteudo": "O orante promete ensinar os transgressores e louvar a Deus. O salmo afirma que Deus não despreza um coração quebrantado e também menciona Sião e os sacrifícios. O encerramento liga arrependimento pessoal à vida comunitária do povo."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Oração de confissão\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Se usar o salmo como modelo de oração, preserve sua linguagem de responsabilidade e misericórdia. Leia o título e 2 Samuel 11–12 para manter o contexto, sem deslocar a culpa da ação de Davi para a mulher.",
+    "conclusao": "O Salmo 51 articula confissão, pedido de renovação e louvor. Sua moldura narrativa ajuda a ler a oração sem apagar a responsabilidade de Davi.",
     "relacionados": [
       "cont_a_oracao_sacerd_105",
       "cont_oracao_e_persev_106",
       "cont_a_importancia_d_107"
+    ],
+    "referenciasBiblicas": [
+      "Salmos 51:1–19"
     ]
   },
   {
@@ -3787,33 +3919,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "A oração comunitária",
     "slug": "a-oracao-comunitaria",
     "imagem": "/images/conteudos/a-oracao-comunitaria.svg",
-    "resumo": "Um estudo aprofundado sobre A oração comunitária, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Atos 4:23–31, observando o contexto, a estrutura e a conclusão da passagem.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "8 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"A oração comunitária\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Atos 4:23–31",
+    "introducao": "Depois que Pedro e João são liberados, Atos 4:23–31 relata que voltam aos seus e contam o que ocorreu. A comunidade responde em oração, recorda as palavras das Escrituras, pede ousadia para anunciar a mensagem e pede que Deus aja. O texto termina descrevendo o lugar abalado e o grupo cheio do Espírito Santo.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"A oração comunitária\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "A comunidade reunida — Atos 4:23–26",
+        "conteudo": "Os discípulos compartilham o relato e levantam a voz a Deus. A oração começa reconhecendo Deus como Criador e cita palavras atribuídas a Davi. O grupo interpreta a oposição que enfrenta à luz do Salmo citado."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"A oração comunitária\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "O pedido — Atos 4:27–30",
+        "conteudo": "A comunidade menciona a oposição contra Jesus, pede que Deus considere as ameaças e solicita ousadia para falar. Também pede sinais ligados à ação de Jesus. O pedido central inclui coragem para continuar a missão diante de pressão."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "A resposta narrada — Atos 4:31",
+        "conteudo": "Após a oração, o lugar treme e todos ficam cheios do Espírito Santo, anunciando a palavra com ousadia. Atos relata esse acontecimento específico; o texto não promete que toda reunião terá manifestação física idêntica."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"A oração comunitária\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Em uma reunião, a passagem pode servir para observar como o grupo compartilha notícias, recorre às Escrituras e formula pedidos ligados à missão. Não use o episódio para exigir que outras comunidades reproduzam o mesmo sinal.",
+    "conclusao": "Atos 4 apresenta uma comunidade que transforma a ameaça em oração conjunta e pede coragem para continuar anunciando a mensagem. A resposta descrita pertence ao episódio narrado.",
     "relacionados": [
       "cont_a_oracao_sacerd_105",
       "cont_oracao_e_persev_106",
       "cont_a_importancia_d_107"
+    ],
+    "referenciasBiblicas": [
+      "Atos 4:23–31"
     ]
   },
   {
@@ -3927,33 +4062,37 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "O papel dos pais na educação",
     "slug": "o-papel-dos-pais-na-educacao",
     "imagem": "/images/conteudos/o-papel-dos-pais-na-educacao.svg",
-    "resumo": "Um estudo aprofundado sobre O papel dos pais na educação, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Deuteronômio 6:4–9; Efésios 6:1–4 com aplicação cuidadosa às relações familiares, respeitando o contexto dos textos.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "7 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": true,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"O papel dos pais na educação\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Deuteronômio 6:4–9; Efésios 6:1–4",
+    "introducao": "A Bíblia aborda a formação das crianças em contextos diferentes. Deuteronômio 6:4–9 dirige instruções ao povo de Israel sobre manter as palavras de Deus presentes na vida cotidiana. Efésios 6:1–4 fala a pais e filhos numa seção de orientações à comunidade cristã. Ler os dois textos em seus contextos evita reduzir educação a uma fórmula única.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"O papel dos pais na educação\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "A instrução em Deuteronômio — Deuteronômio 6:4–9",
+        "conteudo": "Depois do chamado a amar a Deus, o texto manda que essas palavras sejam ensinadas aos filhos e lembradas ao longo da rotina: em casa, no caminho, ao deitar e ao levantar. A imagem descreve ensino integrado à vida diária do povo."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"O papel dos pais na educação\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "A orientação em Efésios — Efésios 6:1–4",
+        "conteudo": "A passagem fala a filhos e pais. Aos pais, o versículo 4 orienta a não provocar os filhos à ira e a criá-los na disciplina e instrução do Senhor. A instrução inclui um limite ao modo como a autoridade parental é exercida."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "O que esses textos não prometem",
+        "conteudo": "As passagens não oferecem uma técnica que garanta comportamento ou resultado escolar específico. Elas apresentam princípios de ensino, cuidado e responsabilidade religiosa. Não se deve usá-las para justificar humilhação ou violência contra crianças."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"O papel dos pais na educação\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Leia as passagens observando primeiro a quem cada uma se dirige e quais ações recomenda. Uma rotina de conversa ou leitura pode ser uma aplicação, mas deve respeitar a idade, a segurança e as circunstâncias da criança.",
+    "conclusao": "Deuteronômio destaca ensino no cotidiano do povo; Efésios combina orientação aos filhos com responsabilidade dos pais de não provocá-los. As aplicações devem preservar esses limites.",
     "relacionados": [
       "cont_honrando_pai_e__114",
       "cont_o_perdao_no_lar_115",
       "cont_comunicacao_no__116"
+    ],
+    "referenciasBiblicas": [
+      "Deuteronômio 6:4–9",
+      "Efésios 6:1–4"
     ]
   },
   {
@@ -3962,33 +4101,37 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Honrando pai e mãe",
     "slug": "honrando-pai-e-mae",
     "imagem": "/images/conteudos/honrando-pai-e-mae.jpg",
-    "resumo": "Um estudo aprofundado sobre Honrando pai e mãe, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Êxodo 20:12; Marcos 7:9–13 com aplicação cuidadosa às relações familiares, respeitando o contexto dos textos.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "8 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Honrando pai e mãe\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Êxodo 20:12; Marcos 7:9–13",
+    "introducao": "O mandamento de honrar pai e mãe aparece entre os Dez Mandamentos em Êxodo 20:12. Em Marcos 7:9–13, Jesus critica o uso de uma prática religiosa para evitar o cuidado devido aos pais. Colocar os textos em diálogo ajuda a tratar honra como responsabilidade concreta, sem transformá-la em instrumento para silenciar perguntas ou críticas.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Honrando pai e mãe\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "O mandamento — Êxodo 20:12",
+        "conteudo": "O texto ordena honrar pai e mãe e associa o mandamento à permanência na terra dada por Deus. Essa promessa está dirigida a Israel na aliança narrada em Êxodo e não deve ser convertida automaticamente em promessa individual de longevidade."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Honrando pai e mãe\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "A crítica de Jesus — Marcos 7:9–13",
+        "conteudo": "Jesus denuncia a prática de declarar como oferta a Deus recursos que poderiam ser usados para ajudar pai ou mãe. Ele cita o mandamento e mostra que a tradição humana pode ser usada para anulá-lo. A crítica liga honra ao cuidado, não apenas a palavras respeitosas."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Aplicar sem usar o texto como arma",
+        "conteudo": "As passagens tratam de honra e responsabilidade, não autorizam abuso nem determinam que alguém esconda uma situação de risco. A aplicação precisa considerar o contexto e não usar o mandamento para proteger quem causa dano."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Honrando pai e mãe\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Ao refletir sobre honra, considere ações concretas de cuidado que sejam possíveis e seguras. Se houver abuso ou risco, busque apoio confiável; o mandamento não deve ser usado para impedir que a pessoa peça ajuda.",
+    "conclusao": "Êxodo apresenta o mandamento; Marcos mostra Jesus criticando uma prática que impedia o cuidado dos pais. Honra não deve ser reduzida a obediência cega ou usada para encobrir dano.",
     "relacionados": [
       "cont_o_papel_dos_pai_113",
       "cont_o_perdao_no_lar_115",
       "cont_comunicacao_no__116"
+    ],
+    "referenciasBiblicas": [
+      "Êxodo 20:12",
+      "Marcos 7:9–13"
     ]
   },
   {
@@ -3997,33 +4140,37 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "O perdão no lar",
     "slug": "o-perdao-no-lar",
     "imagem": "/images/conteudos/o-perdao-no-lar.svg",
-    "resumo": "Um estudo aprofundado sobre O perdão no lar, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Colossenses 3:12–15; Efésios 4:31–32 com aplicação cuidadosa às relações familiares, respeitando o contexto dos textos.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "4 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"O perdão no lar\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Colossenses 3:12–15; Efésios 4:31–32",
+    "introducao": "Colossenses 3:12–15 orienta uma comunidade a cultivar compaixão, paciência, perdão e amor. Efésios 4:31–32 também chama os leitores a abandonar amargura e tratar uns aos outros com bondade. Esses textos não são um manual exclusivo para famílias, mas seus princípios podem ser aplicados às relações domésticas sem confundir perdão com negação do dano.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"O perdão no lar\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "A disposição comunitária — Colossenses 3:12–13",
+        "conteudo": "Os leitores são chamados a vestir compaixão, bondade, humildade, mansidão e paciência. O texto pede que suportem uns aos outros e perdoem quando houver queixa, relacionando a prática ao perdão recebido do Senhor."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"O perdão no lar\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "O vínculo do amor e da paz — Colossenses 3:14–15",
+        "conteudo": "O amor é descrito como vínculo da perfeição e a paz de Cristo deve governar o coração da comunidade. O contexto é coletivo: a passagem fala a pessoas que formam um só corpo, não apenas a indivíduos isolados em relações familiares."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Bondade sem encobrir injustiça — Efésios 4:31–32",
+        "conteudo": "A orientação para perdoar acompanha a rejeição de malícia e palavras destrutivas. O texto chama à bondade; não afirma que uma pessoa deva negar o que ocorreu, abandonar limites de segurança ou dispensar responsabilização. Essas decisões exigem cuidado adicional."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"O perdão no lar\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Em um conflito familiar, a passagem pode ajudar a nomear a postura desejada: paciência, bondade e perdão. Isso não substitui limites, proteção ou busca de apoio quando houver violência ou risco.",
+    "conclusao": "Os textos chamam comunidades a perdoar e agir com bondade. Aplicá-los ao lar deve preservar a segurança e não transformar o perdão em exigência para ocultar violência ou evitar responsabilidade.",
     "relacionados": [
       "cont_o_papel_dos_pai_113",
       "cont_honrando_pai_e__114",
       "cont_comunicacao_no__116"
+    ],
+    "referenciasBiblicas": [
+      "Colossenses 3:12–15",
+      "Efésios 4:31–32"
     ]
   },
   {
@@ -4032,33 +4179,37 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Comunicação no casamento",
     "slug": "comunicacao-no-casamento",
     "imagem": "/images/conteudos/comunicacao-no-casamento.jpg",
-    "resumo": "Um estudo aprofundado sobre Comunicação no casamento, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Efésios 4:25–32; Tiago 1:19–20 com aplicação cuidadosa às relações familiares, respeitando o contexto dos textos.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "9 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Comunicação no casamento\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Efésios 4:25–32; Tiago 1:19–20",
+    "introducao": "A Bíblia não apresenta em uma única passagem um roteiro de comunicação conjugal. Efésios 4:25–32 e Tiago 1:19–20 oferecem orientações gerais a comunidades cristãs sobre verdade, fala, escuta e ira. Elas podem informar uma reflexão sobre casamento, desde que a aplicação seja distinguida do público original dos textos.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Comunicação no casamento\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Falar a verdade e edificar — Efésios 4:25–29",
+        "conteudo": "Paulo orienta os leitores a abandonar a mentira, falar a verdade e evitar palavras que corrompam. A fala deve servir para edificar e beneficiar quem ouve. O trecho trata da comunidade, não estabelece regras detalhadas para todo diálogo entre cônjuges."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Comunicação no casamento\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Escutar e controlar a ira — Tiago 1:19–20",
+        "conteudo": "Tiago aconselha que cada pessoa seja pronta para ouvir, tardia para falar e tardia para irar-se. O texto explica que a ira humana não produz a justiça de Deus. É uma orientação geral que pode ajudar a examinar a forma de responder durante um desacordo."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Aplicação ao casamento",
+        "conteudo": "Aplicar esses princípios ao casamento significa buscar honestidade e escuta respeitosa. Não significa que uma pessoa deva tolerar ameaça, violência ou coerção. Em situações assim, segurança e apoio especializado são prioritários; esses versículos não são um substituto para proteção."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Comunicação no casamento\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Em uma conversa difícil, tente resumir o que ouviu antes de responder e fale do problema sem insultos ou ameaças. Se não houver segurança para conversar, interrompa a situação e procure apoio confiável.",
+    "conclusao": "Efésios e Tiago oferecem princípios comunitários de fala e escuta que podem orientar relações conjugais. A aplicação é uma extensão pastoral, não uma instrução exclusiva sobre casamento.",
     "relacionados": [
       "cont_o_papel_dos_pai_113",
       "cont_honrando_pai_e__114",
       "cont_o_perdao_no_lar_115"
+    ],
+    "referenciasBiblicas": [
+      "Efésios 4:25–32",
+      "Tiago 1:19–20"
     ]
   },
   {
@@ -4067,33 +4218,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Servindo juntos em família",
     "slug": "servindo-juntos-em-familia",
     "imagem": "/images/conteudos/servindo-juntos-em-familia.svg",
-    "resumo": "Um estudo aprofundado sobre Servindo juntos em família, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "O apelo de Josué à comunidade de Israel e o contexto da declaração “eu e minha casa”.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "5 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Servindo juntos em família\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Josué 24:14–18",
+    "introducao": "Josué 24:14–18 registra uma assembleia em Siquém em que Josué chama Israel a temer ao Senhor e servi-lo. A conhecida frase “eu e minha casa serviremos ao Senhor” aparece nesse discurso público de renovação da aliança. O texto não é uma fórmula para garantir que cada membro de uma família seguirá a mesma decisão, mas pode orientar uma conversa sobre valores compartilhados.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Servindo juntos em família\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "O contexto da assembleia — Josué 24:1–13",
+        "conteudo": "Josué reúne as tribos e relembra a história de Israel, desde os antepassados até a chegada à terra. A frase “eu e minha casa” vem depois dessa memória comum; não é apresentada como cena privada de um pai impondo uma decisão."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Servindo juntos em família\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "A escolha apresentada — Josué 24:14–18",
+        "conteudo": "Josué chama o povo a abandonar outros deuses e servir ao Senhor. Ele declara a escolha de sua casa, e o povo responde que também servirá ao Senhor. A narrativa registra um compromisso comunitário e a resposta coletiva naquele momento."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Aplicação sem coerção",
+        "conteudo": "Famílias atuais podem usar o texto para conversar sobre práticas e valores compartilhados, mas a passagem não garante que todos responderão da mesma forma. A cena inclui fala e resposta do povo reunido."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Servindo juntos em família\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Se a família quiser conversar a partir do texto, cada pessoa pode dizer o que compreende por servir a Deus e que prática comum seria possível. Não transforme a frase de Josué em ameaça ou instrumento para controlar alguém.",
+    "conclusao": "Josué 24 apresenta uma declaração feita numa assembleia de Israel e a resposta do povo. Aplicá-la à vida familiar hoje é uma extensão pastoral, não o cenário original do discurso.",
     "relacionados": [
       "cont_o_papel_dos_pai_113",
       "cont_honrando_pai_e__114",
       "cont_o_perdao_no_lar_115"
+    ],
+    "referenciasBiblicas": [
+      "Josué 24:14–18"
     ]
   },
   {
@@ -4102,36 +4256,39 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Deixando um legado espiritual",
     "slug": "deixando-um-legado-espiritual",
     "imagem": "/images/conteudos/deixando-um-legado-espiritual.jpg",
-    "resumo": "A memória da fé de Loide e Eunice e a formação de Timóteo, conforme 2 Timóteo.",
+    "resumo": "Em 2 Timóteo, o autor recorda a fé de Loide e Eunice e o aprendizado de Timóteo desde a infância. A passagem valoriza ensino e formação, mas não promete que outra pessoa seguirá a mesma trajetória.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "4 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
     "referencia": "2 Timóteo 1:3–7; 2 Timóteo 3:14–17",
-    "introducao": "Em 2 Timóteo 1:5, o autor recorda a fé sincera que havia primeiro em Loide, avó de Timóteo, e em Eunice, sua mãe. Em 2 Timóteo 3:14–17, diz que Timóteo conhecia desde a infância as sagradas Escrituras. O relato oferece um exemplo de transmissão e formação da fé, mas não promete que toda criança seguirá a mesma trajetória da família.",
+    "introducao": "“Legado espiritual” é uma expressão contemporânea para falar da transmissão de fé, ensinamentos e práticas entre gerações. Em 2 Timóteo, a fé de Loide e Eunice é lembrada junto à história de Timóteo, que conhecia as Escrituras desde a infância (2 Timóteo 1:5; 3:14–15).\n\nA carta se apresenta como escrita por Paulo a Timóteo e o encoraja a permanecer no que aprendeu. Seu próprio texto menciona sofrimento e prisão (2 Timóteo 1:8, 16; 2:9), de modo que as palavras sobre ensino e perseverança aparecem em meio a dificuldades. A passagem não descreve uma família idealizada nem oferece uma fórmula para garantir a fé de outra pessoa.",
     "desenvolvimento": [
       {
-        "titulo": "A lembrança da família — 2 Timóteo 1:3–5",
-        "conteudo": "O autor menciona as orações por Timóteo e recorda sua fé sincera, presente antes em Loide e Eunice. A passagem identifica essas mulheres pelo nome e reconhece seu papel na história de Timóteo, sem descrever todos os detalhes de como o ensinaram."
+        "titulo": "Loide, Eunice e a memória da fé",
+        "conteudo": "Em 2 Timóteo 1:3–5, o autor fala de suas orações por Timóteo e recorda a fé sincera que esteve primeiro em sua avó Loide e em sua mãe, Eunice. Essa referência reconhece a importância delas na história de Timóteo. O texto, porém, não conta como eram suas conversas, quais práticas seguiam ou como cada uma participou de sua formação.\n\nEssa distinção entre o que a passagem afirma e o que não detalha evita completar a história com informações imaginadas. O texto associa três gerações à fé, mas não apresenta uma biografia completa da família."
       },
       {
-        "titulo": "Aprender desde a infância — 2 Timóteo 3:14–15",
-        "conteudo": "A carta encoraja Timóteo a permanecer no que aprendeu e lembra que conhece as sagradas letras desde a infância. O texto relaciona essa formação às Escrituras, que podem torná-lo sábio para a salvação pela fé em Cristo."
+        "titulo": "Aprender as Escrituras e permanecer",
+        "conteudo": "Em 2 Timóteo 3:14–15, Timóteo é lembrado de que conhece as sagradas letras desde a infância e encorajado a permanecer no que aprendeu. A carta relaciona essas Escrituras à sabedoria para a salvação pela fé em Cristo. O foco não é apenas a duração do aprendizado: é a formação que permite compreender e permanecer naquilo que foi ensinado.\n\nNos versículos seguintes, a carta explica a utilidade das Escrituras para ensinar, repreender, corrigir e educar na justiça, preparando a pessoa de Deus para boas obras (2 Timóteo 3:16–17). O trecho dá uma direção para a formação: o conhecimento deve contribuir para uma vida instruída e preparada para agir.\n\nA carta apresenta ainda outro aspecto da transmissão do ensino: aquilo que Timóteo ouviu deve ser confiado a pessoas fiéis, capazes de ensinar outras (2 Timóteo 2:2). O movimento não está limitado à família. Ele também ocorre entre pessoas que ensinam e aprendem na comunidade."
       },
       {
-        "titulo": "Formação e responsabilidade — 2 Timóteo 3:16–17",
-        "conteudo": "A carta afirma a utilidade das Escrituras para ensinar, repreender, corrigir e educar na justiça, a fim de preparar a pessoa de Deus para boas obras. A passagem liga formação a uma vida preparada para agir, não apenas a uma tradição familiar nominal."
+        "titulo": "O exemplo não é uma garantia",
+        "conteudo": "A experiência de Timóteo não deve ser transformada numa promessa de que toda criança criada na fé escolherá o mesmo caminho. A carta descreve uma história particular e encoraja Timóteo a permanecer no que aprendeu; não afirma que pais podem determinar a consciência ou o futuro de filhos e alunos.\n\nTambém não descreve a formação como controle. O ensino mencionado em 2 Timóteo 3:16–17 tem como finalidade preparar para boas obras. A aplicação precisa preservar essa direção sem usar a passagem para justificar coerção ou apresentar uma rotina familiar única como mandamento bíblico."
       }
     ],
-    "aplicacaoPratica": "Compartilhe histórias e leituras que sejam importantes para sua família, deixando espaço para perguntas e respostas próprias. A passagem encoraja a formação, mas não autoriza controlar a consciência de outra pessoa nem garante um resultado idêntico ao de Timóteo.",
-    "conclusao": "2 Timóteo recorda a fé de Loide e Eunice e a formação de Timóteo nas Escrituras desde a infância. É um exemplo particular de legado espiritual, não uma garantia de que a fé será transmitida automaticamente.",
+    "aplicacaoPratica": "Famílias e comunidades podem compartilhar a leitura bíblica e conversar sobre o que um texto diz, o que ele não diz e como seus ensinamentos podem ser vividos. Um adulto pode explicar por que entende uma passagem de determinada maneira, ouvir perguntas e reconhecer quando não sabe responder.\n\nO exemplo cotidiano também participa da formação: a maneira de tratar outras pessoas, assumir responsabilidades e corrigir os próprios erros pode tornar visíveis os valores ensinados. Essa é uma aplicação atual do tema de formação; não é uma descrição detalhada de como Loide e Eunice ensinaram Timóteo.",
+    "conclusao": "2 Timóteo recorda a fé de Loide e Eunice, o aprendizado de Timóteo desde a infância e a utilidade das Escrituras na formação para boas obras. A passagem incentiva a transmissão responsável do ensino, dentro da família e da comunidade. Ela oferece um exemplo de legado, mas não promete que a trajetória de Timóteo se repetirá em todas as famílias.",
     "relacionados": [
       "cont_o_papel_dos_pai_113",
       "cont_honrando_pai_e__114",
       "cont_o_perdao_no_lar_115"
     ],
     "referenciasBiblicas": [
-      "2 Timóteo 1:3–7",
+      "2 Timóteo 1:3–8",
+      "2 Timóteo 1:16",
+      "2 Timóteo 2:2",
+      "2 Timóteo 2:9",
       "2 Timóteo 3:14–17"
     ]
   },
@@ -4141,33 +4298,37 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Culto doméstico",
     "slug": "culto-domestico",
     "imagem": "/images/conteudos/culto-domestico.svg",
-    "resumo": "Um estudo aprofundado sobre Culto doméstico, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Uma proposta de leitura e conversa em casa, distinguindo prática atual do que os textos bíblicos prescrevem diretamente.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "5 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Culto doméstico\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Deuteronômio 6:4–9; Atos 2:42–47",
+    "introducao": "“Culto doméstico” é o nome dado hoje a uma prática de leitura, oração e conversa em casa; as passagens citadas não prescrevem uma ordem fixa para esse encontro. Deuteronômio 6:4–9 fala de ensinar as palavras de Deus no cotidiano de Israel, e Atos 2:42–47 descreve práticas da comunidade cristã reunida, inclusive em casas. Esses textos podem inspirar uma rotina simples sem transformar um formato moderno em mandamento bíblico.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Culto doméstico\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Ensino no cotidiano — Deuteronômio 6:4–9",
+        "conteudo": "O trecho chama Israel a amar a Deus e manter suas palavras no coração, ensinando-as aos filhos e falando delas em diferentes momentos do dia. A imagem aponta para continuidade na rotina; não estabelece duração, roteiro ou frequência de uma reunião familiar."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Culto doméstico\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "A comunidade nas casas — Atos 2:42–47",
+        "conteudo": "Atos descreve os primeiros discípulos perseverando no ensino, comunhão, partir do pão e orações. Também relata encontros em casas. O foco é a vida da comunidade de Jerusalém, não um manual doméstico detalhado."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Uma rotina possível, não obrigatória",
+        "conteudo": "Uma família pode escolher ler um trecho curto, perguntar o que entendeu e encerrar com oração, adaptando tempo e formato às circunstâncias. Essa sugestão é uma proposta prática, não uma estrutura ordenada literalmente pelos textos."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Culto doméstico\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Se fizer sentido para as pessoas da casa, combine uma frequência realista e permita perguntas. A participação não deve ser imposta como prova de fé; uma conversa respeitosa pode ser mais útil que um roteiro longo.",
+    "conclusao": "Os textos oferecem exemplos de ensino cotidiano e comunhão, mas não prescrevem um único formato de culto em casa. A estrutura sugerida é uma opção editorial adaptável.",
     "relacionados": [
       "cont_o_papel_dos_pai_113",
       "cont_honrando_pai_e__114",
       "cont_o_perdao_no_lar_115"
+    ],
+    "referenciasBiblicas": [
+      "Deuteronômio 6:4–9",
+      "Atos 2:42–47"
     ]
   },
   {
@@ -4176,33 +4337,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Lidando com conflitos familiares",
     "slug": "lidando-com-conflitos-familiares",
     "imagem": "/images/conteudos/lidando-com-conflitos-familiares.jpg",
-    "resumo": "Um estudo aprofundado sobre Lidando com conflitos familiares, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "O relato da separação entre Abrão e Ló como estudo de uma disputa familiar por espaço e recursos.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "4 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Lidando com conflitos familiares\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Gênesis 13:5–12",
+    "introducao": "Gênesis 13:5–12 relata um conflito entre os pastores de Abrão e Ló, cuja riqueza fazia com que a terra não comportasse os rebanhos de ambos. Abrão propõe que se separem e oferece a Ló a primeira escolha da região. O episódio mostra uma resposta específica a uma disputa por recursos; não é um manual completo de mediação nem afirma que afastar-se seja sempre a solução.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Lidando com conflitos familiares\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "A disputa aparece — Gênesis 13:5–7",
+        "conteudo": "Os rebanhos e tendas de Abrão e Ló aumentam, e os pastores entram em conflito porque a terra não comporta todos. O texto apresenta uma causa material para a contenda e informa que cananeus e ferezeus também habitavam a terra."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Lidando com conflitos familiares\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Abrão propõe separação — Gênesis 13:8–9",
+        "conteudo": "Abrão pede que não haja contenda entre eles, lembrando que são parentes, e oferece a Ló a escolha entre as regiões. O narrador mostra uma proposta concreta de desescalada: reconhecer a relação e criar distância para evitar que a disputa prossiga."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "A escolha de Ló e a continuação — Gênesis 13:10–12",
+        "conteudo": "Ló observa a planície do Jordão e escolhe aquela região; os dois se separam. Os versículos seguintes situam Ló perto de Sodoma. O relato não termina no conselho genérico de “ceder”: a escolha tem consequências narrativas que continuam no capítulo."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Lidando com conflitos familiares\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Ao discutir um conflito, procure identificar a causa concreta e se há uma solução prática que reduza o dano. A proposta de Abrão é um exemplo narrativo, não obrigação para quem está em risco ou sofre abuso; nesses casos, segurança e apoio especializado têm prioridade.",
+    "conclusao": "Gênesis 13 descreve uma disputa por recursos entre os grupos de Abrão e Ló e uma separação proposta por Abrão para interromper a contenda. O episódio inspira reflexão, mas não determina uma resposta única para todos os conflitos familiares.",
     "relacionados": [
       "cont_o_papel_dos_pai_113",
       "cont_honrando_pai_e__114",
       "cont_o_perdao_no_lar_115"
+    ],
+    "referenciasBiblicas": [
+      "Gênesis 13:5–12"
     ]
   },
   {
@@ -4211,33 +4375,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Descobrindo seu propósito",
     "slug": "descobrindo-seu-proposito",
     "imagem": "/images/conteudos/descobrindo-seu-proposito.svg",
-    "resumo": "Um estudo aprofundado sobre Descobrindo seu propósito, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Efésios 2:1–10 com aplicação cuidadosa a questões da juventude, distinguindo texto e aplicação atual.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "11 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Descobrindo seu propósito\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Efésios 2:1–10",
+    "introducao": "Efésios 2:1–10 apresenta a salvação como dádiva da graça, recebida pela fé, e conclui que os leitores foram criados em Cristo para boas obras. O trecho fala a uma comunidade e não promete que cada pessoa descobrirá uma profissão predeterminada. Ele oferece uma base para pensar propósito como vida recebida pela graça e orientada ao bem.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Descobrindo seu propósito\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "A condição anterior — Efésios 2:1–3",
+        "conteudo": "Paulo descreve os leitores como mortos em transgressões e influenciados por modos de vida que afastam de Deus. A linguagem prepara o contraste do trecho; não é um julgamento individual sobre a trajetória de cada jovem."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Descobrindo seu propósito\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "A iniciativa de Deus — Efésios 2:4–9",
+        "conteudo": "O texto atribui a salvação à misericórdia e à graça de Deus, recebida mediante a fé, e exclui a ideia de vanglória por obras. Isso impede usar “propósito” como prova de superioridade ou sucesso pessoal."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Criados para boas obras — Efésios 2:10",
+        "conteudo": "A conclusão diz que os leitores foram criados em Cristo para boas obras, preparadas por Deus para que andassem nelas. O foco é uma vida de prática coerente com a graça, não uma promessa de que existe uma única escolha profissional secreta."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Descobrindo seu propósito\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Ao pensar em propósito, comece pelo que o trecho afirma sobre graça e boas obras. Depois pergunte que ações concretas de cuidado, serviço e justiça estão ao seu alcance, sem tratar uma escolha de carreira como resposta completa à passagem.",
+    "conclusao": "Efésios 2:1–10 liga a salvação pela graça a uma vida voltada para boas obras. A passagem dá direção ética e comunitária, sem oferecer um mapa individual de carreira.",
     "relacionados": [
       "cont_identidade_em_c_122",
       "cont_fazendo_escolha_123",
       "cont_o_poder_das_ami_124"
+    ],
+    "referenciasBiblicas": [
+      "Efésios 2:1–10"
     ]
   },
   {
@@ -4281,33 +4448,37 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Fazendo escolhas sábias",
     "slug": "fazendo-escolhas-sabias",
     "imagem": "/images/conteudos/fazendo-escolhas-sabias.svg",
-    "resumo": "Um estudo aprofundado sobre Fazendo escolhas sábias, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Provérbios 3:5–7; Tiago 1:5–8 com aplicação cuidadosa a questões da juventude, distinguindo texto e aplicação atual.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "6 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Fazendo escolhas sábias\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Provérbios 3:5–7; Tiago 1:5–8",
+    "introducao": "Provérbios 3:5–7 aconselha confiar no Senhor e não apoiar a própria compreensão como única referência. Tiago 1:5–8 encoraja quem precisa de sabedoria a pedi-la a Deus. Juntos, os textos orientam uma postura de humildade e busca de sabedoria, mas não funcionam como mecanismo para revelar automaticamente qual opção escolher.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Fazendo escolhas sábias\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Confiar e reconhecer limites — Provérbios 3:5–7",
+        "conteudo": "O poema chama o leitor a confiar no Senhor de todo o coração e reconhecê-lo em seus caminhos. O trecho contrasta confiança com a presunção de ser sábio aos próprios olhos; não desencoraja avaliar fatos ou ouvir conselho responsável."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Fazendo escolhas sábias\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Pedir sabedoria — Tiago 1:5–8",
+        "conteudo": "Tiago orienta quem carece de sabedoria a pedi-la a Deus. O contexto imediato trata de provações e perseverança; por isso, o pedido não deve ser reduzido a receber uma resposta sobrenatural para qualquer decisão cotidiana."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Discernimento como prática",
+        "conteudo": "Os textos apoiam uma decisão humilde, coerente com a fé e aberta à sabedoria. Examinar consequências, valores e conselhos confiáveis é uma aplicação prática; a Bíblia não apresenta aqui uma lista universal de passos para toda escolha."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Fazendo escolhas sábias\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Diante de uma decisão, escreva as opções, consequências previsíveis e valores envolvidos. Ore por sabedoria e converse com pessoas confiáveis. Não interprete uma coincidência ou preferência pessoal como resposta bíblica automática.",
+    "conclusao": "Provérbios e Tiago convidam à confiança e à busca de sabedoria em seus contextos. Eles oferecem princípios de discernimento, não uma fórmula infalível para escolher entre todas as opções.",
     "relacionados": [
       "cont_descobrindo_seu_121",
       "cont_identidade_em_c_122",
       "cont_o_poder_das_ami_124"
+    ],
+    "referenciasBiblicas": [
+      "Provérbios 3:5–7",
+      "Tiago 1:5–8"
     ]
   },
   {
@@ -4316,33 +4487,38 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "O poder das amizades",
     "slug": "o-poder-das-amizades",
     "imagem": "/images/conteudos/o-poder-das-amizades.jpg",
-    "resumo": "Um estudo aprofundado sobre O poder das amizades, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Provérbios 13:20; 27:5–6; 1 Coríntios 15:33 com aplicação cuidadosa a questões da juventude, distinguindo texto e aplicação atual.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "9 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"O poder das amizades\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Provérbios 13:20; Provérbios 27:5–6; 1 Coríntios 15:33",
+    "introducao": "A Bíblia fala sobre a influência das relações por meio de provérbios e instruções às comunidades. Provérbios 13:20 associa companhia e aprendizado; Provérbios 27:5–6 contrasta correção franca e elogio superficial; 1 Coríntios 15:33 adverte contra más companhias no contexto de uma discussão sobre a ressurreição. Os textos ajudam a pensar amizade com nuance.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"O poder das amizades\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Companhia e aprendizado — Provérbios 13:20",
+        "conteudo": "O provérbio diz que quem anda com sábios se torna sábio, enquanto a companhia de tolos traz dano. A frase é uma orientação sapiencial sobre influência, não uma regra matemática que permita classificar uma pessoa por um único amigo."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"O poder das amizades\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Amizade que fala com franqueza — Provérbios 27:5–6",
+        "conteudo": "O texto compara repreensão aberta com amor escondido e descreve como fiéis as feridas de um amigo. Isso valoriza honestidade cuidadosa, não humilhação, controle ou agressão apresentada como “sinceridade”."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "O alerta em Corinto — 1 Coríntios 15:33",
+        "conteudo": "Paulo cita o provérbio ao corrigir pessoas cuja negação da ressurreição ameaçava a fé da comunidade. A advertência está ligada àquele argumento; não autoriza desprezar quem pensa diferente em qualquer assunto."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"O poder das amizades\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Pense em relações que encorajam honestidade, crescimento e respeito mútuo. Se precisar dar ou receber uma crítica, avalie se ela é específica e cuidadosa, em vez de usar a ideia de “amigo fiel” para justificar ofensa.",
+    "conclusao": "Os textos destacam influência e franqueza nas relações, cada qual em seu gênero e contexto. Uma amizade saudável não é definida por concordância constante nem por agressividade disfarçada de correção.",
     "relacionados": [
       "cont_descobrindo_seu_121",
       "cont_identidade_em_c_122",
       "cont_fazendo_escolha_123"
+    ],
+    "referenciasBiblicas": [
+      "Provérbios 13:20",
+      "Provérbios 27:5–6",
+      "1 Coríntios 15:33"
     ]
   },
   {
@@ -4386,33 +4562,37 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Vivendo a fé na escola/faculdade",
     "slug": "vivendo-a-fe-na-escola-faculdade",
     "imagem": "/images/conteudos/vivendo-a-fe-na-escola-faculdade.jpg",
-    "resumo": "Um estudo aprofundado sobre Vivendo a fé na escola/faculdade, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Leitura de Mateus 5:13–16; 1 Pedro 3:15–16 com aplicação cuidadosa a questões da juventude, distinguindo texto e aplicação atual.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "5 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Vivendo a fé na escola/faculdade\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Mateus 5:13–16; 1 Pedro 3:15–16",
+    "introducao": "Os textos bíblicos não tratam diretamente de escolas ou universidades modernas. Mateus 5:13–16 usa as imagens do sal e da luz ao ensinar os discípulos; 1 Pedro 3:15–16 fala de responder sobre a esperança com mansidão e respeito. Aplicá-los à vida de estudante é uma reflexão atual baseada nesses princípios, não uma instrução original sobre instituições de ensino.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Vivendo a fé na escola/faculdade\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Sal e luz — Mateus 5:13–16",
+        "conteudo": "Jesus usa imagens de sal e luz e associa a luz visível às boas obras que levam outros a glorificar o Pai. O trecho não manda buscar atenção para si; o foco declarado é o efeito das boas obras."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Vivendo a fé na escola/faculdade\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Responder com respeito — 1 Pedro 3:15–16",
+        "conteudo": "A carta orienta os leitores a estarem preparados para responder sobre sua esperança, fazendo-o com mansidão, respeito e boa consciência. O contexto da carta inclui sofrimento por fazer o bem. Não recomenda hostilidade contra quem discorda."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Aplicação no ambiente de estudo",
+        "conteudo": "No cotidiano escolar, esses princípios podem significar tratar colegas com respeito, agir com integridade em trabalhos e explicar convicções sem coerção. Essas são aplicações contemporâneas; os versículos não citam escola, universidade ou métodos de evangelização no campus."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Vivendo a fé na escola/faculdade\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Escolha uma ação concreta de integridade ou respeito no ambiente de estudo. Se surgir uma conversa sobre fé, ouça a pergunta, responda sem pressão e reconheça quando não souber algo.",
+    "conclusao": "Mateus e 1 Pedro apresentam boas obras e respostas respeitosas como aspectos do testemunho cristão. Levar esses princípios à escola é aplicação atual, não o cenário original dos textos.",
     "relacionados": [
       "cont_descobrindo_seu_121",
       "cont_identidade_em_c_122",
       "cont_fazendo_escolha_123"
+    ],
+    "referenciasBiblicas": [
+      "Mateus 5:13–16",
+      "1 Pedro 3:15–16"
     ]
   },
   {
@@ -4421,33 +4601,37 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Redes sociais e vida cristã",
     "slug": "redes-sociais-e-vida-crista",
     "imagem": "/images/conteudos/redes-sociais-e-vida-crista.svg",
-    "resumo": "Um estudo aprofundado sobre Redes sociais e vida cristã, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Perguntas práticas para avaliar informações e fala on-line à luz de Filipenses 4 e Tiago 3; os textos não mencionam redes sociais.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "10 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Redes sociais e vida cristã\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Filipenses 4:8–9; Tiago 3:1–12",
+    "introducao": "A Bíblia não menciona redes sociais digitais. Filipenses 4:8–9 orienta os leitores a considerar o que é verdadeiro, justo e digno de louvor; Tiago 3:1–12 trata do poder e dos riscos da fala. Aplicar esses princípios a publicações e conversas on-line é uma reflexão atual, não uma instrução direta sobre plataformas.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Redes sociais e vida cristã\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "O que ocupa a atenção — Filipenses 4:8–9",
+        "conteudo": "Paulo orienta a comunidade a pensar no que é verdadeiro, respeitável, justo, puro, amável e digno de louvor. Em seguida, pede que pratiquem o que aprenderam e receberam. O texto oferece critérios para reflexão; não lista conteúdos digitais nem define uma regra universal de tempo de tela."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Redes sociais e vida cristã\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "O peso das palavras — Tiago 3:1–12",
+        "conteudo": "Tiago compara a língua a um pequeno leme e a uma faísca capaz de causar grande dano. Também critica a incoerência de usar a mesma boca para louvar a Deus e amaldiçoar pessoas. Aplicar a imagem a comentários e mensagens é uma extensão contemporânea do ensino sobre fala."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Perguntas antes de publicar",
+        "conteudo": "As passagens podem inspirar perguntas: a informação é verdadeira? A fala trata pessoas com dignidade? A publicação contribui para o que considero bom? Essas perguntas são uma ferramenta prática baseada nos princípios citados, não uma promessa de que qualquer postagem terá o mesmo efeito."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Redes sociais e vida cristã\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Antes de compartilhar, confira a fonte e releia o texto pensando em quem será afetado. Se uma conversa virar assédio ou ameaça, use recursos de bloqueio e denúncia da plataforma e procure apoio de uma pessoa confiável.",
+    "conclusao": "Filipenses e Tiago oferecem princípios sobre atenção, prática e fala que podem ser aplicados ao ambiente digital. Nenhum dos trechos trata diretamente de redes sociais, então essa ligação deve permanecer identificada como aplicação atual.",
     "relacionados": [
       "cont_descobrindo_seu_121",
       "cont_identidade_em_c_122",
       "cont_fazendo_escolha_123"
+    ],
+    "referenciasBiblicas": [
+      "Filipenses 4:8–9",
+      "Tiago 3:1–12"
     ]
   },
   {
@@ -4491,35 +4675,39 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "A Grande Comissão hoje",
     "slug": "a-grande-comissao-hoje",
     "imagem": "/images/conteudos/a-grande-comissao-hoje.svg",
-    "resumo": "O envio dos discípulos em Mateus 28:16–20: autoridade, fazer discípulos, batizar, ensinar e a promessa de Jesus.",
+    "resumo": "Em Mateus 28:16–20, Jesus envia os discípulos a fazer discípulos de todas as nações, batizando e ensinando. A passagem apresenta a autoridade que sustenta o envio e a promessa da presença de Jesus.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "11 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
     "referencia": "Mateus 28:16–20",
-    "introducao": "Mateus 28:16–20 encerra o Evangelho com Jesus encontrando os onze discípulos na Galileia e confiando-lhes uma missão. A passagem reúne a autoridade de Jesus, o chamado a fazer discípulos de todas as nações, o batismo, o ensino e a promessa de sua presença. “Hoje” é uma aplicação para comunidades cristãs atuais; a cena original pertence ao relato de Mateus.",
+    "introducao": "Mateus encerra seu Evangelho com uma cena de encontro, uma declaração de autoridade e uma missão. A passagem costuma ser chamada de Grande Comissão, mas não é um manual completo de organização para comunidades cristãs. Ela apresenta o que Jesus confia aos discípulos e os elementos que devem orientar a missão: fazer discípulos, batizar, ensinar e agir sob a promessa de sua presença.",
     "desenvolvimento": [
       {
-        "titulo": "O encontro e a autoridade — Mateus 28:16–18",
-        "conteudo": "Os onze vão para a Galileia, adoram Jesus e alguns duvidam. Jesus então declara que toda autoridade lhe foi dada no céu e na terra. O texto não esconde a resposta mista do grupo: adoração e dúvida aparecem na mesma cena."
+        "titulo": "Do ministério na Galileia ao envio às nações",
+        "conteudo": "Mateus 28:16 situa o encontro na Galileia, onde Jesus havia marcado que veria os discípulos. O Evangelho começa a narrar o ministério público de Jesus nessa região e descreve sua atuação com uma sequência que se repete em Mateus 9:35: ensinar, anunciar o Reino e cuidar de pessoas. A repetição ajuda a relacionar a missão dos discípulos ao ministério que o livro já apresentou.\n\nHá também uma mudança de alcance. Em Mateus 10:5–6, Jesus envia os doze a um grupo delimitado, as “ovelhas perdidas da casa de Israel”. No encerramento, a instrução alcança todas as nações (Mateus 28:19). O próprio Evangelho, portanto, registra uma ampliação do envio. Mateus 28 não descreve todos os meios pelos quais isso acontecerá; dirige a missão para além de um único povo.\n\nO grupo reunido na Galileia é formado pelos onze. Mateus registra que os discípulos adoraram Jesus, embora alguns tenham hesitado ou duvidado (Mateus 28:17). O texto não explica o objeto exato dessa dúvida. O detalhe impede que a cena seja lida como se os discípulos fossem apresentados como pessoas sem qualquer incerteza antes de receberem a missão."
       },
       {
-        "titulo": "Fazer discípulos — Mateus 28:19–20a",
-        "conteudo": "Jesus manda fazer discípulos de todas as nações, batizando em nome do Pai, do Filho e do Espírito Santo e ensinando a guardar tudo o que ordenou. A missão inclui formação e prática, não apenas persuadir alguém a tomar uma decisão momentânea."
+        "titulo": "Autoridade e formação de discípulos",
+        "conteudo": "Jesus declara que toda autoridade lhe foi dada no céu e na terra (Mateus 28:18). Essa afirmação precede o envio. A missão não se apoia na autoridade própria dos discípulos nem na capacidade de controlar a resposta de quem os ouvirá. O ponto de partida da passagem é a autoridade de Jesus.\n\nA ordem é fazer discípulos de todas as nações. O texto explica como essa formação acontece: os discípulos batizam em nome do Pai, do Filho e do Espírito Santo e ensinam as pessoas a guardar tudo o que Jesus ordenou (Mateus 28:19–20). A missão inclui ingresso numa comunidade e aprendizado contínuo, não só uma decisão inicial ou a transmissão de informações.\n\nMateus também não reduz o ensino a uma lista abstrata de ideias. A instrução é ensinar a observar o que Jesus ordenou. O Evangelho apresentou esses ensinamentos ao longo de suas narrativas e discursos, inclusive nas instruções sobre reconciliação, oração, serviço e cuidado com outras pessoas."
       },
       {
-        "titulo": "A promessa de presença — Mateus 28:20b",
-        "conteudo": "Jesus promete estar com os discípulos todos os dias até o fim dos tempos. A promessa encerra o envio e o sustenta. O texto não especifica um único método, formato de organização ou resultado numérico para as comunidades atuais."
+        "titulo": "A promessa e seus limites",
+        "conteudo": "A frase final promete a presença de Jesus com os discípulos todos os dias, até o fim dos tempos (Mateus 28:20). Ela acompanha o envio, mas não especifica um método de trabalho, um modelo institucional ou um resultado numérico. Também não promete ausência de oposição: em Mateus, o seguimento de Jesus pode envolver rejeição e sofrimento (Mateus 10:16–25)."
       }
     ],
-    "aplicacaoPratica": "Uma comunidade pode traduzir o ensino em relações de acompanhamento, ensino bíblico e serviço respeitoso. Apresente essas atividades como aplicações atuais, não como um método detalhado prescrito pela passagem.",
-    "conclusao": "Mateus 28:16–20 apresenta a missão como fazer discípulos entre todas as nações, batizar e ensinar sob a autoridade de Jesus e com a promessa de sua presença. A aplicação atual deve permanecer ligada a esses elementos.",
+    "aplicacaoPratica": "Uma comunidade pode aplicar a passagem criando relações de ensino e acompanhamento em que a leitura bíblica se conecte à prática. Pode avaliar se seus encontros ajudam as pessoas a conhecer os ensinamentos de Jesus, fazer perguntas, participar da comunidade e servir outras pessoas.\n\nEssas formas são aplicações atuais. Mateus 28 não prescreve um programa único. A distinção importa: a passagem manda fazer discípulos, batizar e ensinar; a escolha de formatos, cronogramas e métodos depende do contexto da comunidade. Pressão e coerção não são consequências necessárias do texto.",
+    "conclusao": "Mateus 28:16–20 apresenta a missão como formação de discípulos entre todas as nações, por meio do batismo e do ensino dos mandamentos de Jesus. A autoridade de Cristo fundamenta o envio, e sua presença acompanha os discípulos. As comunidades podem adotar diferentes formas de cumprir essa tarefa, desde que não confundam suas estratégias próprias com ordens que o texto não dá.",
     "relacionados": [
       "cont_o_poder_do_test_130",
       "cont_o_que_e_discipu_131",
       "cont_evangelismo_rel_132"
     ],
     "referenciasBiblicas": [
+      "Mateus 4:23",
+      "Mateus 9:35",
+      "Mateus 10:5–8",
+      "Mateus 10:16–25",
       "Mateus 28:16–20"
     ]
   },
@@ -4529,36 +4717,37 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "O poder do testemunho",
     "slug": "o-poder-do-testemunho",
     "imagem": "/images/conteudos/o-poder-do-testemunho.jpg",
-    "resumo": "Como o homem curado em João 9 relata o que sabe e responde às perguntas sobre Jesus.",
+    "resumo": "Em João 9, um homem curado por Jesus responde a perguntas sobre o que aconteceu. A narrativa mostra seu entendimento avançando enquanto ele relata o que sabe, sem transformar seu testemunho em garantia de que todos serão convencidos.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "4 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
     "referencia": "João 9:1–38",
-    "introducao": "João 9:1–38 narra a cura de um homem cego de nascença e as perguntas que surgem depois. O homem relata o que aconteceu e, ao longo do capítulo, responde a interrogadores com o conhecimento que tem. O relato mostra um testemunho situado; não é um roteiro de debate nem uma promessa de que toda experiência pessoal convencerá outras pessoas.",
+    "introducao": "João 9 conta a cura de um homem cego de nascença e a discussão que surge depois dela. O episódio não é apresentado como uma técnica para vencer debates. Seu foco é uma narrativa em que vizinhos, líderes, pais e o próprio homem respondem de maneiras diferentes ao acontecimento.\n\nO testemunho do homem se desenvolve ao longo do capítulo. Primeiro, ele relata a ação de Jesus; depois, responde a perguntas mais difíceis e passa a expressar uma compreensão mais definida sobre quem Jesus é.",
     "desenvolvimento": [
       {
-        "titulo": "O acontecimento — João 9:1–12",
-        "conteudo": "Jesus encontra um homem cego de nascença, faz lodo, aplica-o aos olhos e manda que se lave no tanque de Siloé. O homem volta vendo. Quando os vizinhos perguntam o que ocorreu, ele conta o que Jesus fez e diz que o homem se chama Jesus."
+        "titulo": "A cegueira e a pergunta sobre culpa",
+        "conteudo": "No início, os discípulos perguntam a Jesus se a cegueira do homem foi causada pelo pecado dele ou de seus pais (João 9:1–2). Jesus rejeita essa explicação como resposta para aquele caso (João 9:3). O episódio, portanto, não autoriza atribuir a deficiência do homem a uma culpa pessoal ou familiar.\n\nJesus então fala de sua relação com as obras de Deus e se identifica como a luz do mundo (João 9:4–5). Depois, faz lodo, aplica-o aos olhos do homem e o manda lavar-se no tanque de Siloé. O homem obedece e volta vendo (João 9:6–7). João informa que o nome Siloé significa “Enviado”; esse detalhe está no próprio relato, mas não é preciso construir sobre ele uma explicação simbólica que o capítulo não desenvolve.\n\nO sinal ocorre, então, no contexto de uma discussão sobre identidade, autoridade e visão. A imagem da luz reaparece ao final do capítulo, mas isso não significa que a cegueira física seja equivalente a uma falha espiritual. Jesus já rejeitou a culpa pessoal como explicação para a condição do homem."
       },
       {
-        "titulo": "As perguntas e respostas — João 9:13–27",
-        "conteudo": "O capítulo relata interrogatórios por fariseus, divergência sobre o sábado e a convocação dos pais do homem. Diante das perguntas repetidas, o homem distingue o que sabe do que não sabe: afirma que era cego e agora vê. O texto constrói a cena por meio desse confronto."
+        "titulo": "Um relato que começa pelo que aconteceu",
+        "conteudo": "Os vizinhos perguntam se aquele é o mesmo homem que costumava pedir esmolas. Depois de reconhecerem que se trata dele, perguntam como passou a enxergar. O homem conta o que Jesus fez e identifica Jesus pelo nome (João 9:8–12). Nesse primeiro momento, seu relato é simples: descreve as ações de Jesus e o resultado.\n\nOs líderes religiosos também interrogam o homem. O fato de a cura ter ocorrido no sábado divide as opiniões de alguns deles: há quem a considere incompatível com sua interpretação do sábado e quem pergunte como um pecador poderia realizar um sinal daquele tipo (João 9:13–17). O capítulo registra uma divergência; não apresenta todos os interlocutores como se tivessem a mesma reação.\n\nQuando perguntam ao homem quem pensa que Jesus é, ele responde que é um profeta (João 9:17). Sua compreensão vai se desenvolvendo dentro da narrativa. Mais tarde, ele argumenta que Jesus deve vir de Deus, pois, em sua avaliação, não faria o que fez se não fosse assim (João 9:30–33)."
       },
       {
-        "titulo": "A conclusão do encontro — João 9:28–38",
-        "conteudo": "O homem questiona os interrogadores, é expulso e depois encontra Jesus. A conversa final leva ao reconhecimento de Jesus como Filho de Deus. Esse desfecho pertence ao relato de João e não deve ser convertido em garantia de que todo testemunho terá o mesmo resultado social."
+        "titulo": "Pressão, testemunho e encontro com Jesus",
+        "conteudo": "Os pais confirmam que aquele é seu filho e que nasceu cego, mas não explicam a cura. João informa que eles temiam ser expulsos da sinagoga e por isso deixam que o próprio filho responda (João 9:18–23). O texto relaciona esse receio à situação narrada, sem oferecer uma descrição completa das práticas de todas as comunidades da época.\n\nDepois, o homem é interrogado novamente e insiste no fato que conhece: era cego e agora vê (João 9:24–27). Não inventa respostas para perguntas às quais não pode responder. Essa honestidade é um aspecto central do seu testemunho.\n\nO homem acaba expulso pelos interrogadores. Jesus o encontra, conversa com ele e o conduz a uma declaração de fé (João 9:34–38). O capítulo termina contrapondo sua crescente compreensão à postura daqueles que afirmam ver, mas não reconhecem o que o relato apresenta (João 9:39–41). Esse contraste é literário e teológico; não deve ser aplicado para estigmatizar pessoas com deficiência visual."
       }
     ],
-    "aplicacaoPratica": "Ao contar uma experiência, descreva com honestidade o que aconteceu e diferencie observação de interpretação. Respeite perguntas e limites de quem ouve; o capítulo não exige que alguém invente certeza sobre o que não sabe.",
-    "conclusao": "João 9 apresenta o testemunho de um homem sobre uma cura e sua compreensão progressiva de Jesus. A narrativa valoriza dizer a verdade sobre a própria experiência, sem prometer que toda conversa terminará do mesmo modo.",
+    "aplicacaoPratica": "Ao compartilhar uma experiência, é útil distinguir o acontecimento, sua interpretação e as perguntas que continuam sem resposta. O homem de João 9 não sabe tudo sobre Jesus no início do capítulo, mas não falsifica o que viveu. Sua clareza cresce à medida que a narrativa avança.\n\nQuem ouve também deve poder perguntar sem ser tratado como inimigo. O relato mostra que testemunhar não garante concordância nem controla a reação de outras pessoas. Uma aplicação responsável é falar com honestidade, escutar com respeito e não pressionar alguém a afirmar uma certeza que ainda não tem.",
+    "conclusao": "João 9 apresenta um testemunho construído ao longo de uma história: o homem relata uma cura, responde às perguntas e amplia sua compreensão de Jesus. O capítulo valoriza a verdade sobre a experiência, mas não transforma o desfecho particular do personagem em promessa de que todo testemunho produzirá a mesma resposta.",
     "relacionados": [
       "cont_a_grande_comiss_129",
       "cont_o_que_e_discipu_131",
       "cont_evangelismo_rel_132"
     ],
     "referenciasBiblicas": [
-      "João 9:1–38"
+      "João 8:12",
+      "João 9:1–41"
     ]
   },
   {
@@ -4707,36 +4896,41 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "A compaixão de Jesus pelas multidões",
     "slug": "compaixao-pelas-almas",
     "imagem": "/images/conteudos/compaixao-pelas-almas.svg",
-    "resumo": "A compaixão de Jesus, o ensino e a imagem da colheita em Mateus 9:35–38.",
+    "resumo": "Mateus 9:35–38 liga o ensino e o cuidado de Jesus à compaixão pelas multidões. Diante da imagem de pessoas aflitas e sem pastor, Jesus orienta os discípulos a pedir trabalhadores ao Senhor da colheita.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "5 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
     "referencia": "Mateus 9:35–38",
-    "introducao": "Mateus 9:35–38 resume Jesus percorrendo cidades e aldeias, ensinando, anunciando o evangelho do Reino e curando. Ao ver as multidões, ele se compadece porque estão aflitas e desamparadas, como ovelhas sem pastor. A passagem liga compaixão a ensino, cuidado e oração por trabalhadores para a colheita.",
+    "introducao": "Mateus 9:35–38 resume uma parte do ministério de Jesus e prepara a narrativa do envio dos doze. O texto apresenta uma sequência: Jesus ensina e anuncia o Reino, vê a condição das multidões, sente compaixão e orienta os discípulos a orar por trabalhadores.\n\nA passagem trata a compaixão como resposta à vulnerabilidade das pessoas. A imagem da colheita não deve apagar o retrato anterior nem reduzir as multidões a números.",
     "desenvolvimento": [
       {
-        "titulo": "A atuação de Jesus — Mateus 9:35",
-        "conteudo": "Jesus percorre cidades e aldeias, ensina nas sinagogas, anuncia o evangelho do Reino e cura enfermidades. O versículo resume ações do ministério de Jesus; não prescreve que todo indivíduo ou organização reproduza cada função da mesma maneira."
+        "titulo": "Um resumo do ministério de Jesus",
+        "conteudo": "Mateus 9:35 descreve Jesus percorrendo cidades e aldeias, ensinando nas sinagogas, anunciando o evangelho do Reino e curando doenças e enfermidades. O versículo se aproxima do resumo de Mateus 4:23. Essa repetição ajuda a enquadrar os relatos entre os dois versículos: Mateus apresenta diferentes atos de ensino, anúncio e cura como partes do ministério de Jesus.\n\nEssa descrição é um resumo do que Jesus faz no Evangelho. Ela não é, por si só, uma instrução para que toda pessoa ou organização cristã reproduza cada atividade da mesma maneira. O texto passa do retrato do ministério de Jesus à resposta que ele espera dos discípulos: olhar para as multidões, orar por trabalhadores e, nos versículos seguintes, participar do envio."
       },
       {
-        "titulo": "A multidão e a compaixão — Mateus 9:36",
-        "conteudo": "Ao ver as pessoas, Jesus se compadece e o texto descreve sua condição com a imagem de ovelhas sem pastor. A passagem dirige o olhar para a vulnerabilidade da multidão, não para classificá-la como alvo impessoal de uma campanha."
+        "titulo": "A imagem das ovelhas sem pastor",
+        "conteudo": "Ao ver a multidão, Jesus se compadece porque as pessoas estão aflitas e desamparadas, como ovelhas sem pastor (Mateus 9:36). A imagem do pastor aparece em outras passagens bíblicas para falar de liderança e cuidado. Em Números 27:17, Moisés pede que o povo não fique sem alguém que o conduza; Ezequiel 34:5–6 descreve o sofrimento de ovelhas dispersas e sem cuidado.\n\nEssas passagens ajudam a reconhecer a força da imagem, mas Mateus 9:36 mantém o foco nas pessoas que Jesus vê. Elas não são apresentadas como instrumentos de um plano de crescimento. A compaixão dirige o olhar para sua condição."
       },
       {
-        "titulo": "Colheita e oração — Mateus 9:37–38",
-        "conteudo": "Jesus compara a multidão a uma grande colheita e diz que os trabalhadores são poucos. Em seguida, manda pedir ao Senhor da colheita que envie trabalhadores. A resposta explícita à necessidade apresentada é compaixão e oração por pessoas que sirvam."
+        "titulo": "Colheita, oração e envio",
+        "conteudo": "Jesus compara a colheita a algo grande e os trabalhadores a poucos. Sua instrução explícita aos discípulos é pedir ao Senhor da colheita que envie trabalhadores (Mateus 9:37–38). O primeiro passo indicado no texto é a oração.\n\nA narrativa continua no capítulo seguinte: Jesus chama os doze, dá-lhes autoridade e os envia (Mateus 10:1–8). Há, assim, uma ligação entre a oração por trabalhadores e o envio dos discípulos. No primeiro envio, a tarefa deles é delimitada ao povo de Israel (Mateus 10:5–6); no encerramento do Evangelho, o alcance do envio se estende a todas as nações (Mateus 28:19). Mateus descreve essas etapas em contextos diferentes."
       }
     ],
-    "aplicacaoPratica": "Ao planejar uma ação cristã, comece ouvindo as necessidades que as pessoas expressam e ofereça ajuda respeitosa, sem reduzir ninguém a uma meta de conversão. A imagem da passagem desemboca em oração por trabalhadores.",
-    "conclusao": "Mateus 9:35–38 une o ministério de Jesus, sua compaixão pelas multidões e a oração por trabalhadores. A missão cristã deve conservar a dignidade das pessoas descritas no texto.",
+    "aplicacaoPratica": "Uma aplicação contemporânea pode começar pela escuta: antes de decidir como ajudar, perguntar às pessoas quais necessidades elas reconhecem. O serviço pode incluir ensino, apoio e cuidado, conforme a situação e a capacidade da comunidade. Essas são formas atuais de responder à compaixão; Mateus 9 não prescreve uma estrutura única de ação social.\n\nA oração por trabalhadores também pode levar uma comunidade a examinar como participa do cuidado que pede. Isso não significa que toda necessidade possa ser resolvida localmente, nem que a passagem prometa resultados imediatos. Significa levar a sério tanto a oração quanto a dignidade das pessoas que o texto coloca no centro da cena.",
+    "conclusao": "Mateus 9:35–38 relaciona o ministério de Jesus à compaixão e ao pedido por trabalhadores. A sequência continua com o envio dos doze. Para a leitura atual, o texto oferece uma orientação clara para enxergar necessidades, orar e servir com respeito, sem converter pessoas em metas ou tratar uma aplicação contemporânea como se fosse um método prescrito pela passagem.",
     "relacionados": [
       "cont_a_grande_comiss_129",
       "cont_o_poder_do_test_130",
       "cont_o_que_e_discipu_131"
     ],
     "referenciasBiblicas": [
-      "Mateus 9:35–38"
+      "Mateus 4:23",
+      "Mateus 9:35–38",
+      "Mateus 10:1–8",
+      "Mateus 28:19",
+      "Números 27:17",
+      "Ezequiel 34:5–6"
     ]
   },
   {
@@ -6180,33 +6374,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "A importância do contexto literário",
     "slug": "a-importancia-do-contexto-literario",
     "imagem": "/images/conteudos/a-importancia-do-contexto-literario.svg",
-    "resumo": "Um estudo aprofundado sobre A importância do contexto literário, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Um roteiro para delimitar uma passagem, observar sua forma e acompanhar como o contexto orienta a leitura, com exemplo em Lucas 10:25–37.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "9 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"A importância do contexto literário\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Lucas 10:25–37",
+    "introducao": "Ler uma passagem em seu contexto literário significa observar o que vem antes e depois, quem fala, a quem e como a unidade se desenvolve. Lucas 10:25–37, por exemplo, começa com perguntas sobre a vida eterna e o próximo, inclui a parábola e termina com uma ordem. Isolar apenas a história do samaritano perde o argumento que a moldura fornece.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"A importância do contexto literário\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Delimite a unidade",
+        "conteudo": "Leia parágrafos anteriores e posteriores para perceber onde a cena começa e termina. Em Lucas 10, a pergunta do intérprete da Lei inicia a conversa; a ordem final de Jesus encerra a unidade."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"A importância do contexto literário\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Observe a forma do texto",
+        "conteudo": "Pergunte se está lendo narrativa, poesia, parábola ou carta. Em uma parábola, identifique a situação e a conclusão explicada pelo próprio narrador ou personagem. Não trate cada detalhe narrativo como símbolo independente."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Siga as conexões",
+        "conteudo": "Repare em repetições, perguntas, respostas e mudanças de cena. Em Lucas 10:25–37, as duas perguntas e a pergunta final de Jesus conduzem a interpretação. A conclusão ajuda a entender por que a história foi contada."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"A importância do contexto literário\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Escolha uma passagem curta, leia a seção completa e escreva: quem fala, qual problema está em discussão, quais palavras se repetem e como a unidade termina. Depois confira se a sua síntese inclui esses elementos.",
+    "conclusao": "O contexto literário não substitui a leitura atenta da passagem; ele permite acompanhar a função de suas partes dentro do argumento ou da narrativa.",
     "relacionados": [
       "cont_contexto_histor_178",
       "cont_observacao_inte_179",
       "cont_como_fazer_um_e_180"
+    ],
+    "referenciasBiblicas": [
+      "Lucas 10:25–37"
     ]
   },
   {
@@ -6250,33 +6447,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Observação, interpretação e aplicação",
     "slug": "observacao-interpretacao-e-aplicacao",
     "imagem": "/images/conteudos/observacao-interpretacao-e-aplicacao.svg",
-    "resumo": "Um estudo aprofundado sobre Observação, interpretação e aplicação, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Um método de três etapas para separar o que a passagem diz, como suas partes se relacionam e quais aplicações decorrem do texto.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "6 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Observação, interpretação e aplicação\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Lucas 10:25–37",
+    "introducao": "Um estudo bíblico fica mais claro quando separa três etapas: observar o que o texto diz, interpretar como as partes se relacionam e só então pensar em aplicação. Lucas 10:25–37 oferece um exemplo: é possível distinguir as ações narradas, o sentido da pergunta final de Jesus e a ordem dirigida ao interlocutor.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Observação, interpretação e aplicação\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Observação: o que está escrito?",
+        "conteudo": "Registre personagens, ações, falas, repetições e sequência sem explicar ainda o motivo. Na parábola, o texto diz que o samaritano vê o ferido, se compadece, cuida das feridas e providencia hospedagem."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Observação, interpretação e aplicação\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Interpretação: como as partes se relacionam?",
+        "conteudo": "Use o início e o final da unidade para compreender o foco. Jesus pergunta qual personagem agiu como próximo e recebe como resposta “o que usou de misericórdia”. A ordem final confirma a direção da história."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Aplicação: que resposta cabe hoje?",
+        "conteudo": "Uma aplicação deve manter relação com o sentido observado. A passagem pode levar a refletir sobre cuidado concreto de pessoas necessitadas; ela não autoriza estereótipos sobre grupos contemporâneos."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Observação, interpretação e aplicação\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Faça três colunas ao estudar: observações do texto, interpretação apoiada no contexto e possíveis aplicações. Se uma aplicação não consegue apontar para observação e interpretação que a sustentem, revise-a.",
+    "conclusao": "Separar observação, interpretação e aplicação torna visível a passagem entre o que o texto afirma e a resposta que o leitor propõe.",
     "relacionados": [
       "cont_a_importancia_d_177",
       "cont_contexto_histor_178",
       "cont_como_fazer_um_e_180"
+    ],
+    "referenciasBiblicas": [
+      "Lucas 10:25–37"
     ]
   },
   {
@@ -6320,33 +6520,38 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Comparando passagens paralelas",
     "slug": "comparando-passagens-paralelas",
     "imagem": "/images/conteudos/comparando-passagens-paralelas.svg",
-    "resumo": "Um estudo aprofundado sobre Comparando passagens paralelas, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Como comparar os relatos da parábola do semeador em Mateus, Marcos e Lucas sem apagar as diferenças de cada Evangelho.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "11 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Comparando passagens paralelas\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Mateus 13:1–23; Marcos 4:1–20; Lucas 8:4–15",
+    "introducao": "Passagens paralelas são relatos que tratam de um mesmo episódio ou ensino. A parábola do semeador aparece em Mateus 13, Marcos 4 e Lucas 8. Compará-las pode mostrar elementos compartilhados e diferenças de apresentação, desde que cada relato seja lido primeiro em seu próprio contexto.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Comparando passagens paralelas\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Leia cada relato por inteiro",
+        "conteudo": "Comece com uma leitura separada de cada Evangelho. Registre a sequência, o público, as perguntas e a explicação de Jesus antes de colocar os textos lado a lado."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Comparando passagens paralelas\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Compare sem apagar diferenças",
+        "conteudo": "As três versões incluem a parábola e a explicação sobre os terrenos. Anote o que cada uma explicita e evite completar um relato com detalhes de outro sem avisar que está fazendo uma comparação."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Retorne ao contexto de cada livro",
+        "conteudo": "Depois da comparação, releia cada passagem ao redor. O objetivo não é decidir que um relato é mais completo, mas observar como cada evangelista organiza e comunica o ensino em sua narrativa."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Comparando passagens paralelas\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Monte uma tabela com uma coluna por passagem e linhas para personagens, imagens, explicação e conclusão. Marque semelhanças e diferenças com as referências. Não chame de contradição uma diferença antes de entender o que cada relato afirma.",
+    "conclusao": "A comparação é útil quando preserva a leitura individual de cada passagem e deixa claras as observações feitas em cada texto.",
     "relacionados": [
       "cont_a_importancia_d_177",
       "cont_contexto_histor_178",
       "cont_observacao_inte_179"
+    ],
+    "referenciasBiblicas": [
+      "Mateus 13:1–23",
+      "Marcos 4:1–20",
+      "Lucas 8:4–15"
     ]
   },
   {
@@ -6355,33 +6560,37 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Erros comuns de interpretação",
     "slug": "erros-comuns-de-interpretacao",
     "imagem": "/images/conteudos/erros-comuns-de-interpretacao.jpg",
-    "resumo": "Um estudo aprofundado sobre Erros comuns de interpretação, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Como evitar leituras que isolam frases, inventam sentidos para detalhes ou aplicam uma passagem antes de interpretá-la.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "4 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Erros comuns de interpretação\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Lucas 10:25–37; Mateus 13:1–23",
+    "introducao": "Alguns erros de interpretação surgem quando se destaca uma frase sem ler o contexto, se atribui significado oculto a todo detalhe ou se aplica uma passagem sem considerar sua conclusão. Lucas 10:25–37 e Mateus 13:1–23 mostram por que perguntas, contexto e explicações presentes no próprio texto importam.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Erros comuns de interpretação\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Isolar uma frase",
+        "conteudo": "Uma frase pode mudar de função quando separada da pergunta que a provocou. Em Lucas 10, a parábola do samaritano responde a uma conversa; ler também Lucas 10:25–29 e 36–37 revela o movimento completo."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Erros comuns de interpretação\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Inventar símbolos para cada detalhe",
+        "conteudo": "Em Mateus 13, Jesus explica os quatro terrenos. A explicação orienta a leitura; não é necessário criar significados adicionais para tudo o que aparece na cena."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Aplicar antes de interpretar",
+        "conteudo": "Uma aplicação deve decorrer do sentido da passagem. Primeiro identifique o que Jesus explica e a que público responde; depois formule uma aplicação compatível, sem transformar a história em promessa que o texto não faz."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Erros comuns de interpretação\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Ao preparar uma explicação, escreva a passagem completa, seu contexto imediato, a interpretação que o texto oferece e a aplicação. Sinalize como hipótese qualquer inferência que não esteja explicitamente explicada.",
+    "conclusao": "A leitura cuidadosa não elimina diferenças interpretativas, mas ajuda a distinguir o que está escrito, o que é inferido e o que é aplicação do leitor.",
     "relacionados": [
       "cont_a_importancia_d_177",
       "cont_contexto_histor_178",
       "cont_observacao_inte_179"
+    ],
+    "referenciasBiblicas": [
+      "Lucas 10:25–37",
+      "Mateus 13:1–23"
     ]
   },
   {
@@ -6425,33 +6634,37 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Usando ferramentas bíblicas",
     "slug": "usando-ferramentas-biblicas",
     "imagem": "/images/conteudos/usando-ferramentas-biblicas.jpg",
-    "resumo": "Um estudo aprofundado sobre Usando ferramentas bíblicas, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Uma rotina prática para consultar referências, dicionários e comentários sem substituir a leitura direta da passagem.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "4 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Usando ferramentas bíblicas\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Atos 17:10–12; Lucas 10:25–37",
+    "introducao": "Ferramentas de consulta podem ajudar a localizar passagens paralelas, conferir palavras e acompanhar o contexto, mas não substituem a leitura do texto. Atos 17:10–12 descreve os bereanos examinando diariamente as Escrituras; Lucas 10:25–37 ilustra como seguir uma unidade inteira antes de resumir seu ensino.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Usando ferramentas bíblicas\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Comece pela passagem",
+        "conteudo": "Leia o texto completo na tradução utilizada e marque palavras ou dúvidas. Identifique livro, capítulo, falantes e sequência antes de abrir comentários ou notas."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Usando ferramentas bíblicas\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Use referências cruzadas com critério",
+        "conteudo": "Uma referência paralela pode ampliar o estudo, mas confirme se trata da mesma situação ou apenas de um tema parecido. Leia a passagem citada no próprio contexto, sem transportar automaticamente conclusões."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Registre fontes e limites",
+        "conteudo": "Anote a tradução e as ferramentas consultadas. Dicionários, concordâncias e comentários têm escopos diferentes; não atribua a uma palavra um significado só porque aparece em outro contexto. Compare o uso e deixe explícitas as incertezas."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Usando ferramentas bíblicas\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Uma rotina simples: ler a passagem, formular a pergunta, consultar referências, verificar o contexto de cada referência e registrar o que foi confirmado. Ferramentas ajudam a investigar; a conclusão ainda precisa responder ao texto estudado.",
+    "conclusao": "Ferramentas são auxiliares de leitura. O exame cuidadoso da passagem e a verificação do contexto continuam necessários, como ilustra o procedimento descrito em Atos 17:10–12.",
     "relacionados": [
       "cont_a_importancia_d_177",
       "cont_contexto_histor_178",
       "cont_observacao_inte_179"
+    ],
+    "referenciasBiblicas": [
+      "Atos 17:10–12",
+      "Lucas 10:25–37"
     ]
   }
 ];

@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { AnimatedHeroBackground } from '@/components/ui/AnimatedHeroBackground';
 import {
   Download,
@@ -29,9 +30,8 @@ import {
   MOCK_DEVOCIONAIS_CANONICOS,
   getCanonicalDevotionalSlug,
   MOCK_LIVROS,
-  SERIE_LICOES,
-  MOCK_LICOES,
 } from '@/lib/mockData';
+import { LICOES_ADULTOS_2027, SERIE_ADULTOS_2027 } from '@/lib/licoes-adultos-2027';
 import { Modal } from '@/components/ui/Modal';
 import { ApoioModal } from '@/components/ui/ApoioModal';
 import { useI18n } from '@/lib/i18n/I18nContext';
@@ -405,10 +405,10 @@ export default function HomePage() {
                   <span>{t.licoes.pageBadge}</span>
                 </div>
                 <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight">
-                  {SERIE_LICOES.titulo}
+                  {SERIE_ADULTOS_2027.titulo}
                 </h2>
-                <p className="text-base sm:text-lg text-[#E5C05B] font-semibold">{SERIE_LICOES.subtitulo}</p>
-                <p className="text-sm text-slate-300 leading-relaxed max-w-2xl">{SERIE_LICOES.descricao}</p>
+                <p className="text-base sm:text-lg text-[#E5C05B] font-semibold">{SERIE_ADULTOS_2027.subtitulo}</p>
+                <p className="text-sm text-slate-300 leading-relaxed max-w-2xl">{SERIE_ADULTOS_2027.descricao}</p>
                 
                 <div className="pt-4">
                   <Link
@@ -423,9 +423,12 @@ export default function HomePage() {
               
               <div className="shrink-0 w-48 sm:w-56 hidden sm:block">
                 <Link href="/licoes">
-                  <img 
-                    src="/images/licoes/capa-adultos-4-trimestre-2026.png" 
-                    alt="Lições Bíblicas Adultos — 4º Trimestre 2026 — O Deus da Aliança" 
+                  <Image
+                    src={SERIE_ADULTOS_2027.capa}
+                    alt="Lições Bíblicas Adultos — 1º Trimestre 2027 — Tornai para mim e Eu Tornarei para vós"
+                    width={839}
+                    height={1280}
+                    sizes="(max-width: 639px) 0px, 224px"
                     className="w-full h-auto object-contain rounded-xl shadow-2xl border border-slate-700/50 hover:scale-105 transition-transform duration-500"
                   />
                 </Link>
@@ -435,10 +438,10 @@ export default function HomePage() {
             <div className="space-y-3 relative z-10 pt-4 border-t border-slate-800/80">
               <div className="flex items-center justify-between text-xs text-slate-400">
                 <span className="font-bold uppercase tracking-wider text-slate-300">Índice das 13 Lições</span>
-                <span className="text-[#E5C05B] font-mono">13 tópicos bíblicos</span>
+                <span className="text-[#E5C05B] font-mono">Zacarias · 1º trimestre de 2027</span>
               </div>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
-                {MOCK_LICOES.slice(0, 6).map((licao) => (
+                {LICOES_ADULTOS_2027.slice(0, 6).map((licao) => (
                   <Link
                     key={licao.numero}
                     href={`/licoes/${licao.slug}`}
@@ -451,7 +454,7 @@ export default function HomePage() {
                       <h4 className="text-xs font-bold text-white group-hover:text-[#E5C05B] transition-colors truncate">
                         {licao.titulo}
                       </h4>
-                      <span className="text-[11px] text-slate-400 font-mono block">{licao.referenciaBiblica}</span>
+                      <span className="text-[11px] text-slate-400 font-mono block">{licao.texto}</span>
                     </div>
                   </Link>
                 ))}
@@ -828,7 +831,7 @@ export default function HomePage() {
                 <span>Acompanhar no YouTube</span>
               </a>
               <Link href={localizePath('/contato')} className="px-6 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-xs border border-slate-700 transition-all flex items-center justify-center gap-2">
-                Falar com o projeto
+                Ver canais disponíveis
               </Link>
             </div>
           </div>

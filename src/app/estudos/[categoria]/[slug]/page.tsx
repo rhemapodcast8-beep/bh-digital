@@ -48,7 +48,6 @@ export default async function CategoriaEstudoDetailPage({ params }: Props) {
 
   const relacionados = estudosDaCategoria
     .filter(e => e.slug !== slug)
-    .sort(() => 0.5 - Math.random())
     .slice(0, 3);
 
   return (

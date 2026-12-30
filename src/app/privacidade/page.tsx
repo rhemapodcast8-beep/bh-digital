@@ -12,7 +12,8 @@ export default function PrivacidadePage() {
       <div className="max-w-4xl mx-auto space-y-8">
         <div className="text-center space-y-4 pb-8 border-b border-slate-800">
           <h1 className="text-4xl font-extrabold text-white">{t.privacidade.pageTitle}</h1>
-          <p className="text-lg text-slate-400">Informações sobre os dados tratados pelos recursos atualmente disponíveis no site.</p>
+          <p className="text-lg text-slate-400">{t.privacidade.intro}</p>
+          <p className="text-sm text-slate-500">{t.privacidade.lastUpdate}: {t.privacidade.lastUpdateDate}</p>
         </div>
 
         <div className="prose prose-invert prose-slate max-w-none text-slate-300 space-y-6">

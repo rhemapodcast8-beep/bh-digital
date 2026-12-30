@@ -1,6 +1,7 @@
 export type PageRoute =
   | '/'
   | '/biblia'
+  | '/jornada-biblica'
   | '/estudos'
   | '/estudos/esbocos'
   | '/estudos/estudos-biblicos'

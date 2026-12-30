@@ -13,6 +13,8 @@ import { Pagination } from '@/components/ui/Pagination';
 import { PremiumPageBackground } from '@/components/ui/PremiumPageBackground';
 import { PageHero } from '@/components/ui/PageHero';
 import { AnimatedSection } from '@/components/ui/AnimatedSection';
+import Image from 'next/image';
+import { SERIE_JOVENS_2027 } from '@/lib/licoes-jovens-2027';
 
 export const metadata: Metadata = {
   title: 'Lições Bíblicas Jovens | BH DIGITAL',
@@ -51,7 +53,29 @@ export default async function LicoesJovensPage({
           decorationVariant="dots"
         />
 
-        {/* Revista Atual (Apenas na página 1) */}
+        {/* Nova edição 2027; a coleção existente abaixo permanece disponível. */}
+        {currentPage === 1 && (
+          <AnimatedSection delay={60}>
+            <section className="relative overflow-hidden rounded-3xl border border-blue-500/30 bg-gradient-to-br from-[#0F1E3A] via-[#0A1326] to-[#070D18] p-8 shadow-2xl sm:p-12">
+              <div className="grid items-center gap-8 md:grid-cols-[1fr_220px]">
+                <div className="space-y-5">
+                  <p className="inline-flex rounded-full border border-blue-400/30 bg-blue-500/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-blue-300">
+                    CPAD • Jovens — Aluno • {SERIE_JOVENS_2027.trimestre}
+                  </p>
+                  <h2 className="text-3xl font-extrabold leading-tight text-white sm:text-4xl">{SERIE_JOVENS_2027.titulo}</h2>
+                  <p className="max-w-3xl text-lg font-semibold leading-relaxed text-blue-200">{SERIE_JOVENS_2027.subtitulo}</p>
+                  <p className="text-sm text-slate-300">Comentarista: <strong className="text-white">{SERIE_JOVENS_2027.comentarista}</strong></p>
+                  <Link href="/licoes-jovens/2027" className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-blue-500 to-blue-400 px-5 py-3 text-sm font-bold text-white hover:from-blue-400 hover:to-blue-300">
+                    Acessar as 13 lições <BookOpen className="h-4 w-4" />
+                  </Link>
+                </div>
+                <Image src={SERIE_JOVENS_2027.capa} alt="Capa de Lições Bíblicas Jovens, Aluno, 1º Trimestre de 2027: O Trono da Graça" width={1578} height={2375} sizes="(max-width: 768px) 192px, 220px" className="mx-auto h-auto w-40 rounded-xl border border-white/15 shadow-2xl sm:w-48 md:w-full" />
+              </div>
+            </section>
+          </AnimatedSection>
+        )}
+
+        {/* Revista anterior preservada (apenas na página 1) */}
         {currentPage === 1 && (
           <AnimatedSection delay={80}>
             <section

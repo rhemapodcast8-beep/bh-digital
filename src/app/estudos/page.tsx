@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { BookMarked, ChevronRight } from 'lucide-react';
-import { MOCK_ESTUDOS } from '@/lib/mockData';
+import { ChevronRight } from 'lucide-react';
+import { MOCK_ESTUDOS, MOCK_ESTUDO_CATEGORIAS } from '@/lib/mockData';
 import { Pagination } from '@/components/ui/Pagination';
 import { PremiumPageBackground } from '@/components/ui/PremiumPageBackground';
 import { PageHero } from '@/components/ui/PageHero';
@@ -20,15 +20,8 @@ export const metadata: Metadata = {
 
 const CATEGORIAS = [
   { label: 'Todos', slug: '' },
-  { label: 'Esboços', slug: 'esbocos' },
-  { label: 'Estudos Bíblicos', slug: 'estudos-biblicos' },
-  { label: 'Personagens Bíblicos', slug: 'personagens' },
-  { label: 'Parábolas', slug: 'parabolas' },
-  { label: 'Fé', slug: 'fe' },
-  { label: 'Oração', slug: 'oracao' },
-  { label: 'Família', slug: 'familia' },
-  { label: 'Vida Cristã', slug: 'vida-crista' },
-  { label: 'Evangelismo', slug: 'evangelismo' },
+  { label: 'Personagens', slug: 'personagens' },
+  ...MOCK_ESTUDO_CATEGORIAS,
 ];
 
 function slugify(text: string) {

@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import { Plus_Jakarta_Sans } from 'next/font/google';
 import './globals.css';
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
@@ -7,13 +6,6 @@ import { GoogleAnalytics } from '@/components/analytics/GoogleAnalytics';
 import { RouteTracker } from '@/components/analytics/RouteTracker';
 import { GoogleAdSense } from '@/components/analytics/GoogleAdSense';
 import { I18nProvider } from '@/lib/i18n/I18nContext';
-
-const plusJakartaSans = Plus_Jakarta_Sans({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700', '800'],
-  variable: '--font-plus-jakarta',
-  display: 'swap',
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://bhdigitaltech.com'),
@@ -54,7 +46,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="pt-BR" className={plusJakartaSans.variable}>
+    <html lang="pt-BR">
       <body className="min-h-screen flex flex-col bg-[#060B16] text-slate-100 font-sans selection:bg-[#D4AF37] selection:text-slate-950 antialiased">
         <I18nProvider>
           {/* GA4: carrega o script e inicializa sem page_view automático */}

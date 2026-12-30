@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { createSupabaseBrowserClient } from '@/lib/supabase/client';
+import type { User as SupabaseUser } from '@supabase/supabase-js';
 import { useI18n } from '@/lib/i18n/I18nContext';
 import { LanguageSelector } from '@/components/layout/LanguageSelector';
 import {
@@ -29,11 +30,12 @@ export function Header() {
 
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const [user, setUser] = useState<any>(null);
+  const [user, setUser] = useState<SupabaseUser | null>(null);
   const [authChecked, setAuthChecked] = useState(false);
 
   const navItems = [
     { label: t.nav.biblia, href: '/biblia', icon: BookOpen },
+    { label: t.nav.minhaJornada, href: '/jornada-biblica', icon: BookOpen },
     { label: t.nav.estudos, href: '/estudos', icon: BookMarked },
     { label: t.nav.devocionais, href: '/devocionais', icon: Sparkles },
     { label: t.nav.licoesAdultos, href: '/licoes', icon: Layers },
@@ -80,6 +82,7 @@ export function Header() {
 
   // Close mobile menu on route change
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- close the drawer as soon as navigation changes the route
     setMobileMenuOpen(false);
   }, [pathname]);
 
@@ -288,7 +291,6 @@ export function Header() {
             <div className="grid grid-cols-2 gap-2 text-xs">
               {[
                 { label: t.estudos.filterEsbocos, slug: 'esbocos' },
-                { label: t.estudos.filterBiblicos, slug: 'estudos-biblicos' },
                 { label: t.estudos.filterPersonagens, slug: 'personagens' },
                 { label: t.estudos.filterParabolas, slug: 'parabolas' },
                 { label: t.estudos.filterFe, slug: 'fe' },

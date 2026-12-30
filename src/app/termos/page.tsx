@@ -12,7 +12,8 @@ export default function TermosPage() {
       <div className="max-w-4xl mx-auto space-y-8">
         <div className="text-center space-y-4 pb-8 border-b border-slate-800">
           <h1 className="text-4xl font-extrabold text-white">{t.termos.pageTitle}</h1>
-          <p className="text-lg text-slate-400">Condições gerais para navegação e uso dos recursos do BH Digital.</p>
+          <p className="text-lg text-slate-400">{t.termos.intro}</p>
+          <p className="text-sm text-slate-500">{t.termos.lastUpdate}: {t.termos.lastUpdateDate}</p>
         </div>
 
         <div className="prose prose-invert prose-slate max-w-none text-slate-300 space-y-6">

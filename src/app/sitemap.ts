@@ -1,7 +1,6 @@
 import type { MetadataRoute } from 'next';
 import {
   MOCK_LIVROS,
-  MOCK_LICOES,
   MOCK_LICOES_JOVENS,
   MOCK_MATERIAIS,
   MOCK_ESTUDOS,
@@ -47,12 +46,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${BASE_URL}/devocionais`,
       lastModified: now,
       changeFrequency: 'daily',
-      priority: 0.9,
-    },
-    {
-      url: `${BASE_URL}/licoes`,
-      lastModified: now,
-      changeFrequency: 'weekly',
       priority: 0.9,
     },
     {
@@ -175,14 +168,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  // Lições Adultos
-  const licaoRoutes: MetadataRoute.Sitemap = MOCK_LICOES.map((licao) => ({
-    url: `${BASE_URL}/licoes/${licao.slug}`,
-    lastModified: now,
-    changeFrequency: 'weekly',
-    priority: 0.8,
-  }));
-
   // Lições Jovens
   const licaoJovensRoutes: MetadataRoute.Sitemap = MOCK_LICOES_JOVENS.map(
     (licao) => ({
@@ -232,7 +217,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...conteudoRoutes,
     ...personagemRoutes,
     ...livroRoutes,
-    ...licaoRoutes,
     ...licaoJovensRoutes,
     ...materialRoutes,
     ...devocionalRoutes,

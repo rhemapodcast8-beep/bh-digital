@@ -5,11 +5,7 @@ import { useState } from 'react';
 import { ApoioModal } from '@/components/ui/ApoioModal';
 import { useI18n } from '@/lib/i18n/I18nContext';
 import {
-  BookOpen,
-  Sparkles,
-  BookMarked,
   Smartphone,
-  Wrench,
   ShieldCheck,
   ExternalLink,
   ArrowUp,
@@ -82,7 +78,6 @@ export function Footer() {
               {[
                 { label: t.estudos.filterAll, href: '/estudos' },
                 { label: t.estudos.filterEsbocos, href: '/estudos/esbocos' },
-                { label: t.estudos.filterBiblicos, href: '/estudos/estudos-biblicos' },
                 { label: t.estudos.filterPersonagens, href: '/estudos/personagens' },
                 { label: t.estudos.filterParabolas, href: '/estudos/parabolas' },
                 { label: t.estudos.filterFe, href: '/estudos/fe' },

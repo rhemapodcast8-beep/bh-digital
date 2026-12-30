@@ -4,7 +4,7 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: 'Contato',
-  description: 'Entre em contato com o BH Digital pelos canais públicos do projeto.',
+  description: 'Veja os canais públicos disponíveis no BH Digital e a finalidade de cada um.',
 };
 
 export default function ContatoPage() {
@@ -14,7 +14,7 @@ export default function ContatoPage() {
         <div className="text-center space-y-4">
           <h1 className="text-4xl font-extrabold text-white">Contato</h1>
           <p className="text-lg text-slate-300">
-            Use os canais públicos do BH Digital para acompanhar o projeto e enviar uma mensagem pelas opções de contato disponíveis.
+            Atualmente, não há um canal geral de atendimento publicado. Os canais abaixo têm finalidades específicas.
           </p>
         </div>
 
@@ -37,7 +37,7 @@ export default function ContatoPage() {
           </a>
         </div>
 
-        <p className="text-center text-sm text-slate-400">O projeto não publica neste site um endereço postal ou e-mail geral de atendimento. O formulário de contato ainda não está conectado a um sistema de envio.</p>
+        <p className="text-center text-sm text-slate-400">O WhatsApp é exclusivamente para dúvidas sobre o WIPE CRM. O YouTube é um canal para acompanhar publicações; mensagens dependem dos recursos oferecidos pela plataforma. Atualmente, não há e-mail geral, endereço postal ou canal geral de atendimento publicado. Este site não oferece formulário para envio de mensagens.</p>
 
         <div className="text-center pt-8">
           <Link href="/" className="inline-flex items-center gap-2 text-[#E5C05B] hover:text-white transition-colors">

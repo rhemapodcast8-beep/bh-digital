@@ -2,20 +2,13 @@ import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { BookMarked, ChevronRight } from 'lucide-react';
-import { MOCK_ESTUDOS } from '@/lib/mockData';
+import { MOCK_ESTUDOS, MOCK_ESTUDO_CATEGORIAS } from '@/lib/mockData';
 import { Pagination } from '@/components/ui/Pagination';
 import { isEditoriallyApproved } from '@/lib/content-indexing';
 
-const CATEGORIAS_MAP: Record<string, string> = {
-  'parabolas': 'Parábolas',
-  'fe': 'Fé',
-  'oracao': 'Oração',
-  'familia': 'Família',
-  'vida-crista': 'Vida Cristã',
-  'evangelismo': 'Evangelismo',
-  'esbocos': 'Esboços',
-  'estudos-biblicos': 'Estudos Bíblicos'
-};
+const CATEGORIAS_MAP = Object.fromEntries(
+  MOCK_ESTUDO_CATEGORIAS.map(({ slug, label }) => [slug, label]),
+);
 
 interface Props {
   params: Promise<{ categoria: string }>;

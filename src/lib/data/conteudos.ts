@@ -7,29 +7,30 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "O mistério do Urim e Tumim",
     "slug": "o-misterio-do-urim-e-tumim",
     "imagem": "/images/conteudos/o-misterio-do-urim-e-tumim.svg",
-    "resumo": "Um estudo aprofundado sobre O mistério do Urim e Tumim, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "O que a Bíblia revela — e o que deixa em aberto — sobre o Urim e o Tumim, objetos ligados às consultas sacerdotais em Israel.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "5 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"O mistério do Urim e Tumim\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Êxodo 28:30; Números 27:21",
+  "referenciasBiblicas": ["Êxodo 28:30","Levítico 8:8","Números 27:21","1 Samuel 28:6","Esdras 2:63"],
+    "introducao": "Urim e Tumim aparecem nas instruções sobre as vestes do sumo sacerdote. A Bíblia os associa ao peitoral do juízo e a consultas feitas diante do Senhor, mas não descreve sua forma, composição ou método de funcionamento. Ler o tema com cuidado significa distinguir o que os textos afirmam das reconstruções posteriores.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"O mistério do Urim e Tumim\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "No peitoral do sumo sacerdote",
+        "conteudo": "Êxodo 28:30 ordena que Moisés coloque Urim e Tumim no peitoral de Arão, junto ao coração, para que ele os carregue quando comparecer diante do Senhor. Levítico 8:8 registra a execução dessa instrução. O texto situa os objetos no serviço sacerdotal e no contexto do santuário; não os apresenta como amuletos de uso geral."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"O mistério do Urim e Tumim\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Consultas e limites do que sabemos",
+        "conteudo": "Números 27:21 relaciona a consulta por meio do sacerdote Eleazar à liderança de Josué. Em 1 Samuel 28:6, Saul não recebe resposta por sonhos, Urim ou profetas. Esdras 2:63 preserva a expectativa de uma decisão sacerdotal futura. Essas passagens apontam para uma prática de consulta em momentos específicos, mas não explicam se havia sortes, pedras ou outro procedimento. As traduções tradicionais dos nomes — às vezes associadas a “luzes” e “perfeições” — também não resolvem a questão."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Uma prática de Israel, não uma fórmula",
+        "conteudo": "Nos textos, buscar orientação por Urim e Tumim está ligado ao sacerdócio e à vida de Israel sob a aliança. Não há instrução bíblica para reproduzir esse método hoje, nem base para prometer que objetos, sinais aleatórios ou rituais revelem automaticamente a vontade de Deus. O silêncio das fontes sobre o mecanismo deve ser respeitado, em vez de preenchido com certezas imaginadas."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"O mistério do Urim e Tumim\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Este tema convida a ler com humildade: reconhecer o que a Escritura registra, admitir o que ela não explica e evitar transformar práticas antigas em técnicas de decisão contemporâneas. Para decisões cristãs, procure orientação nas Escrituras em seu contexto, oração, sabedoria e conselho responsável, sem atribuir autoridade bíblica a sinais inventados.",
+    "conclusao": "Urim e Tumim são apresentados como elementos do peitoral sacerdotal e aparecem em relatos de consulta. A Bíblia não informa sua aparência nem o procedimento usado. A conclusão segura permanece dentro desses limites.",
     "relacionados": [
       "cont_como_era_o_cale_2",
       "cont_a_origem_do_alf_3",
@@ -42,29 +43,30 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Como era o calendário judaico?",
     "slug": "como-era-o-calendario-judaico",
     "imagem": "/images/conteudos/como-era-o-calendario-judaico.jpg",
-    "resumo": "Um estudo aprofundado sobre Como era o calendário judaico?, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Uma visão do calendário de Israel nas Escrituras: meses, festas e estações agrícolas, sem confundir calendários de épocas diferentes.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "5 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Como era o calendário judaico?\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Êxodo 12:1–2; Levítico 23",
+  "referenciasBiblicas": ["Êxodo 12:1–2","Êxodo 23:14–17","Levítico 23","Deuteronômio 16:1–17","1 Reis 6:1, 37–38"],
+    "introducao": "A Bíblia não apresenta um manual único com todas as regras do calendário israelita. Ela conserva nomes e números de meses, datas de festas e referências às estações. Esses dados refletem a organização da vida religiosa e agrícola e também atravessam períodos históricos diferentes. Por isso, “calendário judaico” não deve sugerir que todos os textos descrevem um sistema imutável e idêntico.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Como era o calendário judaico?\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Meses lunares e estações agrícolas",
+        "conteudo": "O calendário antigo de Israel acompanhava os meses lunares e precisava manter as festas ligadas às épocas agrícolas. A Bíblia nomeia meses por número e, em alguns relatos, por nomes como Zive e Etanim (1 Reis 6:1, 37–38). Êxodo 12:2 chama o mês da saída do Egito de primeiro mês para Israel. O texto bíblico não explica o cálculo completo usado para ajustar meses e estações; detalhes do calendário judaico posterior não devem ser projetados automaticamente em todas as épocas anteriores."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Como era o calendário judaico?\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Festas que organizavam o ano",
+        "conteudo": "Levítico 23 e Deuteronômio 16 apresentam festas como Páscoa e Pães sem Fermento, Semanas e Tabernáculos. Elas reuniam memória da ação de Deus, culto e vida comunitária, e algumas se relacionavam ao ciclo das colheitas. Êxodo 23:14–17 também reúne três festas anuais. O calendário, assim, não era apenas uma contagem de dias: marcava ocasiões de culto e lembrança da aliança."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Nomes e mudanças ao longo do tempo",
+        "conteudo": "Os livros bíblicos usam meses numerados e também nomes de origem regional ou babilônica, como Nisã e Quisleu em textos posteriores ao exílio (por exemplo, Ester 3:7 e Neemias 1:1). Essa variedade ajuda a localizar a época e o contexto de cada passagem. Não se deve chamar todos os meses por uma lista única sem explicar que nomes e convenções mudaram ao longo da história."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Como era o calendário judaico?\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Ao ler uma data bíblica, observe primeiro o livro, a época narrada e o nome ou número do mês usado. Depois consulte o contexto da festa ou estação citada. Isso evita transformar calendários modernos ou tradições posteriores em pressupostos para qualquer passagem.",
+    "conclusao": "O calendário bíblico articulava meses, estações, festas e memória religiosa. As Escrituras preservam parte dessa organização, mas não fornecem um sistema único e completo para todos os períodos. A leitura histórica precisa respeitar essas diferenças.",
     "relacionados": [
       "cont_o_misterio_do_u_1",
       "cont_a_origem_do_alf_3",
@@ -77,29 +79,30 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "A origem do alfabeto hebraico",
     "slug": "a-origem-do-alfabeto-hebraico",
     "imagem": "/images/conteudos/a-origem-do-alfabeto-hebraico.svg",
-    "resumo": "Um estudo aprofundado sobre A origem do alfabeto hebraico, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Como a escrita hebraica se relaciona com os alfabetos semíticos antigos e por que língua, escrita e vocalização são coisas distintas.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "7 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"A origem do alfabeto hebraico\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Êxodo 24:4; Deuteronômio 31:9",
+  "referenciasBiblicas": ["Êxodo 24:4","Êxodo 34:27","Deuteronômio 31:9","Neemias 8:1–8"],
+    "introducao": "“Alfabeto hebraico” pode designar as letras usadas para escrever a língua hebraica, mas língua e sistema de escrita não são a mesma coisa. Os textos bíblicos falam de Moisés escrevendo palavras da aliança; não narram a invenção das letras. A história do alfabeto é reconstruída principalmente por inscrições e comparação de formas antigas, e alguns passos de sua origem continuam debatidos.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"A origem do alfabeto hebraico\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Escrita alfabética no antigo Levante",
+        "conteudo": "Os registros mais antigos de escrita alfabética conhecidos pertencem ao ambiente semítico do Levante e do Sinai no segundo milênio antes de Cristo. Especialistas relacionam as escritas cananeias e fenícias a essa tradição inicial, mas a identificação dos inventores e a sequência exata de desenvolvimento não são certas. O hebraico antigo usou uma escrita próxima das formas fenícias e de outros alfabetos da região. Isso situa a escrita hebraica em uma história cultural compartilhada, sem apagar suas características próprias."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"A origem do alfabeto hebraico\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Do paleo-hebraico à escrita quadrática",
+        "conteudo": "Inscrições e manuscritos mostram o uso de formas paleo-hebraicas na Antiguidade. Com o tempo, os judeus passaram a usar uma escrita derivada da aramaica, antecessora das letras quadráticas hoje reconhecidas como hebraicas. A mudança de caracteres não significou que a língua hebraica se tornou aramaica: uma língua pode ser escrita com sistemas diferentes, assim como um mesmo alfabeto pode servir a mais de uma língua."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Consoantes e sinais vocálicos",
+        "conteudo": "A escrita hebraica bíblica representa principalmente consoantes; algumas letras também podiam ajudar a indicar vogais. Os sinais vocálicos e acentos que aparecem em muitas edições impressas foram sistematizados por escribas massoretas muitos séculos depois da composição dos textos bíblicos. Eles preservam uma tradição de leitura, mas não faziam parte das primeiras inscrições hebraicas da mesma maneira que aparecem nas Bíblias atuais."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"A origem do alfabeto hebraico\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Quando comparar uma Bíblia impressa com uma inscrição antiga ou um manuscrito sem vogais, lembre-se de que a escrita visível é parte da transmissão textual, não a própria língua inteira. Em estudos de palavras, consulte gramáticas e edições confiáveis e não deduza significados teológicos apenas pelo formato ou nome de uma letra.",
+    "conclusao": "A escrita hebraica desenvolveu-se dentro da história dos alfabetos semíticos do Levante, passou por mudanças de forma e recebeu sinais de leitura em etapas posteriores. A Bíblia registra a escrita de textos, mas não reivindica narrar a origem do alfabeto.",
     "relacionados": [
       "cont_o_misterio_do_u_1",
       "cont_como_era_o_cale_2",
@@ -112,29 +115,30 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "As muralhas de Jericó e a arqueologia",
     "slug": "as-muralhas-de-jerico-e-a-arqueologia",
     "imagem": "/images/conteudos/as-muralhas-de-jerico-e-a-arqueologia.jpg",
-    "resumo": "Um estudo aprofundado sobre As muralhas de Jericó e a arqueologia, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "O que a arqueologia de Tell es-Sultan pode esclarecer sobre Jericó e por que ela não resolve sozinha a data ou a interpretação de Josué 6.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "6 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"As muralhas de Jericó e a arqueologia\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Josué 2; 6:1–27",
+  "referenciasBiblicas": ["Números 22:1","Josué 2:1–21","Josué 6:1–27","Hebreus 11:30–31"],
+    "introducao": "Números 22:1 situa Israel nas planícies de Moabe, diante de Jericó, uma cidade do vale do Jordão com longa história de ocupação. O sítio arqueológico conhecido como Tell es-Sultan preserva vestígios de diferentes períodos; ele não é uma fotografia de um único momento bíblico. Josué 6 narra a queda de uma cidade fortificada durante a entrada de Israel em Canaã. Comparar o texto com a arqueologia exige distinguir o relato bíblico, os vestígios materiais e as interpretações sobre cronologia.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"As muralhas de Jericó e a arqueologia\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "O que Josué 6 narra",
+        "conteudo": "O capítulo descreve uma cidade fechada, instruções dadas a Josué, a marcha de Israel, o toque das trombetas e a queda das muralhas. Josué 2 introduz Raabe e a promessa de proteção à sua família; Josué 6 retoma seu destino. Hebreus 11:30–31 recorda a queda dos muros e a fé de Raabe. Esses textos apresentam a leitura teológica do episódio dentro da narrativa de Israel; não fornecem uma data arqueológica."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"As muralhas de Jericó e a arqueologia\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "O sítio e os limites dos vestígios",
+        "conteudo": "Tell es-Sultan tem camadas de ocupação muito antigas, incluindo arquitetura monumental do período neolítico, e vestígios de diferentes fases da Idade do Bronze. Uma muralha encontrada em um sítio com milhares de anos não pode ser automaticamente identificada com a muralha de Josué: é necessário estabelecer a fase, a data e a relação entre a camada material e o período proposto para a narrativa."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Cronologia debatida, não “prova” simples",
+        "conteudo": "As escavações e propostas de datação para a destruição de Jericó são discutidas por pesquisadores, e as datas sugeridas para a conquista em Josué variam entre modelos históricos e leituras do texto. A arqueologia pode mostrar ocupação, fortificações e destruições em determinados períodos; não consegue, por si só, confirmar cada detalhe literário ou decidir a interpretação teológica do capítulo. Portanto, é impreciso afirmar que a ciência já provou de forma consensual que as muralhas de Josué foram encontradas ou que a arqueologia encerrou a questão."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"As muralhas de Jericó e a arqueologia\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Ao encontrar uma alegação arqueológica sobre a Bíblia, pergunte qual sítio e camada são discutidos, qual método de datação foi usado e se a conclusão é consenso ou proposta. Na leitura de Josué 6, mantenha atenção ao papel de Raabe, à narrativa da conquista e às questões éticas do texto, sem usar a arqueologia como atalho para evitar essas perguntas.",
+    "conclusao": "A arqueologia confirma a longa importância de Jericó e documenta fases distintas de ocupação e fortificação. A correspondência entre uma camada específica e Josué 6 continua dependente de cronologia e interpretação debatidas. O registro material deve ser descrito com precisão e sem alegações de prova definitiva.",
     "relacionados": [
       "cont_o_misterio_do_u_1",
       "cont_como_era_o_cale_2",
@@ -147,29 +151,30 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "O que eram os filactérios?",
     "slug": "o-que-eram-os-filacterios",
     "imagem": "/images/conteudos/o-que-eram-os-filacterios.svg",
-    "resumo": "Um estudo aprofundado sobre O que eram os filactérios?, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Filactérios, chamados tefilin na tradição judaica, são pequenos estojos com trechos da Torá usados no braço e na cabeça; o artigo explica os textos e o contexto de Mateus 23.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "11 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"O que eram os filactérios?\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Deuteronômio 6:4–9; Mateus 23:5",
+  "referenciasBiblicas": ["Êxodo 13:1–10","Êxodo 13:11–16","Deuteronômio 6:4–9","Deuteronômio 11:13–21","Mateus 23:5"],
+    "introducao": "Filactérios é a palavra usada em muitas traduções para os pequenos estojos rituais conhecidos na tradição judaica como tefilin. Eles contêm passagens da Torá e são presos ao braço e à cabeça durante a oração judaica. O nome grego ocorre em Mateus 23:5, onde Jesus critica o modo ostensivo como alguns líderes ampliavam seus filactérios. O objeto e a crítica não devem ser confundidos.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"O que eram os filactérios?\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Os textos que falam em sinais",
+        "conteudo": "Êxodo 13:9,16 e Deuteronômio 6:8; 11:18 usam a imagem de palavras ligadas à mão e colocadas entre os olhos, para manter a instrução de Deus presente na vida do povo. A tradição judaica entendeu essas passagens também como orientação literal para usar tefilin. A existência de formas antigas dessa prática é atestada no período do Segundo Templo, embora detalhes de execução e interpretação tenham variado."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"O que eram os filactérios?\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "O que havia nos estojos",
+        "conteudo": "Os tefilin são estojos de couro que guardam pequenos pergaminhos com quatro passagens: Êxodo 13:1–10 e 13:11–16, Deuteronômio 6:4–9 e 11:13–21. Um conjunto é preso ao braço e outro à cabeça. “Filactérios” é o termo usado em traduções do grego para esses estojos. Chamá-los simplesmente de amuletos distorce sua função na prática judaica: são ligados à lembrança e observância da Torá."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "A crítica de Jesus em Mateus 23:5",
+        "conteudo": "Jesus diz que certos escribas e fariseus alargavam seus filactérios e alongavam as franjas para serem vistos. O alvo da crítica é a exibição religiosa que busca reconhecimento, dentro de uma denúncia mais ampla da busca por honra pública (Mateus 23:1–12). O versículo não condena todo judeu que usava tefilin nem estabelece que o objeto, por si só, fosse errado."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"O que eram os filactérios?\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "A passagem convida comunidades cristãs a examinar quando sinais externos de devoção servem ao orgulho em vez de expressarem compromisso sincero. Essa aplicação não autoriza desprezo por práticas judaicas nem caricaturas dos fariseus; o contexto de Mateus trata da conduta denunciada por Jesus.",
+    "conclusao": "Filactérios são tefilin: estojos judaicos com passagens da Torá usados no braço e na cabeça. Em Mateus 23:5, Jesus censura a ampliação ostensiva como busca de visibilidade, não a existência da prática judaica em si.",
     "relacionados": [
       "cont_o_misterio_do_u_1",
       "cont_como_era_o_cale_2",
@@ -182,29 +187,30 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "A importância do azeite na antiguidade",
     "slug": "a-importancia-do-azeite-na-antiguidade",
     "imagem": "/images/conteudos/a-importancia-do-azeite-na-antiguidade.jpg",
-    "resumo": "Um estudo aprofundado sobre A importância do azeite na antiguidade, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "O azeite de oliva aparece nas Escrituras como alimento, combustível e elemento de ritos de unção, com usos que variam conforme a passagem.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "8 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"A importância do azeite na antiguidade\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Êxodo 27:20; Deuteronômio 8:7–10",
+  "referenciasBiblicas": ["Deuteronômio 8:7–10","Êxodo 27:20–21","1 Samuel 16:1–13","Salmos 104:14–15","Mateus 25:1–13","Lucas 10:33–34"],
+    "introducao": "Em muitas passagens bíblicas, “azeite” significa óleo de oliva, produto importante para alimentação, iluminação e práticas de culto. A oliveira exige cultivo continuado e o fruto precisava ser prensado para extrair o óleo. Nem todo uso tem o mesmo sentido: o contexto pode tratar de provisão cotidiana, serviço do santuário, unção ou cuidado de uma pessoa.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"A importância do azeite na antiguidade\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Alimento e recurso doméstico",
+        "conteudo": "Deuteronômio 8:7–10 inclui oliveiras entre os bens da terra e descreve uma vida sustentada por alimentos. Salmos 104:14–15 associa o produto da oliveira à alimentação e ao cuidado cotidiano. O óleo podia compor refeições e também tinha valor econômico. Essas referências ajudam a explicar por que a falta de azeite era sinal de crise, enquanto sua abundância podia representar prosperidade; não significam que toda família tivesse acesso igual."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"A importância do azeite na antiguidade\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Luz e serviço do santuário",
+        "conteudo": "Êxodo 27:20–21 ordena que os israelitas forneçam azeite puro de oliva para manter acesas as lâmpadas do tabernáculo. O texto estabelece um uso ritual específico. A imagem de lâmpadas alimentadas por óleo também aparece em contextos domésticos e em parábolas, como Mateus 25:1–13. O uso do mesmo produto em casa e no santuário não torna idênticos os sentidos dessas passagens."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Unção, hospitalidade e cuidado",
+        "conteudo": "Em 1 Samuel 16:1–13, Samuel unge Davi com óleo no contexto de sua escolha como rei; o gesto tem função narrativa e simbólica, não é uma técnica que transforme qualquer pessoa em governante. Salmos 23:5 usa a imagem do óleo na hospitalidade. Em Lucas 10:33–34, o samaritano trata as feridas com óleo e vinho, um cuidado descrito na parábola. O significado deve ser determinado em cada cena, sem atribuir propriedades médicas modernas ao produto antigo."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"A importância do azeite na antiguidade\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Ler cada ocorrência no seu contexto impede que “azeite” seja reduzido sempre a símbolo espiritual ou a uma promessa de prosperidade. O texto pode falar de alimento, culto, hospitalidade ou cuidado. Ao ensinar sobre unção, explique a função narrada na passagem e evite transformar o gesto em fórmula automática.",
+    "conclusao": "O azeite de oliva foi um recurso versátil no mundo bíblico, usado em alimentação, iluminação, unção e cuidado. As Escrituras atribuem sentidos diferentes a cada uso; compreender a passagem concreta é mais preciso do que impor um simbolismo único.",
     "relacionados": [
       "cont_o_misterio_do_u_1",
       "cont_como_era_o_cale_2",
@@ -217,29 +223,30 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Como as cartas de Paulo viajavam?",
     "slug": "como-as-cartas-de-paulo-viajavam",
     "imagem": "/images/conteudos/como-as-cartas-de-paulo-viajavam.svg",
-    "resumo": "Um estudo aprofundado sobre Como as cartas de Paulo viajavam?, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "As cartas paulinas circulavam por meio de mensageiros e colaboradores, eram recebidas por comunidades e podiam ser lidas em voz alta.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "10 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Como as cartas de Paulo viajavam?\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Romanos 16:1–2; Colossenses 4:7–9",
+  "referenciasBiblicas": ["Romanos 16:1–2","1 Coríntios 16:17–18","2 Coríntios 8:16–24","Efésios 6:21–22","Colossenses 4:7–9, 16","Filipenses 2:25–30"],
+    "introducao": "As cartas de Paulo não viajavam por correio eletrônico nem por um serviço postal público acessível a qualquer remetente. Eram documentos ligados a uma rede de comunidades e colaboradores que se deslocavam pelo Império Romano. O Novo Testamento revela alguns nomes e tarefas, mas não conserva o itinerário completo de cada carta. Onde a carta não especifica o portador, é melhor falar em possibilidade, não em certeza.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Como as cartas de Paulo viajavam?\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Mensageiros ligados às comunidades",
+        "conteudo": "Paulo menciona colaboradores que podiam transportar mensagens e explicar sua situação. Em Colossenses 4:7–9, Tíquico é enviado para informar a comunidade sobre Paulo, acompanhado por Onésimo. Efésios 6:21–22 atribui a Tíquico função semelhante. Em 2 Coríntios 8:16–24, Tito e outros irmãos participam de uma missão relacionada à coleta. Esses textos mostram que o mensageiro podia levar notícias e servir de elo pessoal, além de entregar um escrito."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Como as cartas de Paulo viajavam?\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "O caso de Febe e outros portadores possíveis",
+        "conteudo": "Em Romanos 16:1–2, Paulo recomenda Febe à comunidade de Roma e pede que a recebam e a ajudem. Muitos estudiosos consideram provável que ela tenha levado a carta, mas o texto não diz explicitamente “Febe transportou Romanos”. Filipenses 2:25–30 mostra Epafrodito viajando entre Filipos e Paulo; 1 Coríntios 16:17–18 menciona Estéfanas, Fortunato e Acaico. Cada passagem sustenta uma conclusão em graus diferentes."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Leitura pública e circulação",
+        "conteudo": "As cartas eram dirigidas a comunidades e podiam ser lidas em reunião. Colossenses 4:16 pede que a carta seja lida na igreja e que os colossenses leiam a carta enviada a Laodiceia. A cópia e a troca entre comunidades ampliavam a circulação dos textos, embora não saibamos quantas cópias foram feitas em cada caso. O custo, o tempo de viagem e a dependência de pessoas confiáveis ajudam a entender por que a recomendação do portador importava."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Como as cartas de Paulo viajavam?\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Essas cartas mostram que a comunicação cristã do primeiro século era comunitária: pessoas carregavam mensagens, davam notícias e liam textos em assembleias. Para estudar uma epístola, observe também suas saudações e recomendações; elas revelam relações e circunstâncias, não são apenas formalidades descartáveis.",
+    "conclusao": "Paulo dependia de colaboradores e mensageiros para manter contato com as comunidades. Algumas viagens são explícitas no texto; outras, como a entrega de Romanos por Febe, são inferências plausíveis. A leitura pública e a troca de cartas ajudaram esses escritos a circular.",
     "relacionados": [
       "cont_o_misterio_do_u_1",
       "cont_como_era_o_cale_2",
@@ -252,29 +259,30 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "O uso do vinho no mundo antigo",
     "slug": "o-uso-do-vinho-no-mundo-antigo",
     "imagem": "/images/conteudos/o-uso-do-vinho-no-mundo-antigo.jpg",
-    "resumo": "Um estudo aprofundado sobre O uso do vinho no mundo antigo, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "O vinho fazia parte da alimentação e de ocasiões sociais e religiosas no mundo bíblico; as Escrituras também advertem contra embriaguez e abuso.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "8 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"O uso do vinho no mundo antigo\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Salmos 104:14–15; Efésios 5:18",
+  "referenciasBiblicas": ["Gênesis 14:18","Isaías 5:1–2","Salmos 104:14–15","Números 15:5–10","João 2:1–11","1 Timóteo 5:23","Efésios 5:18","Provérbios 20:1"],
+    "introducao": "Vinho aparece na Bíblia em cenas de refeição, celebração, culto e advertência. A bebida era produzida a partir da uva e, quando fermentada, continha álcool; porém nem toda ocorrência bíblica usa a palavra com a mesma precisão técnica, e práticas de produção e consumo variavam. Um retrato equilibrado precisa considerar tanto as referências positivas quanto os alertas contra embriaguez e perda de domínio.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"O uso do vinho no mundo antigo\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Cultivo, refeição e celebração",
+        "conteudo": "Isaías 5:1–2 descreve uma vinha preparada para produzir uvas e vinho, usando a imagem para falar de Israel. Salmos 104:14–15 inclui o vinho entre os bens que alegram o coração, junto ao alimento e ao óleo. Em João 2:1–11, o vinho aparece numa festa de casamento em Caná e o sinal de Jesus integra a narrativa sobre sua glória. Esses contextos mostram usos cotidianos e festivos, mas não fazem do consumo uma obrigação religiosa."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"O uso do vinho no mundo antigo\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Vinho, culto e situações concretas",
+        "conteudo": "Gênesis 14:18 menciona pão e vinho oferecidos por Melquisedeque; outras leis apresentam vinho em ofertas, como Números 15:5–10. Em 1 Timóteo 5:23, Paulo recomenda a Timóteo um uso medicinal ligado às frequentes enfermidades do destinatário. A passagem é uma orientação pessoal situada, não uma prescrição médica geral. Evite transportar automaticamente esses usos antigos para recomendações de saúde atuais."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Advertências contra o excesso",
+        "conteudo": "Provérbios 20:1 alerta para o poder enganador do vinho e da bebida forte. Efésios 5:18 contrapõe embriaguez a uma vida conduzida pelo Espírito. Outros textos descrevem consequências do abuso. A Bíblia não reduz toda discussão a uma única regra sobre abstinência, e tradições cristãs interpretam a prática de modos diferentes; o ponto textual claro é que a embriaguez e seus danos são tratados com seriedade."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"O uso do vinho no mundo antigo\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Uma leitura responsável não usa passagens de celebração para minimizar dependência, violência ou danos causados pelo álcool, nem usa advertências para apagar os usos que os próprios textos registram. Comunidades podem ter convicções distintas sobre abstinência; em qualquer caso, cuidado com pessoas vulneráveis e prevenção de danos devem orientar a prática.",
+    "conclusao": "O vinho no mundo bíblico aparece como alimento, elemento de celebração e culto, remédio ocasional e também fonte de perigo quando há abuso. O contexto determina o sentido de cada passagem; nenhuma referência isolada deve ser transformada em regra universal sobre todas as situações.",
     "relacionados": [
       "cont_o_misterio_do_u_1",
       "cont_como_era_o_cale_2",
@@ -326,29 +334,30 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Davi não foi o único a matar gigantes",
     "slug": "davi-nao-foi-o-unico-a-matar-gigantes",
     "imagem": "/images/conteudos/davi-nao-foi-o-unico-a-matar-gigantes.jpg",
-    "resumo": "Um estudo aprofundado sobre Davi não foi o único a matar gigantes, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "A Bíblia atribui a Davi a morte de Golias e também relata que outros guerreiros de Israel enfrentaram combatentes gigantes de Gate.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "10 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Davi não foi o único a matar gigantes\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "1 Samuel 17; 2 Samuel 21:15–22",
+  "referenciasBiblicas": ["1 Samuel 17:4–58","2 Samuel 21:15–22","1 Crônicas 20:4–8"],
+    "introducao": "A história mais conhecida é a vitória de Davi sobre Golias, em 1 Samuel 17. Mas os livros de Samuel e Crônicas também relatam batalhas posteriores contra guerreiros filisteus descritos como descendentes de Rafa, associados a Gate. O título exige uma distinção: os relatos não dizem que Davi matou sozinho todos esses homens; atribuem feitos a guerreiros de seu grupo e contêm uma dificuldade textual importante sobre Elanã e Golias.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Davi não foi o único a matar gigantes\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Davi e Golias em 1 Samuel",
+        "conteudo": "Em 1 Samuel 17:4–7, Golias é apresentado como campeão filisteu de Gate, com armadura e armas descritas em detalhe. Davi o enfrenta confiando no Senhor e o derrota (17:45–50). O episódio estabelece a reputação de Davi, mas não afirma que fosse o único israelita a combater homens de grande estatura. A narrativa enquadra a vitória como parte do conflito entre Israel e os filisteus."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Davi não foi o único a matar gigantes\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Outros guerreiros nas batalhas de Gate",
+        "conteudo": "2 Samuel 21:15–22 registra confrontos com guerreiros de grande estatura: Sibecai derrota Safe; Elanã aparece no relato de outra batalha; e Jônatas, sobrinho de Davi, mata um homem de Gate descrito com seis dedos em cada mão e seis em cada pé. O resumo do versículo 22 diz que esses quatro eram descendentes de Rafa e foram mortos por Davi e seus servos. 1 Crônicas 20:4–8 traz uma lista paralela e nomeia Lahmi como irmão de Golias no episódio atribuído a Elanã."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Uma diferença textual que deve ser mencionada",
+        "conteudo": "O texto massorético de 2 Samuel 21:19 diz que Elanã matou “Golias, o geteu”, enquanto 1 Crônicas 20:5 diz que matou Lahmi, irmão de Golias. Há propostas para explicar a diferença, inclusive a possibilidade de uma alteração na transmissão do texto de Samuel; não existe razão para ocultar o problema nem para apresentar uma solução como se todos os estudiosos concordassem. O ponto seguro para responder ao título é que a narrativa de 2 Samuel atribui a guerreiros de Davi outras vitórias contra combatentes de Gate, embora a identificação em 21:19 permaneça discutida."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Davi não foi o único a matar gigantes\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Leia o relato principal e a lista posterior em seus próprios contextos. Quando duas passagens paralelas diferem, compare traduções e notas textuais antes de resolver a questão. A narrativa não deve ser transformada em promessa de que fé elimina todo perigo; seu foco está na história de Israel e nos personagens envolvidos.",
+    "conclusao": "Davi matou Golias segundo 1 Samuel 17, mas 2 Samuel 21 e 1 Crônicas 20 também atribuem a outros guerreiros vitórias sobre combatentes de Gate. A diferença entre 2 Samuel 21:19 e 1 Crônicas 20:5 exige transparência textual, não uma resposta simplista.",
     "relacionados": [
       "cont_a_arca_da_alian_9",
       "cont_havia_mais_de_u_11",
@@ -361,29 +370,30 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Havia mais de um Herodes",
     "slug": "havia-mais-de-um-herodes",
     "imagem": "/images/conteudos/havia-mais-de-um-herodes.svg",
-    "resumo": "Um estudo aprofundado sobre Havia mais de um Herodes, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "“Herodes” identifica vários governantes de uma dinastia. Distinguir Herodes, o Grande, Antipas, Arquelau e Agripa ajuda a acompanhar os Evangelhos e Atos.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "9 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Havia mais de um Herodes\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Mateus 2:1–22; Lucas 3:1; Atos 12:1–23",
+  "referenciasBiblicas": ["Mateus 2:1–22","Mateus 14:1–12","Marcos 6:14–29","Lucas 3:1–2","Lucas 23:6–12","Atos 12:1–23","Atos 25:13–26:32"],
+    "introducao": "Nos Evangelhos e em Atos, “Herodes” pode designar pessoas diferentes da família governante herodiana. Elas viveram em gerações distintas e governaram territórios ou períodos diferentes, em geral sob autoridade romana. Reconhecer quem está em cena evita tratar todos os episódios como se fossem ações de um único rei.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Havia mais de um Herodes\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "Herodes, o Grande, e seus filhos",
+        "conteudo": "Mateus 2 identifica Herodes no relato da visita dos magos e da tentativa de eliminar o menino Jesus. Esse governante é conhecido como Herodes, o Grande; fontes históricas antigas também o associam a grandes obras, incluindo a ampliação do Templo de Jerusalém. Após sua morte, o território foi dividido entre herdeiros. Mateus 2:22 chama Arquelau de governante da Judeia, o que explica por que José evita essa região ao retornar do Egito."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Havia mais de um Herodes\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "Antipas nos Evangelhos",
+        "conteudo": "Lucas 3:1 situa Herodes, chamado tetrarca, sobre a Galileia durante o início da pregação de João Batista. Trata-se de Herodes Antipas, filho de Herodes, o Grande. Marcos 6:14–29 narra a morte de João sob seu governo; Lucas 23:6–12 o coloca no julgamento de Jesus, pois Jesus era da Galileia. O título “rei” usado em algumas passagens pode refletir linguagem narrativa ou popular; Antipas governava como tetrarca, não era o mesmo Herodes que aparece em Mateus 2."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "Agripa em Atos",
+        "conteudo": "Atos 12 apresenta Herodes que persegue membros da igreja e manda matar Tiago. Esse governante é geralmente identificado como Herodes Agripa I. Mais tarde, em Atos 25–26, Paulo apresenta sua defesa diante do rei Agripa, normalmente identificado como Agripa II. Entre esses episódios, o livro também menciona autoridades romanas, como Félix e Festo. A diferença entre os nomes ajuda a situar a narrativa e a não atribuir a uma pessoa os atos de outra."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Havia mais de um Herodes\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Ao estudar uma passagem, anote o nome completo quando a identidade puder ser estabelecida, o território governado e a época narrativa. Compare os paralelos dos Evangelhos e observe se o texto chama alguém de rei, tetrarca ou governante. Títulos e nomes repetidos não são detalhes dispensáveis: ajudam a reconstruir a cena sem confundir personagens.",
+    "conclusao": "Os Herodes do Novo Testamento pertencem a uma dinastia, mas não são uma única pessoa. Herodes, o Grande, Antipas, Arquelau e os Agripas aparecem em momentos e funções diferentes. Distingui-los torna mais clara a sequência histórica narrada nos Evangelhos e em Atos.",
     "relacionados": [
       "cont_a_arca_da_alian_9",
       "cont_davi_nao_foi_o__10",
@@ -396,33 +406,42 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "O significado dos nomes de Deus",
     "slug": "o-significado-dos-nomes-de-deus",
     "imagem": "/images/conteudos/o-significado-dos-nomes-de-deus.jpg",
-    "resumo": "Um estudo aprofundado sobre O significado dos nomes de Deus, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "A Bíblia usa nomes próprios, títulos e expressões para falar de Deus. Entenda como esses termos funcionam nos seus contextos, sem reduzir a revelação divina a definições etimológicas simplistas.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "11 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"O significado dos nomes de Deus\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Êxodo 3:13–15; 34:5–7",
+    "introducao": "Na Bíblia, perguntar pelo nome de Deus não é buscar uma fórmula para controlá-lo. Em Êxodo 3, Moisés pergunta como apresentará o Deus dos antepassados a Israel; a resposta vem dentro do chamado para libertar o povo. Em outros textos, nomes e títulos destacam relações, ações e atributos divinos. É importante distinguir o nome próprio YHWH de palavras como Elohim e Adonai e de expressões como “Deus de Abraão”: elas não são uma lista uniforme de nomes secretos, mas formas literárias de confessar quem Deus é e como age.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"O significado dos nomes de Deus\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Nome, título e expressão no texto bíblico",
+        "conteudo": "YHWH (as quatro consoantes יהוה, tradicionalmente vocalizadas como Yahweh em estudos acadêmicos) é o nome próprio do Deus de Israel na Bíblia Hebraica. Elohim é uma designação para Deus, embora sua forma seja gramaticalmente plural; quando se refere ao Deus de Israel, frequentemente acompanha verbos no singular. Adonai significa “meu Senhor” e funciona como título; na tradição judaica, é pronunciado ao ler YHWH por reverência. “Deus de Abraão, Isaque e Jacó” identifica o Deus que mantém relação histórica com os patriarcas (Êx 3:15). Esses usos têm funções diferentes e não devem ser tratados como sinônimos exatos."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"O significado dos nomes de Deus\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. A revelação do nome no chamado de Moisés",
+        "conteudo": "Em Êxodo 3:13–15, a forma hebraica ehyeh asher ehyeh pode ser traduzida “Eu sou o que sou” ou “Serei o que serei”, conforme a leitura do verbo e o contexto. O próprio relato faz uma relação verbal entre ehyeh (“Eu serei/estarei”) e YHWH. A passagem não oferece uma definição filosófica completa da essência divina: no fluxo de Êxodo 3, ela responde à pergunta de Moisés e acompanha a promessa “Eu estarei com você” (v. 12). O nome é ligado à presença e fidelidade de Deus na missão de libertação. A explicação exata da origem etimológica de YHWH é discutida; por isso, a leitura deve partir da função que o texto lhe atribui, sem declarar uma etimologia incerta como fato."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Títulos que proclamam ações e atributos",
+        "conteudo": "Em Êxodo 34:5–7, Deus proclama seu nome junto de uma descrição: compassivo, misericordioso, paciente, leal e justo. O texto desloca a atenção da curiosidade sobre uma palavra isolada para o caráter demonstrado na aliança. “El Shaddai” aparece em Gênesis 17:1, mas a tradução e a origem de Shaddai permanecem discutidas; é mais seguro observar que, naquela cena, o título acompanha a promessa de Deus a Abraão. “YHWH dos Exércitos” aparece em contextos de soberania e culto, enquanto “Pai” é uma designação relacional frequente no Novo Testamento (Mt 6:9; Jo 17:1). Os títulos ajudam a ler as narrativas, mas nenhum esgota Deus."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"O significado dos nomes de Deus\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "A leitura dos nomes de Deus pede reverência e responsabilidade. Em vez de usar uma expressão bíblica como amuleto ou de construir doutrina apenas sobre uma suposta raiz hebraica, leia cada título em sua passagem e observe as ações atribuídas a Deus. Êxodo 34, por exemplo, une misericórdia e justiça; confessar esse caráter chama a comunidade a praticar compaixão sem relativizar o mal. O nome divino não é instrumento de domínio, mas convite à confiança e à fidelidade.",
+    "conclusao": "Os nomes e títulos bíblicos apresentam o Deus que chama, liberta, firma aliança e revela seu caráter. YHWH, Elohim, Adonai e expressões relacionais têm usos distintos, e seu sentido emerge do contexto. Uma interpretação cuidadosa acolhe a riqueza dessas formas sem transformar possibilidades etimológicas em certezas nem reduzir Deus a uma definição.",
     "relacionados": [
       "cont_a_arca_da_alian_9",
       "cont_davi_nao_foi_o__10",
       "cont_havia_mais_de_u_11"
+    ],
+    "referenciasBiblicas": [
+      "Êxodo 3:12–15",
+      "Êxodo 6:2–8",
+      "Êxodo 34:5–7",
+      "Gênesis 17:1–8",
+      "Salmo 23:1–6",
+      "Mateus 6:9–13",
+      "João 17:1–6"
     ]
   },
   {
@@ -508,33 +527,39 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Jesus era carpinteiro ou pedreiro?",
     "slug": "jesus-era-carpinteiro-ou-pedreiro",
     "imagem": "/images/conteudos/jesus-era-carpinteiro-ou-pedreiro.svg",
-    "resumo": "Um estudo aprofundado sobre Jesus era carpinteiro ou pedreiro?, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Marcos chama Jesus de téktōn e Mateus o identifica como filho de um téktōn. O termo aponta para um artesão ou trabalhador especializado; o texto não especifica com precisão os materiais com que Jesus trabalhava.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "7 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Jesus era carpinteiro ou pedreiro?\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Marcos 6:1–6; Mateus 13:53–58",
+    "introducao": "A pergunta do título nasce de duas passagens sobre a recepção de Jesus em sua cidade. Marcos 6:3 o chama diretamente de téktōn; Mateus 13:55 chama José de téktōn. Traduções tradicionais dizem “carpinteiro”, mas o campo semântico grego pode abranger um artesão que trabalha materiais duros, sobretudo madeira e, em certos usos, pedra. A resposta responsável precisa distinguir o que os Evangelhos afirmam da reconstrução possível sobre o trabalho cotidiano de Jesus em Nazaré.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Jesus era carpinteiro ou pedreiro?\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. O que os Evangelhos efetivamente dizem",
+        "conteudo": "Em Marcos 6:1–6, os moradores perguntam: “Não é este o téktōn?”. O substantivo grego τέκτων (téktōn) designa um artesão ou trabalhador especializado; “carpinteiro” é uma tradução tradicional e plausível, mas a palavra não enumera os ofícios específicos exercidos por Jesus. Mateus 13:55 formula a pergunta “Não é este o filho do téktōn?”, referindo-se a José, sem chamar Jesus de artesão. Os relatos situam a família numa comunidade conhecida e humilde aos olhos dos conterrâneos; não oferecem inventário de ferramentas, projetos ou materiais."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Jesus era carpinteiro ou pedreiro?\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. Carpintaria, construção e limites da hipótese",
+        "conteudo": "Na Galileia do primeiro século, madeira e pedra eram materiais usados em objetos, ferramentas, mobiliário e construção. Por isso, alguns intérpretes entendem téktōn de modo mais amplo, como construtor ou artesão, e sugerem que um trabalhador pudesse lidar com diferentes materiais. Essa possibilidade contextual não prova que Jesus fosse pedreiro, nem elimina a tradução “carpinteiro”. Os textos não descrevem um canteiro, uma especialidade nem um trabalho em Séforis; afirmar que Jesus atuou ali é hipótese, não informação evangélica. A conclusão mais firme é limitada: Marcos apresenta Jesus como artesão, e Mateus associa seu pai ao mesmo ofício."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. O sentido narrativo da profissão",
+        "conteudo": "Em Marcos, a pergunta sobre o ofício aparece junto da referência à mãe, aos irmãos e às irmãs de Jesus. A familiaridade dos moradores transforma-se em escândalo diante de sua sabedoria e atuação. O foco do episódio não é ensinar qual especialidade artesanal Jesus possuía, mas mostrar a dificuldade de reconhecer a autoridade de alguém que a comunidade julgava conhecer. A tradição cristã pode reconhecer a dignidade do trabalho manual nessa descrição, mas deve evitar atribuir a profissão um simbolismo que Marcos não explicita. O texto apresenta Jesus como membro real de uma família e de uma localidade, cuja missão não foi aceita por todos."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Jesus era carpinteiro ou pedreiro?\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "A passagem corrige tanto o desprezo pelo trabalho comum quanto a tentação de preencher lacunas bíblicas com certezas atraentes. O trabalho manual não reduz a dignidade de Jesus; sua origem local também não limita a autoridade que os Evangelhos lhe atribuem. Ao estudar a Bíblia, é saudável dizer “o texto afirma” quando há afirmação explícita e “é possível” quando se trata de reconstrução histórica.",
+    "conclusao": "Marcos chama Jesus de téktōn; Mateus chama José de téktōn. “Carpinteiro” traduz adequadamente um uso comum da palavra, enquanto “artesão” expressa sua amplitude. A hipótese de que Jesus também trabalhasse pedra é possível no contexto, mas não demonstrável pelos Evangelhos. O episódio em Nazaré trata sobretudo da resistência de pessoas que confundiram familiaridade com compreensão.",
     "relacionados": [
       "cont_a_arca_da_alian_9",
       "cont_davi_nao_foi_o__10",
       "cont_havia_mais_de_u_11"
+    ],
+    "referenciasBiblicas": [
+      "Marcos 6:1–6",
+      "Mateus 13:53–58",
+      "Lucas 4:16–30",
+      "João 1:45–46"
     ]
   },
   {
@@ -543,33 +568,41 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "A origem dos samaritanos",
     "slug": "a-origem-dos-samaritanos",
     "imagem": "/images/conteudos/a-origem-dos-samaritanos.jpg",
-    "resumo": "Um estudo aprofundado sobre A origem dos samaritanos, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "A identidade samaritana se formou em uma história complexa de continuidade israelita, mudanças imperiais e divergências sobre o lugar legítimo de culto; as fontes judaicas, samaritanas e acadêmicas não contam essa origem da mesma maneira.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "5 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"A origem dos samaritanos\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "2 Reis 17:24–41; João 4:19–26",
+    "introducao": "Samaritanos e judeus compartilhavam tradições israelitas, mas mantinham diferenças profundas, especialmente sobre o centro do culto e a autoridade das Escrituras. A Bíblia apresenta uma explicação da formação da população de Samaria em 2 Reis 17, escrita do ponto de vista teológico de seus autores. A comunidade samaritana preserva outra memória de si mesma, ligada às tribos de Israel e ao monte Gerizim. Ler essas fontes com atenção impede reduzir um povo antigo a uma caricatura de estrangeiros ou de adversários religiosos.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"A origem dos samaritanos\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Samaria depois da conquista assíria",
+        "conteudo": "O reino do Norte, Israel, caiu diante da Assíria no século VIII a.C.; a narrativa de 2 Reis 17:5–6 situa a tomada de Samaria no reinado de Oseias. Em 17:24–41, o texto relata a transferência de grupos de outras regiões para o território e descreve práticas de culto como causa de infidelidade. É uma fonte bíblica importante, mas também uma interpretação teológica da catástrofe, não uma descrição neutra e completa da população. A presença de deportações assírias é compatível com a política imperial conhecida, porém não autoriza concluir que todos os israelitas do Norte foram removidos ou que a população local desapareceu."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"A origem dos samaritanos\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. Identidade religiosa e o monte Gerizim",
+        "conteudo": "A tradição samaritana entende seus membros como herdeiros dos antigos israelitas, particularmente ligados a Efraim, Manassés e Levi, e considera o monte Gerizim o lugar escolhido por Deus para o culto. O Pentateuco é central para sua tradição; sua forma textual, o Pentateuco Samaritano, compartilha grande parte do conteúdo com o texto judaico, embora apresente variantes e leituras próprias. Judeus e samaritanos disputaram a legitimidade de seus centros e memórias. A formação histórica dessa separação é debatida: 2 Reis, Josefo, textos judaicos, inscrições e dados de Gerizim refletem momentos e interesses distintos, e não produzem uma narrativa única e simples."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Relações no período de Jesus",
+        "conteudo": "No século I, as comunidades judaicas e samaritanas se distinguiam e havia hostilidade, mas não se deve presumir que toda interação individual fosse igual. Em João 4:19–26, a mulher samaritana menciona a disputa entre o monte Gerizim e Jerusalém; Jesus conversa com ela e conduz o diálogo para a adoração “em espírito e em verdade”. Lucas 10:25–37 põe um samaritano no centro de uma parábola de misericórdia, e Atos 8 narra a expansão da missão cristã na Samaria. Esses textos desafiam barreiras sociais, mas não apagam as diferenças históricas e religiosas que os próprios relatos registram."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"A origem dos samaritanos\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "O estudo dos samaritanos convida a ler fontes em seu contexto, inclusive quando elas refletem disputas entre grupos. Não é correto transformar a avaliação de 2 Reis 17 em uma afirmação de que os samaritanos eram simplesmente estrangeiros idólatras, nem tratar as comunidades judaicas como se fossem homogêneas. João 4 e Lucas 10 chamam o leitor a reconhecer o próximo e ouvir pessoas que sua comunidade poderia manter à margem.",
+    "conclusao": "A origem samaritana não pode ser resumida a um único episódio. O domínio assírio e os movimentos populacionais importam, mas a identidade também se relaciona com tradições israelitas, o Pentateuco e o culto no Gerizim. As fontes discordam e devem ser distinguidas. Nos Evangelhos, Jesus atravessa a fronteira da hostilidade sem fingir que ela não existe.",
     "relacionados": [
       "cont_a_arca_da_alian_9",
       "cont_davi_nao_foi_o__10",
       "cont_havia_mais_de_u_11"
+    ],
+    "referenciasBiblicas": [
+      "2 Reis 17:5–6, 24–41",
+      "Esdras 4:1–5",
+      "João 4:7–26",
+      "Lucas 9:51–56",
+      "Lucas 10:25–37",
+      "Atos 8:4–25"
     ]
   },
   {
@@ -578,33 +611,45 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "A fé inabalável de Abraão",
     "slug": "a-fe-inabalavel-de-abraao",
     "imagem": "/images/conteudos/a-fe-inabalavel-de-abraao.svg",
-    "resumo": "Um estudo aprofundado sobre A fé inabalável de Abraão, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "A trajetória de Abraão mostra confiança na promessa de Deus e obediência, mas também medo, decisões precipitadas e tensões familiares. A Bíblia apresenta uma fé real que amadurece em meio a provas, não uma ausência de falhas.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "11 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": true,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"A fé inabalável de Abraão\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Gênesis 12:1–9; 15:1–6; 22:1–19",
+    "introducao": "Abraão ocupa lugar central na narrativa bíblica porque, por meio dele, começa uma história de promessa que alcançará famílias e povos. Gênesis, porém, não o retrata como alguém que nunca vacila. Sua saída, sua espera por um filho, seus conflitos domésticos e a prova de Gênesis 22 compõem uma trajetória marcada tanto por confiança quanto por fragilidade. O título “fé inabalável” deve ser lido à luz desse retrato integral: a fidelidade de Deus sustenta uma fé que passa por crises e precisa ser reorientada.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"A fé inabalável de Abraão\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Chamado, promessa e partida",
+        "conteudo": "Em Gênesis 12:1–9, Deus chama Abrão a deixar terra, parentes e casa, prometendo fazer dele uma grande nação e abençoar por meio dele as famílias da terra. Abrão parte sem que a narrativa explique todos os detalhes de sua motivação; o texto destaca a iniciativa divina e sua resposta obediente. A promessa envolve descendência e terra, embora Sarai seja estéril (11:30), tensão que acompanha a história. Em Gênesis 15:1–6, Deus reafirma a promessa e Abrão confia; o narrador diz que essa confiança lhe foi considerada como justiça. Paulo retoma esse versículo em Romanos 4 para argumentar que a promessa é recebida pela fé, antes da circuncisão."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"A fé inabalável de Abraão\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. Espera, atalhos e conflitos familiares",
+        "conteudo": "A espera prolongada leva Sarai e Abrão a recorrer à serva Hagar para obter descendência (Gn 16). O relato não apresenta isso como uma solução sem sofrimento: Hagar é maltratada, foge, e os conflitos continuam. Em Gênesis 12 e 20, Abrão apresenta Sarai como sua irmã diante de governantes estrangeiros, uma estratégia nascida do medo que coloca outras pessoas em risco. Gênesis 17–18 renova a promessa e dá nomes novos ao casal, enquanto Gênesis 21 narra o nascimento de Isaque. A fé patriarcal, portanto, convive com tentativas humanas de controlar o futuro; a narrativa não oculta o custo dessas decisões."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Prova, confiança e alcance da promessa",
+        "conteudo": "Gênesis 22 descreve a prova em que Abraão é chamado a oferecer Isaque. No próprio relato, Deus impede a morte do rapaz e provê o animal para o sacrifício; não é licença para legitimar violência religiosa nem para imitar literalmente a cena. Hebreus 11:17–19 interpreta a obediência de Abraão em relação à confiança de que Deus poderia cumprir a promessa, mas Gênesis enfatiza também o temor de Deus e a provisão. A aliança é reafirmada, e a promessa permanece iniciativa divina. Em Gálatas 3, Paulo lê a bênção das nações em chave cristológica; essa interpretação apostólica é uma leitura do alcance da promessa, não um apagamento da narrativa de Gênesis."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"A fé inabalável de Abraão\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "A história de Abraão encoraja confiança perseverante, mas não autoriza romantizar suas falhas. A fé bíblica pode coexistir com espera, perguntas e necessidade de correção; isso não torna irrelevante o dano causado por decisões tomadas por medo. Na prática, confiar em Deus inclui não manipular pessoas para obter o que se deseja, reconhecer consequências e caminhar com esperança sem presumir que todo desfecho prometido será imediato.",
+    "conclusao": "Abraão responde ao chamado, confia na promessa e obedece em momentos decisivos, mas também age com medo e participa de conflitos dolorosos. Gênesis conserva ambas as dimensões. Sua história aponta menos para uma perfeição humana e mais para a fidelidade de Deus, que sustenta a promessa ao longo de uma vida complexa.",
     "relacionados": [
       "cont_moises_de_princ_18",
       "cont_davi_um_homem_s_19",
       "cont_elias_e_o_desaf_20"
+    ],
+    "referenciasBiblicas": [
+      "Gênesis 11:27–32",
+      "Gênesis 12:1–9",
+      "Gênesis 15:1–6",
+      "Gênesis 16:1–16",
+      "Gênesis 17:1–8",
+      "Gênesis 20:1–18",
+      "Gênesis 21:1–21",
+      "Gênesis 22:1–19",
+      "Romanos 4:1–22",
+      "Hebreus 11:8–19"
     ]
   },
   {
@@ -613,33 +658,46 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Moisés: De príncipe a pastor",
     "slug": "moises-de-principe-a-pastor",
     "imagem": "/images/conteudos/moises-de-principe-a-pastor.jpg",
-    "resumo": "Um estudo aprofundado sobre Moisés: De príncipe a pastor, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "A narrativa bíblica acompanha Moisés da infância ameaçada à vida em Midiã, do chamado no deserto à liderança do êxodo e à mediação da aliança, sem esconder seus limites e a complexidade de sua missão.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "11 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Moisés: De príncipe a pastor\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Êxodo 2:1–25; 3:1–15; 19:1–8",
+    "introducao": "A expressão “de príncipe a pastor” resume uma trajetória, mas requer precisão: Êxodo não usa para Moisés o título formal de príncipe. O livro conta que a filha de Faraó o recolheu e o criou, e depois o apresenta como fugitivo que vive em Midiã e cuida do rebanho de seu sogro. Essa mudança de cenário precede o chamado para voltar ao Egito. A narrativa articula libertação, presença divina e formação de um povo, não apenas a biografia de um líder extraordinário.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Moisés: De príncipe a pastor\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Infância no Egito e fuga para Midiã",
+        "conteudo": "Êxodo 1 descreve a opressão dos hebreus e a ordem de matar os meninos. Em 2:1–10, a família de Moisés o esconde, e a filha de Faraó o acolhe. O texto diz que ele foi criado por ela; não fornece detalhes suficientes para reconstruir sua posição política, educação ou vida na corte. Adulto, Moisés mata um egípcio que agredia um hebreu e foge quando percebe que o ato se tornou conhecido (2:11–15). Em Midiã, ajuda as filhas de Reuel/Jetro junto ao poço e passa a cuidar do rebanho (2:16–22; 3:1). O narrador apresenta uma formação atravessada por privilégio, violência, deslocamento e serviço."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Moisés: De príncipe a pastor\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. O chamado e a libertação",
+        "conteudo": "Em Êxodo 3:1–15, Deus se revela a Moisés na sarça que arde sem se consumir e o envia a Faraó. A declaração “Eu estarei contigo” (v. 12) responde à insegurança do enviado; o chamado não depende de autoconfiança. Moisés apresenta objeções e pergunta pelo nome daquele que o envia. Êxodo 4 registra novas hesitações, e Arão é incluído como porta-voz. Nos capítulos 5–14, a confrontação com Faraó e a saída do Egito são narradas como ação libertadora de Deus, com Moisés servindo de mediador. A liderança bíblica aqui é delegada e responsável diante de Deus, não poder autônomo."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Aliança, intercessão e limites do líder",
+        "conteudo": "Em Êxodo 19–24, Israel chega ao Sinai; antes das instruções, Deus recorda que libertou o povo e o chama a viver como povo da aliança (19:4–8). Moisés transmite as palavras, e Êxodo 24 descreve a ratificação da aliança com leitura, resposta do povo e sangue. Depois do bezerro de ouro, Êxodo 32–34 mostra a intercessão de Moisés e a renovação da relação, sem tratar a infidelidade como trivial. Números 20:1–13 registra a falha de Moisés em Meribá e suas consequências para a entrada na terra. Deuteronômio 34 encerra sua vida com reconhecimento de sua singularidade e com a constatação de que não entrou em Canaã. A Escritura honra sua vocação sem ocultar que ele também está sob a palavra e o juízo de Deus."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Moisés: De príncipe a pastor\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "A vida de Moisés mostra que liderança não é sinônimo de controle nem de infalibilidade. O chamado começa com a escuta e depende da presença de Deus; a aliança, por sua vez, forma uma comunidade que responde à libertação com compromisso. A própria narrativa confronta líderes quando falham. Por isso, serviço responsável combina coragem, cooperação, intercessão e prestação de contas.",
+    "conclusao": "Moisés passa de uma infância sob ameaça a uma vida no deserto e, depois, à tarefa de conduzir Israel. Ele participa do êxodo, transmite a aliança e intercede pelo povo, mas continua sendo um servo limitado, sujeito às consequências de suas escolhas. A história aponta para a fidelidade de Deus na libertação e na formação de uma comunidade.",
     "relacionados": [
       "cont_a_fe_inabalavel_17",
       "cont_davi_um_homem_s_19",
       "cont_elias_e_o_desaf_20"
+    ],
+    "referenciasBiblicas": [
+      "Êxodo 1:8–22",
+      "Êxodo 2:1–22",
+      "Êxodo 3:1–15",
+      "Êxodo 4:1–17",
+      "Êxodo 12:31–42",
+      "Êxodo 14:10–31",
+      "Êxodo 19:1–8",
+      "Êxodo 24:1–11",
+      "Êxodo 32:1–14",
+      "Números 20:1–13",
+      "Deuteronômio 34:1–12"
     ]
   },
   {
@@ -648,33 +706,44 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Davi: Um homem segundo o coração de Deus",
     "slug": "davi-um-homem-segundo-o-coracao-de-deus",
     "imagem": "/images/conteudos/davi-um-homem-segundo-o-coracao-de-deus.svg",
-    "resumo": "Um estudo aprofundado sobre Davi: Um homem segundo o coração de Deus, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "A designação de Davi como alguém segundo o coração de Deus descreve sua escolha e vocação, não uma vida sem pecado. Sua história reúne coragem, liderança, abuso de poder, arrependimento e consequências duradouras.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "4 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Davi: Um homem segundo o coração de Deus\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "1 Samuel 16:1–13; 2 Samuel 11:1–12:14",
+    "introducao": "A expressão “homem segundo o coração de Deus” costuma ser usada como elogio geral a Davi, mas seu sentido bíblico precisa ser lido junto da narrativa inteira. Em 1 Samuel 13:14, a frase aparece no anúncio de que Deus escolheria outro rei; Atos 13:22 a retoma ao resumir a trajetória de Davi. Os livros de Samuel, porém, registram falhas graves do rei e consequências para sua família e para o reino. A figura bíblica é importante justamente porque combina eleição, responsabilidade e necessidade de arrependimento.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Davi: Um homem segundo o coração de Deus\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Escolha, coragem e promessa real",
+        "conteudo": "Em 1 Samuel 16:1–13, Samuel unge Davi, o filho mais novo de Jessé. O contraste entre aparência e coração (v. 7) não significa que Davi seja moralmente impecável; no episódio, explica por que a avaliação divina não segue os critérios humanos de status. Em 1 Samuel 17, Davi enfrenta Golias confiando que a batalha pertence ao Senhor. Mais tarde, 2 Samuel 7 apresenta a promessa de uma casa dinástica, que passa a moldar a esperança de Israel. Sua ascensão, portanto, se insere em narrativas de escolha e aliança, mas não torna todo ato posterior automaticamente aprovado por Deus."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Davi: Um homem segundo o coração de Deus\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. O abuso de poder e suas consequências",
+        "conteudo": "Em 2 Samuel 11, enquanto o exército está em campanha, Davi permanece em Jerusalém, vê Bate-Seba, manda buscá-la e, depois da gravidez, organiza a morte de Urias. O narrador não descreve essa sequência como romance; ela envolve o poder real sobre uma mulher e o assassinato encoberto de um soldado leal. Em 12:1–14, Natã confronta o rei por meio de uma parábola e declara que Davi pecou. O perdão anunciado no relato não apaga a gravidade do ato nem suas consequências narradas nos capítulos seguintes. Davi não é modelo de liderança em tudo: a passagem expõe como poder sem limites fere pessoas e corrompe a justiça."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Confissão, disciplina e memória bíblica",
+        "conteudo": "Diante de Natã, Davi reconhece: “Pequei contra o Senhor” (2Sm 12:13). O Salmo 51, cuja inscrição o relaciona ao episódio, transforma a confissão em oração por misericórdia e renovação; a inscrição é parte da tradição textual do salmo e deve ser apresentada como tal. A narrativa não apaga as consequências familiares e políticas, nem faz do arrependimento uma técnica para evitar toda consequência. Atos 13:22 cita a avaliação de Davi no contexto da história de Israel e da chegada de Jesus, o descendente prometido. Assim, a memória bíblica honra a vocação de Davi, denuncia seu pecado e desloca a esperança final para o rei messiânico."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Davi: Um homem segundo o coração de Deus\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "A trajetória de Davi não permite usar a eleição ou o talento de um líder para desculpar abuso. A resposta bíblica ao pecado inclui nomeá-lo, ouvir a confrontação, confessar e aceitar que danos e consequências não desaparecem por uma declaração de arrependimento. Para comunidades cristãs, isso também exige proteger quem foi ferido e não transformar o prestígio espiritual em imunidade moral.",
+    "conclusao": "Davi foi escolhido, demonstrou confiança e recebeu uma promessa real; também abusou do poder, foi confrontado e colheu consequências. “Segundo o coração de Deus” não significa impecável. A narrativa mantém juntas a seriedade do pecado, a possibilidade de arrependimento e a esperança que, no Novo Testamento, converge para Jesus.",
     "relacionados": [
       "cont_a_fe_inabalavel_17",
       "cont_moises_de_princ_18",
       "cont_elias_e_o_desaf_20"
+    ],
+    "referenciasBiblicas": [
+      "1 Samuel 13:13–14",
+      "1 Samuel 16:1–13",
+      "1 Samuel 17:32–50",
+      "2 Samuel 7:8–16",
+      "2 Samuel 11:1–27",
+      "2 Samuel 12:1–14",
+      "2 Samuel 15:1–14",
+      "Salmo 51:1–19",
+      "Atos 13:21–23"
     ]
   },
   {
@@ -759,33 +828,48 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Paulo de Tarso: O apóstolo dos gentios",
     "slug": "paulo-de-tarso-o-apostolo-dos-gentios",
     "imagem": "/images/conteudos/paulo-de-tarso-o-apostolo-dos-gentios.jpg",
-    "resumo": "Um estudo aprofundado sobre Paulo de Tarso: O apóstolo dos gentios, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Atos narra a conversão e as viagens de Paulo; suas cartas oferecem seu próprio testemunho sobre origem, chamado e missão. Lidas em conjunto, as fontes mostram um apóstolo judeu que anunciou Cristo entre os gentios sem deixar de debater a relação entre Israel e as nações.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "11 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Paulo de Tarso: O apóstolo dos gentios\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Atos 9:1–22; Gálatas 1:11–24; Romanos 11:13",
+    "introducao": "Paulo é conhecido por suas cartas e pelo relato de Atos, mas as duas fontes não são o mesmo tipo de testemunho. Atos organiza a história da expansão da igreja e narra a mudança de Saulo, enquanto as cartas são intervenções do próprio apóstolo em comunidades e controvérsias concretas. Paulo se identifica como israelita, fariseu e apóstolo enviado aos gentios; sua missão não nasce de desprezo por Israel, mas de sua convicção de que Deus incluiu as nações em Cristo.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Paulo de Tarso: O apóstolo dos gentios\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Origem judaica e encontro com Cristo",
+        "conteudo": "Atos 21:39 registra Paulo dizendo que era judeu de Tarso, na Cilícia; em Filipenses 3:4–6, ele próprio enumera sua identidade israelita, sua tribo, sua formação farisaica e seu zelo. Gálatas 1:13–17 recorda que perseguiu a igreja e afirma que Deus o chamou para anunciar o Filho entre os gentios. Atos 9 narra a experiência no caminho de Damasco e o papel de Ananias; Atos 22 e 26 apresentam versões do discurso de Paulo em outros contextos. Essas narrativas devem ser lidas como relatos de Atos, enquanto Gálatas é o testemunho autobiográfico de uma carta escrita para defender o evangelho apostólico. Não há base para reduzir a conversão a uma mudança de religião em sentido moderno: Paulo permaneceu judeu, mas reorientou sua vida em torno de Jesus."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Paulo de Tarso: O apóstolo dos gentios\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. Chamado apostólico e missão entre as nações",
+        "conteudo": "Paulo chama a si mesmo de apóstolo dos gentios em Romanos 11:13. Em Gálatas 2:7–9, descreve o reconhecimento de uma missão aos incircuncisos, em paralelo à missão de Pedro entre os circuncisos; isso expressa uma divisão de ênfases, não necessariamente uma separação absoluta de públicos. Atos 13–20 narra viagens, fundação de comunidades, conflitos e prisões; as cartas confirmam sua atuação em cidades como Corinto, Filipos e Tessalônica, mas fornecem detalhes a partir das necessidades de seus destinatários. Seu trabalho envolvia anúncio, ensino, formação de lideranças e coleta para cristãos necessitados em Jerusalém (1Co 16:1–4; 2Co 8–9)."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Evangelho, sofrimento e legado das cartas",
+        "conteudo": "Para Paulo, a inclusão dos gentios não elimina a história de Israel. Romanos 9–11 lamenta a incredulidade de muitos de seus parentes e rejeita a ideia de que Deus tenha rejeitado seu povo (11:1–2). Gálatas 3 interpreta a promessa a Abraão à luz de Cristo e da fé; Romanos 3–4 argumenta que a justificação não depende da observância da Lei como marcador de pertencimento. Essas formulações respondem a debates específicos e não devem ser transformadas em caricaturas do judaísmo. Em 2 Coríntios 11:23–28, Paulo lista sofrimentos ligados à missão; suas cartas mostram um apóstolo que trabalha, depende de colaboradores, corrige comunidades e também se defende. Atos e as cartas convergem na centralidade da missão, embora organizem os detalhes de modos distintos."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Paulo de Tarso: O apóstolo dos gentios\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "A atuação de Paulo une convicção doutrinária, adaptação missionária e compromisso comunitário. Seus escritos pedem leitura contextual: uma frase dirigida a um conflito local não deve ser isolada como se resolvesse todos os debates atuais. A missão entre povos diferentes requer comunicar o evangelho com clareza, formar comunidades, cooperar com outras lideranças e manter solidariedade material, sem tratar culturas como obstáculos descartáveis.",
+    "conclusao": "Paulo passou de perseguidor a anunciador de Jesus, segundo seu próprio testemunho e o relato de Atos. Sua missão entre os gentios marcou a expansão do cristianismo, sem apagar sua identidade judaica nem sua preocupação com Israel. As cartas revelam a teologia em diálogo com comunidades reais; Atos apresenta o percurso missionário numa narrativa mais ampla. Juntas, as fontes mostram vocação, trabalho e sofrimento, sem exigir que se confundam seus gêneros.",
     "relacionados": [
       "cont_a_fe_inabalavel_17",
       "cont_moises_de_princ_18",
       "cont_davi_um_homem_s_19"
+    ],
+    "referenciasBiblicas": [
+      "Atos 9:1–22",
+      "Atos 13:1–12",
+      "Atos 15:1–29",
+      "Atos 21:39",
+      "Atos 22:1–21",
+      "Atos 26:4–23",
+      "Romanos 3:21–31",
+      "Romanos 11:1–13",
+      "1 Coríntios 16:1–4",
+      "2 Coríntios 8:1–9:15",
+      "Gálatas 1:11–24",
+      "Gálatas 2:7–10",
+      "Filipenses 3:4–11"
     ]
   },
   {
@@ -872,33 +956,46 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Jerusalém: A cidade do grande Rei",
     "slug": "jerusalem-a-cidade-do-grande-rei",
     "imagem": "/images/conteudos/jerusalem-a-cidade-do-grande-rei.svg",
-    "resumo": "Um estudo aprofundado sobre Jerusalém: A cidade do grande Rei, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Jerusalém foi capital davídica e centro do templo, atravessou conquistas e reconstruções e ganhou sentidos teológicos distintos nas Escrituras. “Cidade do grande Rei” é linguagem de louvor, não uma descrição política válida em todos os períodos.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "5 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Jerusalém: A cidade do grande Rei\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "2 Samuel 5:1–10; Salmo 48:1–3; Mateus 5:33–35",
+    "introducao": "Jerusalém ocupa lugar singular na Bíblia, mas sua história não é uma sequência sem rupturas. Os relatos a associam à monarquia de Davi, ao templo de Salomão, à divisão dos reinos, à destruição babilônica, ao retorno do exílio e ao domínio de diferentes impérios. No Novo Testamento, a cidade é cenário do ministério final de Jesus e do nascimento da igreja. O título “cidade do grande Rei” vem do Salmo 48 e é retomado por Jesus em Mateus 5; para compreendê-lo, é necessário distinguir poesia teológica de cronologia política.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Jerusalém: A cidade do grande Rei\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Da cidade jebuseia à capital de Davi",
+        "conteudo": "2 Samuel 5:6–10 narra a tomada da fortaleza de Sião e a instalação de Davi em Jerusalém, que passa a ser chamada Cidade de Davi. O texto bíblico a apresenta como centro político de um reino unido; a reconstrução arqueológica e a dimensão desse reino são debatidas, por isso detalhes sobre a escala da capital não devem ser afirmados além das evidências. Davi leva a arca para a cidade (2Sm 6), e Salomão constrói o templo, transformando Jerusalém em centro real e cultual (1Rs 6–8). A poesia de Salmo 48 celebra Sião como cidade de Deus; a expressão “grande Rei” confessa o governo divino, não apenas a força do monarca."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Jerusalém: A cidade do grande Rei\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. Conquista, exílio e reconstrução",
+        "conteudo": "Após a divisão do reino, Jerusalém permaneceu capital de Judá. Em 586 a.C., os babilônios conquistaram a cidade e destruíram o Primeiro Templo, encerrando a monarquia davídica local. Sob o domínio persa, grupos retornaram e o Segundo Templo foi concluído, segundo Esdras 6:15, em 516/515 a.C. Nos períodos helenístico e hasmoneu, a cidade voltou a exercer papel político importante. Herodes, rei cliente de Roma no fim do século I a.C., ampliou e renovou o complexo do templo. A ocupação romana e a revolta judaica culminaram na destruição do templo pelos romanos em 70 d.C. Essa sequência mostra continuidade religiosa ao lado de profundas mudanças de governo e de vida urbana."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Jerusalém nos Evangelhos e na esperança bíblica",
+        "conteudo": "Os Evangelhos situam em Jerusalém a entrada final de Jesus, seus debates no templo, sua morte e, na narrativa cristã, a ressurreição (Mc 11–16; Lc 24). Em Mateus 5:34–35, Jesus cita a imagem do “grande Rei” para advertir contra juramentos que tentavam mobilizar o nome de Deus por meio de lugares sagrados; o trecho não é um título de soberania humana. Atos apresenta Jerusalém como ponto de partida da missão apostólica (At 1–2; 15). Apocalipse 21 transforma Jerusalém em imagem da criação renovada. Esses usos teológicos dialogam com a cidade histórica, mas não devem ser confundidos com uma descrição de um único período político."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Jerusalém: A cidade do grande Rei\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "A importância espiritual de Jerusalém não deve ser usada para apagar sua história complexa nem para transformar textos bíblicos em slogans políticos fora de contexto. A Bíblia associa o lugar ao culto e à esperança, mas também registra a destruição, o exílio e a crítica profética à infidelidade. A leitura responsável mantém juntas memória, lamentação e esperança, sem confundir o louvor ao governo de Deus com a aprovação automática de qualquer poder terreno.",
+    "conclusao": "Jerusalém foi cidade real, centro do templo, espaço de conflito imperial e cenário decisivo para os Evangelhos e Atos. “Cidade do grande Rei” expressa a soberania de Deus em poesia e no ensino de Jesus. A história da cidade inclui conquistas e reconstruções; a esperança bíblica, por sua vez, projeta uma comunidade renovada sob o governo divino.",
     "relacionados": [
       "cont_o_mar_da_galile_26",
       "cont_o_monte_sinai_e_27",
       "cont_belem_a_casa_do_28"
+    ],
+    "referenciasBiblicas": [
+      "2 Samuel 5:6–10",
+      "2 Samuel 6:12–19",
+      "1 Reis 6:1–14",
+      "1 Reis 8:1–21",
+      "Salmo 48:1–3",
+      "2 Reis 25:1–12",
+      "Esdras 6:14–18",
+      "Marcos 11:1–11; 14:53–65; 15:21–39",
+      "Mateus 5:33–37",
+      "Atos 1:4–8; 2:1–12; 15:1–21",
+      "Apocalipse 21:1–4"
     ]
   },
   {
@@ -907,33 +1004,43 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "O Mar da Galileia no tempo de Jesus",
     "slug": "o-mar-da-galileia-no-tempo-de-jesus",
     "imagem": "/images/conteudos/o-mar-da-galileia-no-tempo-de-jesus.jpg",
-    "resumo": "Um estudo aprofundado sobre O Mar da Galileia no tempo de Jesus, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "O lago de água doce conhecido como Mar da Galileia, lago de Genesaré ou mar de Tiberíades era cenário de pesca, deslocamentos e povoados. Os Evangelhos ligam suas margens ao chamado dos discípulos e a episódios centrais do ministério de Jesus.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "8 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"O Mar da Galileia no tempo de Jesus\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Marcos 1:16–20; 4:35–41; 5:1–20",
+    "introducao": "Apesar do nome “mar”, trata-se de um lago de água doce no norte da Palestina, conhecido nos Evangelhos por mais de uma designação: Mar da Galileia, lago de Genesaré e mar de Tiberíades. Suas margens conectavam aldeias e rotas regionais, e a pesca aparece como atividade importante na vida de alguns discípulos. Para ler as narrativas, é útil imaginar não um cenário vazio, mas uma região habitada e economicamente ativa. Ao mesmo tempo, os relatos dos milagres e encontros não devem ser reduzidos a informações geográficas.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"O Mar da Galileia no tempo de Jesus\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Geografia e nomes do lago",
+        "conteudo": "O lago situa-se no vale do Jordão, numa depressão abaixo do nível do mar, e recebe águas que seguem para o sul pelo Jordão. João 6:1 o chama de mar da Galileia, isto é, de Tiberíades; Lucas 5:1 usa “lago de Genesaré”. Os nomes refletem regiões e cidades associadas à bacia, não corpos d’água distintos. A posição entre encostas e a exposição a ventos ajudam a compreender a possibilidade de mudanças rápidas nas condições da superfície, embora cada tempestade narrada deva ser lida segundo sua função própria no Evangelho, não como simples relatório meteorológico."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"O Mar da Galileia no tempo de Jesus\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. Pesca, aldeias e vida econômica",
+        "conteudo": "Marcos 1:16–20 apresenta Simão, André, Tiago e João trabalhando com redes; outras passagens mencionam barcos, redes e a partilha da pesca. Isso atesta que, no mundo narrativo dos Evangelhos, pesca era um ofício real e socialmente organizado. A arqueologia em localidades como Cafarnaum encontrou elementos ligados à atividade pesqueira, mas os achados não permitem atribuir automaticamente a cada personagem bíblico um nível de renda ou uma rotina específica. Povoados como Cafarnaum, Magdala e Betsaida integravam a paisagem humana do lago, e o movimento de pessoas tornava as margens lugar de encontro e circulação."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. O lago como cenário do ministério de Jesus",
+        "conteudo": "Jesus chama trabalhadores à beira do lago e usa imagens de pesca em seu ensino (Mc 1:16–20; Mt 13:47–50). Em Marcos 4:35–41, a travessia e a tempestade levam os discípulos a perguntar quem é aquele a quem vento e mar obedecem. Em Marcos 5:1–20, a chegada à outra margem introduz um encontro com um homem geraseno e amplia o alcance geográfico da narrativa. Os episódios conectam deslocamento, discipulado e autoridade de Jesus. Não é necessário alegorizar cada detalhe da água ou do barco para perceber que, no enredo de Marcos, o lago coloca os discípulos diante de medo, incompreensão e confiança."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"O Mar da Galileia no tempo de Jesus\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "A geografia ajuda a ler os Evangelhos com mais concretude: Jesus e seus discípulos se movem por uma região habitada, e o chamado alcança trabalhadores em seu cotidiano. As narrativas também mostram medo e limites dos discípulos sem tratá-los como prova de falta de valor. Na vida cristã, confiar não significa negar riscos; significa aprender a responder a eles dentro da comunidade e à luz de quem os Evangelhos apresentam como Senhor.",
+    "conclusao": "O Mar da Galileia foi um lago importante para deslocamentos e pesca, além de um cenário recorrente no ministério de Jesus. Seus nomes variam conforme a região e os relatos. A economia e as aldeias dão materialidade às cenas, enquanto os episódios de chamado, travessia e encontro revelam o papel narrativo do lago na formação dos discípulos.",
     "relacionados": [
       "cont_jerusalem_a_cid_25",
       "cont_o_monte_sinai_e_27",
       "cont_belem_a_casa_do_28"
+    ],
+    "referenciasBiblicas": [
+      "Mateus 4:18–22",
+      "Mateus 13:47–50",
+      "Marcos 1:16–20",
+      "Marcos 4:35–41",
+      "Marcos 5:1–20",
+      "Lucas 5:1–11",
+      "João 6:1–21",
+      "João 21:1–14"
     ]
   },
   {
@@ -942,33 +1049,45 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "O Monte Sinai e a Aliança",
     "slug": "o-monte-sinai-e-a-alianca",
     "imagem": "/images/conteudos/o-monte-sinai-e-a-alianca.svg",
-    "resumo": "Um estudo aprofundado sobre O Monte Sinai e a Aliança, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "No relato do Êxodo, Sinai/Horebe é o lugar da manifestação divina e da aliança com Israel. O texto enfatiza a libertação que precede as instruções; a identificação geográfica exata do monte permanece debatida.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "10 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"O Monte Sinai e a Aliança\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Êxodo 19:1–8; 20:1–21; 24:1–11",
+    "introducao": "O Monte Sinai é lembrado sobretudo como lugar em que Israel recebe a aliança depois de sair do Egito. Êxodo, porém, não trata o encontro como uma entrega isolada de regras: Deus primeiro recorda que carregou o povo e o tirou da opressão, depois o chama a uma relação de compromisso. A narrativa também chama o monte de Horebe em outras passagens. A localização moderna exata não é estabelecida de forma consensual; o significado teológico do episódio não depende de declarar resolvida essa questão geográfica.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"O Monte Sinai e a Aliança\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Do êxodo ao encontro no deserto",
+        "conteudo": "Êxodo 19:1–8 situa a chegada ao deserto do Sinai após a saída do Egito. Deus recorda: “vos levei sobre asas de águias e vos trouxe a mim” (v. 4), e apresenta a vocação de Israel como reino de sacerdotes e nação santa, condicionada à escuta e à aliança. O povo responde que fará o que o Senhor disse. O texto une memória da libertação e responsabilidade comunitária: Israel não conquista a liberdade por cumprir a Lei; as instruções vêm depois da libertação e organizam a vida do povo resgatado."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"O Monte Sinai e a Aliança\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. A Lei, a presença divina e a ratificação da aliança",
+        "conteudo": "Em Êxodo 20, os mandamentos começam com a identificação do Deus que tirou Israel do Egito (v. 2). As proibições e orientações formam a vida de culto e de convivência; não são apresentadas como um caminho de mérito individual desligado da comunidade. Êxodo 24:3–8 narra a leitura das palavras, a resposta do povo e a cerimônia com sangue, chamada pelo texto de sangue da aliança. A cena ressalta que a aliança envolve palavra, compromisso e relação. Êxodo 32–34 mostra que a quebra da aliança é grave, mas também narra intercessão e renovação; misericórdia não significa que a infidelidade seja irrelevante."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Sinai, Horebe e a questão da localização",
+        "conteudo": "Êxodo e Deuteronômio usam Sinai e Horebe nas tradições sobre a montanha da revelação (compare Êx 19:1–2; Dt 5:2). A identificação popular com Jebel Musa, no sul da península do Sinai, é uma tradição antiga, mas textos bíblicos e dados históricos não permitem afirmar consenso acadêmico sobre o ponto exato. Propostas alternativas existem e enfrentam dificuldades próprias; Gálatas 4:25 associa Sinai à Arábia no argumento alegórico de Paulo, mas não funciona como coordenada cartográfica moderna. A questão deve permanecer aberta quando tratada historicamente. O foco narrativo está na presença de Deus, na formação de Israel e na aliança."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"O Monte Sinai e a Aliança\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "A ordem da narrativa importa: a libertação vem antes das instruções, e a resposta ética nasce de uma relação de aliança. Isso impede tratar a obediência como moeda para comprar a ação de Deus ou transformar a Lei em conjunto descontextualizado de frases. Sinai também lembra comunidades de que a fé inclui compromissos coletivos, memória da libertação, culto e justiça. Reconhecer a incerteza geográfica é parte de uma leitura honesta, não uma ameaça ao sentido teológico do relato.",
+    "conclusao": "No Sinai/Horebe, o relato do Êxodo apresenta Deus formando um povo depois de libertá-lo e vinculando-o à aliança. A Lei estrutura essa vida compartilhada, e a renovação após a infidelidade evidencia tanto a gravidade da ruptura quanto a misericórdia divina. A localização exata do monte segue discutida; a narrativa concentra sua mensagem na presença de Deus e na vocação de Israel.",
     "relacionados": [
       "cont_jerusalem_a_cid_25",
       "cont_o_mar_da_galile_26",
       "cont_belem_a_casa_do_28"
+    ],
+    "referenciasBiblicas": [
+      "Êxodo 3:1–6",
+      "Êxodo 19:1–8",
+      "Êxodo 20:1–21",
+      "Êxodo 24:1–11",
+      "Êxodo 32:1–14",
+      "Êxodo 34:1–10",
+      "Deuteronômio 5:1–22",
+      "Deuteronômio 29:1–15",
+      "Gálatas 4:21–26",
+      "Hebreus 12:18–24"
     ]
   },
   {
@@ -977,33 +1096,40 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Belém: A casa do pão",
     "slug": "belem-a-casa-do-pao",
     "imagem": "/images/conteudos/belem-a-casa-do-pao.jpg",
-    "resumo": "Um estudo aprofundado sobre Belém: A casa do pão, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Belém aparece nas narrativas de Rute e Davi e nos relatos do nascimento de Jesus. Sua memória bíblica combina vida de aldeia, linhagem real e esperança messiânica; o sentido do nome não explica sozinho essa história.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "10 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Belém: A casa do pão\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Rute 1:1–6; 1 Samuel 16:1–13; Lucas 2:1–20",
+    "introducao": "Belém é uma pequena localidade da região montanhosa de Judá, a poucos quilômetros de Jerusalém. Na Bíblia, seu destaque não vem de ser uma grande capital: a cidade aparece na história familiar de Rute, na origem de Davi e, nos Evangelhos, nos relatos do nascimento de Jesus. O título “casa do pão” reproduz uma interpretação tradicional do nome hebraico, mas a etimologia não deve ser usada como chave automática para cada passagem. O significado teológico de Belém se constrói principalmente por sua presença nas narrativas.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Belém: A casa do pão\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Belém na história de Rute e na memória de Davi",
+        "conteudo": "Rute começa em Belém de Judá durante uma fome; Elimeleque e Noemi partem para Moabe, e a história retorna à cidade quando Noemi e Rute voltam (Rt 1:1–6, 19–22). A narrativa acompanha colheita, parentesco e proteção de uma viúva estrangeira, e termina com a genealogia que liga Rute a Davi (4:13–22). Em 1 Samuel 16:1–13, Belém é o lugar onde Samuel unge o filho mais novo de Jessé. Esses textos apresentam uma localidade rural conectada a famílias e à história da monarquia, sem afirmar que seu nome tenha causado ou simbolizado diretamente tais acontecimentos."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Belém: A casa do pão\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. A cidade nos relatos do nascimento de Jesus",
+        "conteudo": "Mateus 2:1–12 localiza o nascimento de Jesus em Belém e relaciona o episódio à expectativa de um governante vindo de Belém, citando Miqueias 5:2. Lucas 2:1–20 associa a viagem de José e Maria à inscrição decretada por César Augusto e descreve o nascimento e a visita dos pastores. Os relatos compartilham Belém e a identidade davídica de Jesus, mas organizam personagens e acontecimentos de maneira própria: Mateus destaca os magos e a ameaça de Herodes; Lucas, o recenseamento e os pastores. A leitura deve respeitar essas diferenças em vez de fundi-las numa única sequência detalhada que nenhum Evangelho apresenta."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. De Belém à esperança messiânica",
+        "conteudo": "Miqueias 5:2–5 associa Belém-Efrata a um futuro governante cuja origem remonta a tempos antigos e cuja missão é apascentar o povo. Mateus interpreta essa passagem em sua narrativa do nascimento, aplicando a expectativa a Jesus (Mt 2:5–6). Lucas, por sua vez, destaca que Jesus é descendente de Davi e nasce na cidade davídica (Lc 1:32–33; 2:4–7). Para os cristãos, Belém torna-se parte da confissão sobre a identidade de Cristo; essa leitura teológica não transforma todas as profecias em previsões geográficas simples nem permite ignorar o gênero e o contexto de Miqueias."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Belém: A casa do pão\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "As histórias de Belém lembram que acontecimentos decisivos na narrativa bíblica se desenrolam em comunidades pequenas e em relações cotidianas: acolhimento, trabalho, parentesco e cuidado. Rute não deve ser reduzida a adereço da genealogia de Davi; sua lealdade e a proteção que recebe têm peso próprio no relato. Ao ler os Evangelhos, comparar suas perspectivas com respeito ajuda a perceber como cada autor comunica quem é Jesus.",
+    "conclusao": "Belém liga a narrativa de Rute à memória de Davi e, nos Evangelhos, aos relatos do nascimento de Jesus. Seu nome é tradicionalmente associado à ideia de “casa do pão”, mas o centro bíblico está nas histórias e interpretações que a envolvem. A cidade pequena torna-se lugar de memória familiar, realeza e esperança messiânica.",
     "relacionados": [
       "cont_jerusalem_a_cid_25",
       "cont_o_mar_da_galile_26",
       "cont_o_monte_sinai_e_27"
+    ],
+    "referenciasBiblicas": [
+      "Rute 1:1–6, 19–22; 4:13–22",
+      "1 Samuel 16:1–13",
+      "Miqueias 5:2–5",
+      "Mateus 2:1–12",
+      "Lucas 1:32–33; 2:1–20"
     ]
   },
   {
@@ -1012,33 +1138,39 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Nazaré: Onde Jesus cresceu",
     "slug": "nazare-onde-jesus-cresceu",
     "imagem": "/images/conteudos/nazare-onde-jesus-cresceu.svg",
-    "resumo": "Um estudo aprofundado sobre Nazaré: Onde Jesus cresceu, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Os Evangelhos apresentam Nazaré como a localidade em que Jesus cresceu e de onde iniciou parte de seu ministério público. As narrativas destacam a familiaridade dos moradores e sua dificuldade em reconhecer sua missão.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "9 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Nazaré: Onde Jesus cresceu\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Mateus 2:19–23; Lucas 2:39–52; Marcos 6:1–6",
+    "introducao": "Nazaré aparece nos Evangelhos como a cidade associada à infância e à vida cotidiana de Jesus. Não é descrita como capital ou centro político; sua importância narrativa cresce porque ali Jesus é conhecido por vizinhos e parentes antes de se tornar mestre itinerante. Os textos oferecem poucos detalhes sobre a vila e não autorizam reconstruir com certeza sua população, economia ou aparência. A leitura mais segura começa com o que os Evangelhos dizem e observa a tensão entre a familiaridade local e a autoridade que Jesus manifesta.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Nazaré: Onde Jesus cresceu\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Nazaré na infância narrada por Mateus e Lucas",
+        "conteudo": "Mateus 2:19–23 relata que José, Maria e Jesus voltam do Egito e passam a morar em Nazaré, vinculando o episódio à frase “será chamado Nazareno”. Lucas 2:39–40 também diz que a família retorna à Galileia e cresce em Nazaré; em 2:41–52, narra a visita de Jesus ao templo aos doze anos. Os relatos não apresentam uma cronologia única e detalhada: Mateus inclui a fuga para o Egito e a decisão de evitar a Judeia, enquanto Lucas organiza sua narrativa em torno do censo, nascimento e visita ao templo. A frase sobre “Nazareno” em Mateus não é citação literal identificável de um único profeta, e sua explicação permanece discutida."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Nazaré: Onde Jesus cresceu\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. Uma localidade galileia e a identidade de Jesus",
+        "conteudo": "Marcos 1:9 chama Jesus de Nazareno ao narrar seu batismo; João 1:45–46 também associa sua origem a Nazaré, com Natanael perguntando se algo bom poderia vir dali. Essa pergunta expressa a expectativa e o preconceito do personagem, não uma avaliação geográfica objetiva sobre todos os habitantes da região. Marcos 6:1–6 situa Jesus de volta à sua terra e mostra pessoas que conhecem sua família e ocupação, mas se escandalizam com seu ensino. O texto não informa que Nazaré fosse insignificante em todo sentido; mostra como a procedência conhecida foi usada pelos moradores para questionar a autoridade de Jesus."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. O ministério que começa entre conhecidos",
+        "conteudo": "Em Lucas 4:16–30, Jesus lê Isaías na sinagoga de Nazaré e anuncia que a Escritura se cumpre; a reação muda de admiração para hostilidade quando ele confronta seus ouvintes com exemplos de Elias e Eliseu que beneficiaram estrangeiros. A sequência apresenta conflito sobre o alcance da missão, não apenas sobre a cidade natal de Jesus. Marcos 6:4 resume a rejeição com o provérbio do profeta sem honra entre os seus. Esses episódios revelam que proximidade biográfica não garante reconhecimento e que a missão de Jesus não fica restrita ao grupo que reivindica conhecê-lo."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Nazaré: Onde Jesus cresceu\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Os relatos de Nazaré alertam contra julgar a mensagem apenas pela origem social ou familiar de quem fala. Também mostram que comunidades podem resistir a uma verdade quando ela desafia expectativas e privilégios. Essa aplicação deve ser feita sem presumir que toda discordância seja perseguição: em Lucas 4, o conflito nasce do conteúdo específico da missão e da confrontação feita por Jesus.",
+    "conclusao": "Nazaré é o lugar que Mateus e Lucas associam à infância de Jesus e que os demais Evangelhos usam para situar sua origem conhecida. Os textos divergem em ênfases e detalhes, mas registram a tensão entre o vizinho familiar e o mestre cuja missão ultrapassa as fronteiras locais. O sentido da cidade emerge dessas narrativas, não de reconstruções modernas sem evidência suficiente.",
     "relacionados": [
       "cont_jerusalem_a_cid_25",
       "cont_o_mar_da_galile_26",
       "cont_o_monte_sinai_e_27"
+    ],
+    "referenciasBiblicas": [
+      "Mateus 2:19–23",
+      "Lucas 2:39–52; 4:16–30",
+      "Marcos 1:9; 6:1–6",
+      "João 1:43–46"
     ]
   },
   {
@@ -1047,33 +1179,42 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Deserto da Judeia: Lugar de provação",
     "slug": "deserto-da-judeia-lugar-de-provacao",
     "imagem": "/images/conteudos/deserto-da-judeia-lugar-de-provacao.jpg",
-    "resumo": "Um estudo aprofundado sobre Deserto da Judeia: Lugar de provação, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "O Deserto da Judeia é uma região árida entre as terras altas e o vale do Jordão e do mar Morto. Nas Escrituras, aparece em narrativas distintas de fuga, retiro, julgamento e missão; não existe um único simbolismo que explique todas elas.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "10 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Deserto da Judeia: Lugar de provação\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "1 Samuel 23:14–29; Salmo 63:1–11; Mateus 4:1–11",
+    "introducao": "O Deserto da Judeia não é uma faixa uniforme de dunas: trata-se de uma região seca, com encostas, planaltos rochosos e wadis que descem das montanhas da Judeia em direção ao vale do Jordão e ao mar Morto. Sua geografia ajuda a compreender por que certos relatos falam de fuga, isolamento, travessia ou falta de água. Mas “deserto” também pode funcionar como cenário literário e teológico. É necessário distinguir o lugar físico do sentido que cada narrativa lhe atribui, sem transformar toda experiência no deserto em uma mesma lição espiritual.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Deserto da Judeia: Lugar de provação\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Geografia, caminhos e condições da região",
+        "conteudo": "A região desértica fica a leste das terras altas da Judeia e desce em direção ao mar Morto, com grandes diferenças de altitude e precipitação ao longo do percurso. Vales secos podem conduzir água durante chuvas e permanecer áridos em outros períodos; fontes e oásis tornam-se pontos importantes para pessoas e rebanhos. Essa paisagem é diferente do imaginário popular de um mar de areia sem relevo ou vida. As características concretas ajudam a ler relatos de deslocamento e busca de abrigo, mas mapas atuais não devem ser projetados sem cautela sobre fronteiras e rotas de épocas antigas."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Deserto da Judeia: Lugar de provação\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. Davi, profetas e narrativas de refúgio",
+        "conteudo": "Em 1 Samuel 23:14–29, Davi se esconde no deserto enquanto Saul o persegue; o relato enfatiza perigo, fuga, informação recebida e auxílio de Jônatas. O Salmo 63 associa sua oração ao deserto de Judá, exprimindo desejo de Deus em situação de privação e vulnerabilidade. Esses textos não afirmam que todo isolamento seja escolhido ou prove uma espiritualidade superior. Em 1 Reis 19:1–8, Elias atravessa o deserto em exaustão e recebe alimento e descanso antes de seguir viagem. O cenário serve a histórias diferentes: ameaça política, oração, esgotamento e cuidado."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. João Batista e a tentação de Jesus",
+        "conteudo": "Mateus 3:1–6 situa João Batista no deserto da Judeia e cita Isaías 40:3, ligando sua proclamação à imagem de preparar o caminho do Senhor. Em Mateus 4:1–11, Jesus é conduzido ao deserto e enfrenta as tentações por meio de respostas das Escrituras, especialmente Deuteronômio 6–8. O episódio retoma a memória de Israel no deserto, mas não diz que toda provação é enviada como teste divino nem oferece uma fórmula para vencer qualquer dificuldade. Lucas 10:30 situa o caminho de Jerusalém a Jericó como cenário de perigo, lembrando que a região também é espaço de viagem e vulnerabilidade social."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Deserto da Judeia: Lugar de provação\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "As narrativas do deserto pedem aplicações distintas. A fuga de Davi não deve ser romantizada como busca voluntária de solidão, e o esgotamento de Elias não deve ser reduzido a falta de fé. Jesus enfrenta uma tentação particular em sua missão; isso não transforma sofrimento cotidiano em teste que a pessoa deve suportar sem ajuda. O contexto orienta uma resposta pastoral mais responsável, capaz de distinguir retiro, perigo, exaustão e fidelidade.",
+    "conclusao": "A geografia do Deserto da Judeia ajuda a compreender trajetos e riscos, enquanto cada passagem constrói um sentido próprio. Davi foge, Elias encontra cuidado no esgotamento, João proclama arrependimento e Jesus enfrenta tentações ligadas à sua missão. Esses relatos não se reduzem a uma teoria única sobre provação; juntos, mostram que o deserto pode ser lugar de perigo, sustento, anúncio e decisão.",
     "relacionados": [
       "cont_jerusalem_a_cid_25",
       "cont_o_mar_da_galile_26",
       "cont_o_monte_sinai_e_27"
+    ],
+    "referenciasBiblicas": [
+      "1 Samuel 23:14–29",
+      "1 Reis 19:1–8",
+      "Salmo 63:1–11",
+      "Isaías 40:3–5",
+      "Mateus 3:1–6; 4:1–11",
+      "Deuteronômio 6:13–16; 8:1–5",
+      "Lucas 10:30–37"
     ]
   },
   {
@@ -1082,33 +1223,41 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "O Rio Jordão e seus milagres",
     "slug": "o-rio-jordao-e-seus-milagres",
     "imagem": "/images/conteudos/o-rio-jordao-e-seus-milagres.svg",
-    "resumo": "Um estudo aprofundado sobre O Rio Jordão e seus milagres, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "O Jordão liga o lago da Galileia ao mar Morto e marca fronteiras e travessias em diferentes narrativas bíblicas. Seus milagres têm funções próprias, da entrada em Canaã ao ministério de Jesus.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "5 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"O Rio Jordão e seus milagres\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Josué 3:1–17; 2 Reis 5:1–14; Marcos 1:9–11",
+    "introducao": "O rio Jordão corre de norte a sul pelo vale do Jordão: recebe as águas do lago conhecido como Mar da Galileia e segue até o mar Morto. Nos textos bíblicos, ele é limite, caminho e cenário de atos proféticos, mas os episódios associados a ele não formam uma única história repetida. A travessia de Josué, a passagem de Elias e Eliseu, a cura de Naamã e o batismo de Jesus pertencem a contextos diferentes. Compará-los permite notar temas comuns sem apagar suas particularidades.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"O Rio Jordão e seus milagres\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Travessias e passagem para a terra",
+        "conteudo": "Josué 3–4 narra a travessia de Israel pelo Jordão antes da entrada na terra. O texto apresenta a arca da aliança conduzida pelos sacerdotes e as águas que param enquanto o povo passa; doze pedras são erguidas como memorial para as gerações seguintes (Js 4:1–9). A narrativa interpreta o acontecimento como ação de Deus em favor do povo e como continuidade do cuidado associado ao êxodo. Não se deve confundir este episódio com a travessia do mar em Êxodo 14: os lugares, personagens e funções literárias são distintos, embora ambos façam parte da memória bíblica de libertação."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"O Rio Jordão e seus milagres\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. Elias, Eliseu e a cura de Naamã",
+        "conteudo": "Em 2 Reis 2:6–14, Elias e Eliseu atravessam o Jordão depois que Elias golpeia as águas com seu manto; após Elias ser levado, Eliseu repete o gesto. A passagem autentica a sucessão profética dentro da narrativa. Em 2 Reis 5:1–14, o comandante sírio Naamã recebe a instrução de mergulhar sete vezes no Jordão; sua cura ocorre quando ele obedece, depois de protestar contra a aparente simplicidade do mandamento e comparar o rio com os de Damasco. O relato enfatiza a palavra profética, a humildade e a ação de Deus, não uma propriedade terapêutica permanente do rio."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. O Jordão no ministério de João e Jesus",
+        "conteudo": "Os quatro Evangelhos situam o batismo de João no Jordão ou em áreas próximas (Mc 1:4–11; Jo 1:28–34). Jesus é batizado por João, e o episódio marca o início público de seu ministério nas narrativas sinóticas, acompanhado da voz celestial e do Espírito. João também interpreta o acontecimento como testemunho sobre a identidade de Jesus. O batismo cristão posterior não deve ser reduzido à repetição geográfica daquele ato, e a localização exata de cada cena não pode ser fixada apenas pela tradição de sítios modernos. A água funciona no relato como cenário de arrependimento, identificação e manifestação da missão de Jesus."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"O Rio Jordão e seus milagres\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Os episódios do Jordão mostram que um mesmo lugar pode servir a narrativas com ênfases diferentes: memória coletiva, sucessão profética, cura e inauguração do ministério de Jesus. O leitor pode observar o que cada relato afirma antes de transportar o simbolismo da água para outras situações. A história de Naamã, por exemplo, não autoriza prometer cura física a quem reproduza um rito; ela apresenta uma intervenção específica de Deus narrada nas Escrituras.",
+    "conclusao": "O Jordão é um rio real que liga regiões e, na Bíblia, marca acontecimentos distintos. Josué o atravessa com Israel; Elias e Eliseu o cruzam em uma narrativa de sucessão; Naamã recebe ali a instrução que conduz à cura; João batiza Jesus em suas águas. As semelhanças entre as cenas ajudam a perceber ecos bíblicos, mas cada episódio mantém seu próprio contexto e propósito.",
     "relacionados": [
       "cont_jerusalem_a_cid_25",
       "cont_o_mar_da_galile_26",
       "cont_o_monte_sinai_e_27"
+    ],
+    "referenciasBiblicas": [
+      "Josué 3:1–17; 4:1–9",
+      "2 Reis 2:6–14; 5:1–14",
+      "Marcos 1:4–11",
+      "Mateus 3:1–17",
+      "Lucas 3:1–22",
+      "João 1:19–34"
     ]
   },
   {
@@ -1117,33 +1266,41 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Samaria: A região dividida",
     "slug": "samaria-a-regiao-dividida",
     "imagem": "/images/conteudos/samaria-a-regiao-dividida.jpg",
-    "resumo": "Um estudo aprofundado sobre Samaria: A região dividida, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Samaria pode designar a cidade fundada por Onri, o território do reino do Norte ou, em outros contextos, a província romana. Os samaritanos constituem uma comunidade religiosa distinta, que não deve ser confundida simplesmente com a população da cidade.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "9 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Samaria: A região dividida\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "1 Reis 16:23–29; 2 Reis 17:1–6; Lucas 9:51–56",
+    "introducao": "“Samaria” não significa sempre a mesma coisa nos textos bíblicos. Pode indicar a cidade que Onri estabeleceu como capital do reino de Israel, o território político do Norte ou uma região administrativa em períodos posteriores. “Samaritanos”, por sua vez, nomeia uma comunidade religiosa e histórica cuja identidade se relaciona a tradições israelitas e ao culto no monte Gerizim. Distinguir cidade, território e comunidade ajuda a entender as narrativas de reis, profetas, judeus e samaritanos sem tratar séculos de história como um único conflito.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Samaria: A região dividida\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. A cidade e a capital do reino do Norte",
+        "conteudo": "1 Reis 16:23–24 relata que Onri comprou a colina de Semer, construiu ali uma cidade e a chamou Samaria. A cidade tornou-se capital do reino do Norte, Israel, e seu nome passou também a designar o reino e seu território. Os livros dos Reis associam sua história à dinastia de Onri e Acabe e à atividade profética de Elias e Eliseu (1Rs 16:29–33; 2Rs 6–7). Essa Samaria política é cenário de decisões reais e conflitos imperiais; não deve ser confundida automaticamente com todos os habitantes da região em cada época."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Samaria: A região dividida\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. Conquista assíria e a identidade samaritana",
+        "conteudo": "2 Reis 17:1–6 narra a queda do reino de Israel diante da Assíria e a deportação de parte da população. Mais adiante, 17:24–41 atribui a grupos transferidos para a região uma mistura de práticas religiosas; o texto oferece uma interpretação teológica da queda e reflete uma perspectiva judaíta específica. Ele não prova que todos os israelitas do Norte foram removidos nem explica sozinho a formação posterior dos samaritanos. A tradição samaritana se compreende como continuidade israelita e centra o culto no monte Gerizim; outras fontes antigas contestam essa memória. A origem e o desenvolvimento da comunidade são temas históricos debatidos."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. A região e os samaritanos no Novo Testamento",
+        "conteudo": "No período romano, a região de Samaria incluía população diversa, e a cidade antiga teve fases de transformação. Os Evangelhos mostram relações tensas entre judeus e samaritanos, especialmente na disputa sobre o lugar de culto (Jo 4:19–22), mas não apresentam todos os encontros da mesma maneira. Em Lucas 9:51–56, uma aldeia samaritana recusa receber Jesus; em Lucas 10:25–37, um samaritano é exemplo de misericórdia; João 4 narra um diálogo que supera hostilidade sem apagar a diferença religiosa. Atos 8 descreve a expansão da missão cristã na Samaria. Os textos tratam de pessoas e episódios concretos, não de uma essência imutável de todo samaritano."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Samaria: A região dividida\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "A leitura da história de Samaria ensina a não confundir uma cidade com um reino, uma província ou uma comunidade religiosa. Também pede atenção às perspectivas das fontes: uma narrativa antiga pode transmitir teologia e conflito político ao mesmo tempo. Nos Evangelhos, as ações de indivíduos samaritanos quebram generalizações; aplicar essas passagens hoje requer examinar preconceitos próprios, sem substituir a história específica por analogias fáceis.",
+    "conclusao": "Samaria foi cidade, capital e nome de território; os samaritanos são uma comunidade cuja história e identidade têm relações complexas com o antigo Israel e com o judaísmo. 2 Reis 17 é uma fonte importante, mas não a explicação completa de sua origem. Os textos do Novo Testamento preservam conflitos e também mostram encontros que atravessam fronteiras.",
     "relacionados": [
       "cont_jerusalem_a_cid_25",
       "cont_o_mar_da_galile_26",
       "cont_o_monte_sinai_e_27"
+    ],
+    "referenciasBiblicas": [
+      "1 Reis 16:23–33",
+      "2 Reis 6:24–7:20; 17:1–6, 24–41",
+      "Esdras 4:1–5",
+      "João 4:7–26",
+      "Lucas 9:51–56; 10:25–37",
+      "Atos 8:4–25"
     ]
   },
   {
@@ -1190,33 +1347,42 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Aliança: O pacto de sangue",
     "slug": "alianca-o-pacto-de-sangue",
     "imagem": "/images/conteudos/alianca-o-pacto-de-sangue.jpg",
-    "resumo": "Um estudo aprofundado sobre Aliança: O pacto de sangue, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "A Bíblia usa a linguagem de aliança em relações e momentos diversos: com Noé, Abraão, Israel no Sinai, a casa de Davi e na promessa de uma nova aliança. Sangue aparece em cerimônias específicas, mas não define todos esses pactos do mesmo modo.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "10 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Aliança: O pacto de sangue\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Gênesis 15:1–21; Êxodo 24:1–11; Lucas 22:14–20",
+    "introducao": "“Aliança” traduz o hebraico berit e, no Novo Testamento grego, diathēkē. O termo designa uma relação formal e compromisso, mas as alianças bíblicas não são idênticas nem seguem todas a mesma cerimônia. Algumas envolvem promessas e sinais; outras articulam obrigações, culto e vida coletiva. A imagem de sangue é central em certos textos, especialmente Êxodo 24 e as palavras de Jesus na ceia, mas não deve ser projetada sobre cada aliança como se todas fossem contratos iguais.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Aliança: O pacto de sangue\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Promessa e sinal: Noé e Abraão",
+        "conteudo": "Em Gênesis 9:8–17, Deus estabelece uma aliança com Noé, seus descendentes e os seres vivos, prometendo não destruir toda carne por um dilúvio; o arco-íris funciona como sinal. Em Gênesis 15, a promessa a Abrão é acompanhada por um rito com animais divididos, e o texto descreve a passagem de uma chama entre as partes (vv. 9–18). Em Gênesis 17, a aliança é reafirmada com promessa de descendência e circuncisão como sinal. A iniciativa e as formas variam; não se deve reduzir a aliança abraâmica a uma transação de sangue nem tratar a circuncisão como gesto sem seu contexto familiar e comunitário."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Aliança: O pacto de sangue\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. A aliança no Sinai e a casa de Davi",
+        "conteudo": "Êxodo 19–24 situa a aliança com Israel depois da libertação do Egito. Êxodo 24:3–8 relata a leitura das palavras, a resposta do povo, sacrifícios e a aspersão do sangue, que o texto chama de “sangue da aliança”. Aqui o rito expressa compromisso coletivo e ratificação; não é uma fórmula universal para toda relação bíblica com Deus. Em 2 Samuel 7:8–16, Deus promete a Davi uma casa e uma linhagem real; o capítulo não descreve uma cerimônia de sangue, mas uma promessa dinástica. Já Jeremias 31:31–34 anuncia uma nova aliança em linguagem de transformação e perdão."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Jesus e a nova aliança",
+        "conteudo": "Na ceia, Jesus interpreta o cálice como “a nova aliança no meu sangue” (Lc 22:20; 1Co 11:25). O gesto se relaciona à sua morte e à memória comunitária; Hebreus 8–10 desenvolve a relação entre a nova aliança, o sacerdócio de Cristo e o perdão. As tradições cristãs divergem sobre alguns aspectos da relação entre continuidade e novidade, Israel e igreja, e a forma sacramental de participar da ceia. Ainda assim, o texto torna explícita a associação entre a entrega de Jesus, aliança e perdão. Essa associação não autoriza falar de Deus como se precisasse de violência arbitrária para ser persuadido; deve ser lida dentro do conjunto bíblico sobre libertação, fidelidade e reconciliação."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Aliança: O pacto de sangue\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "As alianças bíblicas mostram que a fé envolve promessas, pertencimento, responsabilidades e memória, mas não permitem impor uma única forma de contrato a todas as passagens. Em comunidades cristãs, falar da nova aliança deve conduzir à fidelidade, à reconciliação e à prática do perdão, não à ideia de que qualquer líder pode exigir submissão irrestrita em nome de um “pacto”. Leia cada texto segundo seus participantes, sinais e propósito.",
+    "conclusao": "A Bíblia emprega aliança para relações distintas, desde a promessa a Noé até a casa de Davi e a nova aliança anunciada pelos profetas e interpretada por Jesus. Em Êxodo 24, o sangue sela uma aliança específica com Israel; na ceia, Jesus liga seu sangue à nova aliança. A diversidade dos textos impede reduzir todas as alianças a um mesmo rito ou mecanismo.",
     "relacionados": [
       "cont_graca_o_favor_i_33",
       "cont_redencao_o_resg_35",
       "cont_santidade_separ_36"
+    ],
+    "referenciasBiblicas": [
+      "Gênesis 9:8–17; 15:1–21; 17:1–14",
+      "Êxodo 19:1–8; 24:1–11",
+      "2 Samuel 7:8–16",
+      "Jeremias 31:31–34",
+      "Lucas 22:14–20",
+      "1 Coríntios 11:23–26",
+      "Hebreus 8:6–13; 9:11–22"
     ]
   },
   {
@@ -1225,33 +1391,42 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Redenção: O resgate pago",
     "slug": "redencao-o-resgate-pago",
     "imagem": "/images/conteudos/redencao-o-resgate-pago.svg",
-    "resumo": "Um estudo aprofundado sobre Redenção: O resgate pago, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Redenção é uma imagem bíblica de libertação e resgate aplicada a diferentes situações. A Bíblia apresenta Deus como libertador de Israel e relaciona a entrega de Cristo à libertação do pecado, sem definir todas as imagens como uma única transação comercial.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "8 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Redenção: O resgate pago\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Êxodo 6:6–8; Isaías 43:1–4; Marcos 10:45",
+    "introducao": "Redenção usa imagens de libertar alguém de uma condição de cativeiro, recuperar o que foi perdido ou agir como parente-resgatador. No Antigo Testamento, Deus redime Israel da escravidão e promete restaurá-lo do exílio; em textos do Novo Testamento, a linguagem é aplicada à obra de Cristo. O título “resgate pago” capta uma dimensão da metáfora, mas nenhum modelo econômico deve controlar todas as passagens. Importa perguntar quem é libertado, de quê, por quem e para qual vida.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Redenção: O resgate pago\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Resgate, parentesco e libertação no Antigo Testamento",
+        "conteudo": "O verbo hebraico ga’al pode descrever a ação de um parente que recupera direitos ou protege alguém vulnerável, como no livro de Rute (Rt 4:1–10); o substantivo go’el nomeia esse parente-resgatador. Outras palavras e contextos tratam de libertação e resgate, por isso não se deve atribuir um único significado técnico a toda ocorrência. Em Êxodo 6:6–8, Deus promete tirar Israel do trabalho forçado, libertá-lo e tomá-lo como povo. Isaías 43:1–4 fala a uma comunidade ameaçada no exílio e afirma que Deus a redime e chama pelo nome. Nessas passagens, a iniciativa divina conduz à liberdade e à restauração, não a um pagamento a um credor identificado."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Redenção: O resgate pago\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. A linguagem de resgate no ministério de Jesus",
+        "conteudo": "Em Marcos 10:35–45, Jesus contrasta o domínio dos governantes com o serviço e diz que o Filho do Homem veio servir e dar a vida “em resgate por muitos” (v. 45). O versículo associa sua morte à libertação, mas não especifica para quem um valor seria pago. 1 Pedro 1:18–19 contrapõe a prata e o ouro ao sangue de Cristo, usando a figura do preço para enfatizar a preciosidade da libertação da vida vazia. A imagem comunica custo e entrega; transformá-la numa teoria única sobre a quem Deus teria pago excede o que esses textos afirmam expressamente."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Redenção, perdão e esperança futura",
+        "conteudo": "Paulo usa apolytrōsis em passagens como Romanos 3:24–26 e Efésios 1:7 para relacionar redenção, graça e perdão em Cristo. Em Romanos, o argumento responde à condição comum de pecado e à manifestação da justiça de Deus; em Efésios, a expressão aparece numa bênção que celebra o propósito divino. Em Romanos 8:18–25, a redenção alcança também a esperança de libertação da criação, mostrando que não se limita a uma metáfora de dívida individual. As tradições cristãs desenvolveram diferentes modelos para explicar a obra de Cristo; esses modelos devem ser apresentados como interpretações teológicas das imagens bíblicas, não como definições explícitas de cada passagem."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Redenção: O resgate pago\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Se a redenção bíblica é libertação, ela não deve ser reduzida a uma ideia abstrata desligada da vida. Êxodo associa o resgate à saída da opressão e ao pertencimento a Deus; Marcos relaciona a entrega de Jesus ao serviço. Isso chama a igreja a resistir a formas de exploração e a cuidar de quem sofre, sem transformar uma aplicação contemporânea em substituto da afirmação central sobre a ação salvadora de Deus em Cristo.",
+    "conclusao": "Redenção reúne imagens de libertação, recuperação, resgate e esperança. Deus liberta Israel da escravidão; os Evangelhos e as cartas relacionam a morte de Cristo à libertação do pecado e à renovação futura. As metáforas comunicam a seriedade e o custo da salvação, mas não obrigam a imaginar uma única transação literal por trás de todos os textos.",
     "relacionados": [
       "cont_graca_o_favor_i_33",
       "cont_alianca_o_pacto_34",
       "cont_santidade_separ_36"
+    ],
+    "referenciasBiblicas": [
+      "Rute 4:1–10",
+      "Êxodo 6:6–8",
+      "Isaías 43:1–4",
+      "Marcos 10:35–45",
+      "Romanos 3:21–26; 8:18–25",
+      "Efésios 1:3–10",
+      "1 Pedro 1:17–21"
     ]
   },
   {
@@ -1260,33 +1435,42 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Santidade: Separados para Deus",
     "slug": "santidade-separados-para-deus",
     "imagem": "/images/conteudos/santidade-separados-para-deus.jpg",
-    "resumo": "Um estudo aprofundado sobre Santidade: Separados para Deus, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Santidade na Bíblia diz respeito ao caráter santo de Deus, à consagração de pessoas e objetos e a uma vida moldada pela aliança. Ser separado para Deus não significa afastar-se da responsabilidade ética ou do próximo.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "6 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Santidade: Separados para Deus\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Levítico 19:1–18; Isaías 6:1–8; 1 Pedro 1:13–16",
+    "introducao": "A palavra “santidade” pode evocar apenas comportamento privado, mas a Bíblia a emprega em contextos mais amplos. Deus é santo; lugares, objetos e pessoas podem ser consagrados ao serviço divino; Israel é chamado a viver de modo coerente com sua relação de aliança. No Novo Testamento, os cristãos são chamados santos e, ao mesmo tempo, exortados a praticar uma vida santa. Distinguir consagração, caráter e prática evita tanto reduzir santidade a regras externas quanto separá-la da justiça e do amor ao próximo.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Santidade: Separados para Deus\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. A santidade de Deus e a consagração",
+        "conteudo": "Em Isaías 6:1–8, a visão do Senhor entronizado e o clamor “Santo, santo, santo” revelam a majestade divina; a reação do profeta inclui consciência de sua impureza e purificação antes da missão. No Pentateuco, objetos e sacerdotes também são consagrados para o serviço do santuário (Êx 29:1, 44). A ideia de separar ou dedicar algo não significa que o objeto tenha caráter moral, mas que pertence a uma função sagrada. Quando a santidade é atribuída a Deus, ela aponta para sua singularidade e pureza; no uso ritual, indica pertencimento e uso ordenado."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Santidade: Separados para Deus\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. “Sede santos”: aliança e vida ética",
+        "conteudo": "Levítico 19 começa com o chamado “Sereis santos, porque eu, o Senhor, vosso Deus, sou santo” (v. 2). O capítulo associa o chamado ao respeito aos pais, à justiça no julgamento, ao cuidado com pobres e estrangeiros, à honestidade e ao amor ao próximo (vv. 9–18, 34). Santidade, portanto, não é isolamento social nem um conjunto de sinais exteriores: a consagração ao Deus da aliança orienta relações econômicas e comunitárias. As leis pertencem ao contexto de Israel antigo e não podem ser simplesmente trasladadas sem interpretação, mas sua lógica textual une culto, justiça e cuidado."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Santidade recebida e vivida em Cristo",
+        "conteudo": "Paulo chama comunidades cristãs de “santos” por sua relação com Cristo (1Co 1:2), mas também as exorta a abandonar práticas que contradizem essa identidade (1Ts 4:1–8). Em 1 Pedro 1:13–16, a convocação à santidade cita Levítico e se dirige a comunidades que vivem como peregrinas; o texto liga esperança, obediência e conduta. Hebreus 12:14 pede que os leitores busquem paz e santificação. As tradições cristãs variam na forma de explicar a relação entre santificação inicial, crescimento e perfeição final, mas esses textos mantêm juntas a iniciativa de Deus e a responsabilidade de uma vida transformada."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Santidade: Separados para Deus\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "A santidade cristã não se mede apenas por marcadores visíveis de religião. Levítico 19 liga o chamado à santidade a honestidade, justiça e cuidado de pessoas vulneráveis; o Novo Testamento relaciona identidade em Cristo com conduta concreta. Uma comunidade que se considera consagrada a Deus precisa avaliar como trata quem tem menos poder, como fala a verdade e como lida com conflitos, sem usar “separação” para justificar desprezo ou isolamento.",
+    "conclusao": "Na Escritura, santidade envolve o caráter singular de Deus, a consagração para seu serviço e uma vida que responde à aliança. O Novo Testamento chama os cristãos de santos e os convoca a uma prática coerente com essa identidade. Separação para Deus não elimina a vida comunitária; orienta-a pela justiça, pelo amor e pela fidelidade.",
     "relacionados": [
       "cont_graca_o_favor_i_33",
       "cont_alianca_o_pacto_34",
       "cont_redencao_o_resg_35"
+    ],
+    "referenciasBiblicas": [
+      "Êxodo 29:1, 44",
+      "Levítico 19:1–18, 33–34",
+      "Isaías 6:1–8",
+      "1 Coríntios 1:1–3",
+      "1 Tessalonicenses 4:1–8",
+      "1 Pedro 1:13–16",
+      "Hebreus 12:14"
     ]
   },
   {
@@ -1295,33 +1479,41 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Justificação: Declarados justos",
     "slug": "justificacao-declarados-justos",
     "imagem": "/images/conteudos/justificacao-declarados-justos.svg",
-    "resumo": "Um estudo aprofundado sobre Justificação: Declarados justos, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Paulo fala de justificação para explicar como Deus acolhe pecadores e constitui uma comunidade em Cristo. O argumento envolve graça e fé, mas “obras da lei”, boas obras e santificação não devem ser tratados como conceitos intercambiáveis.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "8 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Justificação: Declarados justos\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Romanos 3:21–31; 4:1–8; Gálatas 2:15–21",
+    "introducao": "“Justificação” traduz linguagem bíblica ligada a declarar ou reconhecer alguém como justo. Em Paulo, o tema aparece em discussões sobre pecado, graça, fé, a Lei e a inclusão de gentios na comunidade de Cristo. A frase “declarados justos” exprime uma leitura comum da metáfora forense, mas as cartas também ligam o veredito de Deus à participação em Cristo e à vida transformada. Tradições cristãs divergem sobre a relação precisa entre justificação, obras e renovação; uma leitura responsável começa pelo argumento de cada carta e não confunde justificação com santificação.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Justificação: Declarados justos\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. A justiça de Deus em Romanos",
+        "conteudo": "Romanos 1:16–17 apresenta o evangelho como poder de Deus para salvação, e 3:21–26 desenvolve a manifestação da justiça de Deus para todos os que creem. Paulo argumenta que judeus e gentios estão sob o pecado (3:9–20) e que ninguém pode reivindicar diante de Deus uma posição baseada em obras da Lei (3:28). Em 4:1–8, ele lê Gênesis 15:6 e Salmo 32 para mostrar que Abraão foi contado como justo pela fé e que o perdão é dádiva. O texto usa linguagem de tribunal e de crédito, mas seu alcance inclui a formação de um povo em que a distinção étnica não fornece superioridade diante de Deus."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Justificação: Declarados justos\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. Gálatas, fé e “obras da lei”",
+        "conteudo": "Em Gálatas 2:15–21, Paulo defende que uma pessoa é justificada pela fé em Jesus Cristo, não por “obras da lei”, no contexto do conflito sobre gentios e circuncisão (2:11–14; 3:1–14). Intérpretes discutem se a expressão aponta principalmente para observâncias que marcavam a identidade judaica ou, de modo mais amplo, para o desempenho da Lei como base de mérito; a carta precisa ser considerada em ambos os contextos. Paulo não conclui que o comportamento moral seja irrelevante: em 5:13–26, a liberdade é orientada pelo amor e pelo fruto do Espírito. A relação entre fé, obras e pertencimento é debatida, e não deve ser simplificada em caricatura do judaísmo."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Justificação, santificação e a vida cristã",
+        "conteudo": "Justificação e santificação são conceitos relacionados, mas não idênticos. Em 1 Coríntios 6:11, Paulo menciona lavagem, santificação e justificação numa sequência que distingue ações e efeitos sem separá-los da nova vida. Romanos 6 responde à conclusão errada de que a graça autoriza permanecer no pecado: os batizados são chamados a viver de outro modo. Tiago 2:14–26, por sua vez, discute uma profissão de fé sem obras de misericórdia e cita Abraão e Raabe; sua ênfase não é simplesmente repetir a formulação de Paulo, mas confrontar uma fé alegada que não age. As tradições católica, ortodoxa e protestantes explicam de formas diferentes como graça, fé, obras e transformação se relacionam, embora todas afirmem a centralidade da graça divina; apresentar a diferença com precisão evita atribuir a qualquer tradição a ideia de salvação comprada por mérito humano."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Justificação: Declarados justos\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "A justificação exclui orgulho religioso e desespero: ninguém pode tratar a pertença a Deus como troféu étnico, moral ou institucional, e a graça não é licença para explorar o próximo. A fé que Paulo anuncia recebe a ação de Deus; as exortações de suas cartas mostram que essa confiança produz uma vida orientada pelo amor. Em conversas entre tradições cristãs, diferencie o que o texto bíblico afirma da forma como cada tradição organiza a doutrina.",
+    "conclusao": "Em Romanos e Gálatas, Paulo usa justificação para anunciar a ação graciosa de Deus em Cristo e defender que a pertença ao povo de Deus não se apoia em obras da Lei. O sentido preciso de algumas expressões e a relação entre veredito e transformação são debatidos entre intérpretes cristãos. As cartas, porém, não autorizam separar a graça de uma vida de fé que serve ao próximo.",
     "relacionados": [
       "cont_graca_o_favor_i_33",
       "cont_alianca_o_pacto_34",
       "cont_redencao_o_resg_35"
+    ],
+    "referenciasBiblicas": [
+      "Gênesis 15:1–6",
+      "Salmo 32:1–2",
+      "Romanos 1:16–17; 3:9–31; 4:1–8; 6:1–14",
+      "Gálatas 2:11–21; 3:1–14; 5:13–26",
+      "1 Coríntios 6:9–11",
+      "Tiago 2:14–26"
     ]
   },
   {
@@ -1445,33 +1637,39 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Por que existem quatro Evangelhos?",
     "slug": "por-que-existem-quatro-evangelhos",
     "imagem": "/images/conteudos/por-que-existem-quatro-evangelhos.svg",
-    "resumo": "Um estudo aprofundado sobre Por que existem quatro Evangelhos?, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Mateus, Marcos, Lucas e João são quatro narrativas canônicas sobre Jesus. Os três primeiros compartilham muito material e são chamados sinóticos; João apresenta forma e ênfases próprias. Nenhum versículo bíblico explica por que o cânon contém exatamente quatro.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "11 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": true,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Por que existem quatro Evangelhos?\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Marcos 1:1; Lucas 1:1–4; João 20:30–31",
+    "introducao": "A pergunta “por que existem quatro Evangelhos?” comporta duas questões diferentes: por que há quatro narrativas no Novo Testamento e por que cada uma conta a história de Jesus de modo próprio. A Bíblia não oferece um versículo que explique a quantidade. A tradição cristã recebeu Mateus, Marcos, Lucas e João como os quatro Evangelhos canônicos, preservando testemunhos com sobreposições e diferenças. Para estudá-los, convém observar sua forma literária, os objetivos declarados por alguns autores e as hipóteses acadêmicas sobre suas relações, sem transformar uma hipótese de fontes em fato indiscutível.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Por que existem quatro Evangelhos?\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Quatro narrativas, não quatro versões idênticas",
+        "conteudo": "Mateus, Marcos e Lucas são chamados sinóticos porque podem ser lidos em paralelo: compartilham episódios, ditos e, às vezes, sequências e formulações semelhantes. Ainda assim, cada narrativa seleciona e organiza material de modo próprio. João também narra o ministério, morte e ressurreição de Jesus, mas tem estrutura, vocabulário e longos discursos característicos. Os títulos tradicionais ligam os livros a Mateus, Marcos, Lucas e João; os textos em si não apresentam todos os detalhes de autoria que leitores modernos costumam desejar, e as questões de autoria são debatidas. Por isso, é mais preciso dizer “segundo Mateus” e assim por diante ao descrever a tradição canônica, distinguindo atribuição antiga de certeza histórica."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Por que existem quatro Evangelhos?\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. Fontes, composição e perguntas em aberto",
+        "conteudo": "A proximidade entre os sinóticos levou estudiosos a propor relações literárias entre eles. A prioridade de Marcos e o uso de fontes comuns são explicações influentes, mas não há consenso sobre cada fonte hipotética, sua forma ou o modo como circulou. Lucas 1:1–4 reconhece a existência de relatos anteriores e declara o propósito de oferecer uma narrativa ordenada a Teófilo. Isso informa sobre o trabalho literário de Lucas, mas não resolve a origem de todos os materiais nem prova uma hipótese específica para Mateus e Marcos. Investigar composição é diferente de negar valor teológico ou histórico; significa perguntar como cada texto foi construído e transmitido."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Perspectivas teológicas e leitura conjunta",
+        "conteudo": "Marcos começa com o anúncio de Jesus Cristo e conduz o leitor por um relato concentrado de ministério, conflito e cruz. Mateus organiza muitos ensinos de Jesus e destaca sua relação com as Escrituras de Israel; Lucas dá atenção a testemunhas, ao Espírito, à oração e à inclusão de pessoas marginalizadas; João declara que selecionou sinais para que os leitores creiam que Jesus é o Cristo e tenham vida em seu nome (Jo 20:30–31). Essas descrições são sínteses de ênfases, não etiquetas que esgotam cada livro. Ler os quatro em conjunto permite comparar cenas e ouvir diferenças de perspectiva, sem harmonizar à força detalhes que os evangelistas apresentam de modos distintos."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Por que existem quatro Evangelhos?\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Leia cada Evangelho como uma obra completa antes de combinar passagens. Compare as narrativas perguntando o que se repete, o que muda e como cada evangelista conduz o leitor à sua conclusão sobre Jesus. Quando uma explicação histórica depender de uma hipótese de fontes ou de autoria, nomeie-a como hipótese. A diversidade dos relatos pode aprofundar a leitura, desde que não seja usada para apagar suas diferenças nem para inventar uma razão bíblica explícita para a existência de exatamente quatro livros.",
+    "conclusao": "A igreja recebeu quatro Evangelhos canônicos que testemunham sobre Jesus com formas e ênfases distintas. Mateus, Marcos e Lucas compartilham ampla matéria e são estudados como sinóticos; João tem perfil literário próprio. As relações entre os textos e alguns aspectos de autoria e composição permanecem discutidos. A leitura conjunta preserva a pluralidade dos testemunhos sem exigir uma explicação numérica que a Bíblia não apresenta.",
     "relacionados": [
       "cont_por_que_jesus_e_42",
       "cont_o_que_significa_43",
       "cont_por_que_o_antig_44"
+    ],
+    "referenciasBiblicas": [
+      "Marcos 1:1; 8:27–33; 15:33–39",
+      "Mateus 1:1–17; 5:1–12; 28:16–20",
+      "Lucas 1:1–4; 4:16–30; 24:13–35",
+      "João 1:1–18; 20:30–31"
     ]
   },
   {
@@ -1634,33 +1832,41 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Como interpretar genealogias bíblicas?",
     "slug": "como-interpretar-genealogias-biblicas",
     "imagem": "/images/conteudos/como-interpretar-genealogias-biblicas.jpg",
-    "resumo": "Um estudo aprofundado sobre Como interpretar genealogias bíblicas?, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Genealogias bíblicas registram parentesco e memória, mas também organizam identidade, sucessão e teologia. Seus formatos variam e não devem ser tratados automaticamente como árvores genealógicas modernas completas.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "6 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Como interpretar genealogias bíblicas?\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Gênesis 5:1–32; Mateus 1:1–17; Lucas 3:23–38",
+    "introducao": "Listas de nomes podem parecer interrupções na narrativa, mas na Bíblia elas ajudam a ligar histórias, estabelecer parentesco e apresentar a identidade de uma pessoa ou comunidade. Algumas organizam gerações em padrões literários; outras registram sucessão, herança ou pertencimento. Por isso, uma genealogia bíblica não deve ser avaliada apenas como se fosse um registro civil moderno. É preciso perguntar quem a produziu, a que narrativa pertence, que seleção faz e qual função desempenha no livro.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Como interpretar genealogias bíblicas?\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Genealogia como narrativa de origem e continuidade",
+        "conteudo": "Gênesis usa fórmulas de descendência para organizar grandes blocos narrativos: “estas são as gerações” conecta criação, famílias e povos (Gn 2:4; 5:1; 10:1). As listas podem mostrar continuidade entre gerações, relações entre grupos e a preservação de uma promessa. Em Rute 4:18–22, a genealogia final liga a história de Noemi, Rute e Boaz à linhagem de Davi; o encerramento muda a escala do relato e sua memória. Em 1 Crônicas 1–9, listas extensas situam Israel entre povos e articulam identidade depois de crises históricas. A função de cada lista depende do lugar em que aparece; não existe uma finalidade única para todas."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Como interpretar genealogias bíblicas?\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. Seleção, estrutura e possíveis lacunas",
+        "conteudo": "Genealogias bíblicas podem selecionar nomes e organizar períodos de forma esquemática. Em Mateus 1:1–17, a lista é dividida em três grupos de catorze gerações e inclui nomes que ajudam a estruturar a apresentação de Jesus como filho de Davi e filho de Abraão. Ao comparar a lista com as sequências de Reis e Crônicas, percebe-se que alguns nomes foram omitidos. O verbo “gerou” em genealogias antigas também pode expressar descendência sem necessariamente significar relação imediata pai-filho em cada ocorrência. Isso não torna a genealogia sem sentido; indica que sua forma literária e seu objetivo precisam ser considerados antes de calcular uma cronologia moderna."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. As genealogias de Jesus em Mateus e Lucas",
+        "conteudo": "Mateus parte de Abraão e chega a Jesus, destacando a história de Israel e a linhagem davídica; a lista também nomeia Tamar, Raabe, Rute, a mulher de Urias e Maria (Mt 1:1–17). Lucas coloca sua genealogia após o batismo e a conduz de Jesus até Adão, ampliando o enquadramento para toda a humanidade (Lc 3:23–38). As listas divergem em nomes, ordem e ponto de partida. Existem propostas para explicar a diferença — entre elas, linhagens legais e biológicas —, mas os Evangelhos não dizem que uma lista é de Maria e outra de José de maneira explícita. A interpretação deve distinguir o que cada evangelista afirma das harmonizações posteriores."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Como interpretar genealogias bíblicas?\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Ao ler uma genealogia, observe sua posição na narrativa, o ponto inicial e final, os nomes destacados, as repetições e as ausências. Compare paralelos com cuidado e marque como hipótese aquilo que o texto não esclarece, sobretudo ao explicar diferenças entre Mateus e Lucas. Esse método ajuda a perceber tanto a dimensão histórica quanto o modo como cada autor comunica identidade e continuidade.",
+    "conclusao": "As genealogias bíblicas preservam memórias de parentesco, pertencimento e promessa, mas suas listas podem ser seletivas e organizadas literariamente. Mateus e Lucas apresentam Jesus em relação a Israel e à humanidade por caminhos diferentes. A leitura atenta não exige que toda lista funcione como registro moderno completo; exige que seu propósito seja discernido em contexto.",
     "relacionados": [
       "cont_por_que_existem_41",
       "cont_por_que_jesus_e_42",
       "cont_o_que_significa_43"
+    ],
+    "referenciasBiblicas": [
+      "Gênesis 5:1–32; 10:1–32",
+      "Rute 4:13–22",
+      "1 Crônicas 1:1–9:44",
+      "Esdras 2:59–63",
+      "Mateus 1:1–17",
+      "Lucas 3:23–38"
     ]
   },
   {
@@ -1748,33 +1954,42 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Como era uma casa no mundo bíblico?",
     "slug": "como-era-uma-casa-no-mundo-biblico",
     "imagem": "/images/conteudos/como-era-uma-casa-no-mundo-biblico.svg",
-    "resumo": "Um estudo aprofundado sobre Como era uma casa no mundo bíblico?, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Casas bíblicas variavam conforme região, época e recursos. Pátios, telhados planos, espaços para animais e cômodos de uso familiar aparecem em textos e vestígios, mas nenhum modelo serve para todas as casas antigas.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "5 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Como era uma casa no mundo bíblico?\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Deuteronômio 22:8; Marcos 2:1–12; Lucas 10:38–42",
+    "introducao": "A expressão “casa no mundo bíblico” abrange séculos, regiões e níveis de renda diferentes. Uma moradia de aldeia na Galileia romana não precisa ter a mesma planta de uma residência urbana em Jerusalém ou de uma casa na Judeia da monarquia. Textos bíblicos mencionam telhados, pátios, portas, quartos superiores e espaços de trabalho; a arqueologia oferece exemplos materiais, mas não uma planta universal. Contextualizar a casa ajuda a visualizar cenas sem preencher lacunas do relato com detalhes imaginados.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Como era uma casa no mundo bíblico?\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Materiais, clima e formas de moradia",
+        "conteudo": "Em muitas aldeias levantinas, casas eram construídas com pedra local, madeira e barro, conforme os recursos disponíveis. Telhados planos, sustentados por vigas e cobertos com materiais compactados, podiam servir a tarefas domésticas; Deuteronômio 22:8 manda instalar parapeito no telhado para prevenir quedas. Escadas exteriores aparecem em algumas configurações, mas não devem ser presumidas em todo edifício. O chamado “pátio” ou “casa de quatro cômodos” é um tipo arqueológico conhecido nas terras altas da Idade do Ferro, não uma descrição de todas as casas de todos os períodos bíblicos."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Como era uma casa no mundo bíblico?\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. Casa, família e trabalho cotidiano",
+        "conteudo": "A palavra “casa” pode significar o edifício, a família extensa ou o grupo doméstico. Cozinhar, armazenar alimentos, produzir objetos e abrigar animais podiam ocorrer em espaços próximos ou compartilhados, especialmente em moradias rurais. Provérbios 31:10–31 descreve trabalho doméstico e econômico realizado por uma mulher, mas é um poema sapiencial idealizado, não um levantamento estatístico da vida feminina. Em Lucas 10:38–42, a casa de Marta e Maria é espaço de hospitalidade e ensino; o texto não fornece a planta do edifício. Em Marcos 2:1–12, a dificuldade de acesso e a abertura do teto integram a cena de cura, sem permitir reconstruir com segurança a cobertura específica daquela residência."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Casa como imagem e espaço social",
+        "conteudo": "Na Bíblia, “casa” também se torna imagem de linhagem, estabilidade e pertencimento. A “casa de Davi” designa sua dinastia (2Sm 7:11–16), e a casa construída sobre rocha na parábola de Jesus representa a resposta às suas palavras (Mt 7:24–27), não um manual de arquitetura. Em Atos 2:46, as refeições nas casas mostram a dimensão doméstica da vida comunitária cristã. Essas imagens não apagam desigualdades materiais; pelo contrário, a hospitalidade e o cuidado dentro de uma casa dependiam de recursos e relações de poder. O contexto de cada passagem define se “casa” é espaço físico, família ou metáfora."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Como era uma casa no mundo bíblico?\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Ao ensinar uma cena doméstica da Bíblia, evite tratar uma reconstituição ilustrativa como se fosse a descrição exata do texto. Pergunte que ações acontecem no espaço, quem tem acesso e que relações de hospitalidade, trabalho ou autoridade estão em jogo. Essa atenção torna a leitura mais concreta e impede anacronismos sobre família, privacidade e conforto modernos.",
+    "conclusao": "Casas bíblicas foram espaços diversos, moldados por materiais, clima, recursos e relações familiares. Telhados, pátios e cômodos aparecem em algumas passagens e achados, mas não autorizam um modelo único. Além de edifício, “casa” pode designar família ou dinastia; o contexto indica qual sentido está em uso.",
     "relacionados": [
       "cont_o_cotidiano_no__50",
       "cont_o_papel_dos_esc_51",
       "cont_os_fariseus_e_s_52"
+    ],
+    "referenciasBiblicas": [
+      "Deuteronômio 22:8",
+      "2 Samuel 7:11–16",
+      "Provérbios 31:10–31",
+      "Mateus 7:24–27",
+      "Marcos 2:1–12",
+      "Lucas 10:38–42",
+      "Atos 2:42–47"
     ]
   },
   {
@@ -1783,33 +1998,38 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "O cotidiano no tempo de Jesus",
     "slug": "o-cotidiano-no-tempo-de-jesus",
     "imagem": "/images/conteudos/o-cotidiano-no-tempo-de-jesus.jpg",
-    "resumo": "Um estudo aprofundado sobre O cotidiano no tempo de Jesus, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Os Evangelhos situam Jesus em uma sociedade judaica sob domínio romano, marcada por aldeias, agricultura, trabalho artesanal, festas, redes familiares e diferenças de status. Não havia uma única experiência cotidiana para todos.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "5 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"O cotidiano no tempo de Jesus\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Marcos 1:14–20; 6:1–6; Lucas 10:25–42",
+    "introducao": "“O tempo de Jesus” não corresponde a uma cultura uniforme. A Galileia e a Judeia faziam parte do mundo romano, mas suas populações preservavam língua, Escrituras, práticas de culto e instituições judaicas, ao mesmo tempo que lidavam com governos, impostos e influências helenísticas. A vida diária variava entre aldeias e cidades, ricos e pobres, trabalhadores rurais, artesãos, sacerdotes e viajantes. Os Evangelhos registram fragmentos desse mundo dentro de narrativas sobre Jesus; não são manuais etnográficos, e cada detalhe deve ser lido em sua função literária.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"O cotidiano no tempo de Jesus\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Trabalho, alimentação e relações domésticas",
+        "conteudo": "Os Evangelhos mencionam pescadores, agricultores, trabalhadores de vinhas, artesãos, cobradores de impostos e pessoas que servem em casas. Essas referências mostram economias e condições diferentes; não permitem dizer que todos viviam da mesma forma. A colheita organiza parábolas como Marcos 4:1–20; a pesca aparece em Marcos 1:16–20; refeições oferecem ocasiões de hospitalidade e conflito (Lc 7:36–50). O pão era alimento cotidiano, e a casa podia ser local de produção e acolhimento. Ao falar de “família” ou “trabalho”, é melhor seguir os exemplos concretos dos textos do que projetar a estrutura familiar e o mercado de trabalho modernos."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"O cotidiano no tempo de Jesus\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. Vida judaica e poder romano",
+        "conteudo": "A vida religiosa era estruturada pela Torá, pelo sábado, por festas e pelo templo em Jerusalém, enquanto sinagogas locais serviam a atividades comunitárias, leitura e ensino conforme o contexto. A Judeia estava sob autoridade romana, e a Galileia no período de Jesus foi governada por Herodes Antipas, um tetrarca cliente de Roma (Lc 3:1). Tributos e cobranças podiam envolver autoridades e intermediários; os Evangelhos retratam cobradores de impostos como personagens socialmente controversos, mas sem fornecer um sistema fiscal completo. Em Marcos 12:13–17, a questão da moeda e do tributo é uma disputa política e religiosa, não uma descrição geral de toda a tributação provincial."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Estradas, festas e encontros",
+        "conteudo": "Pessoas se deslocavam entre aldeias, cidades e Jerusalém por trabalho, comércio, peregrinação e obrigações familiares. Lucas 2:41–52 menciona uma viagem familiar para a Páscoa; Atos 2:5–11 apresenta judeus de muitas regiões em Jerusalém na festa de Pentecostes. Essas viagens não significam que todos tinham recursos ou condições para peregrinar. A parábola do bom samaritano situa perigo numa estrada entre Jerusalém e Jericó (Lc 10:30–37), enquanto os itinerários de Jesus em Marcos e Lucas mostram encontros com grupos diversos. O cotidiano nos Evangelhos é atravessado por culto, deslocamento, autoridade e necessidade, e não somente por cenas domésticas."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"O cotidiano no tempo de Jesus\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Contextualizar a vida no século I ajuda a reconhecer como Jesus ensinou em meio a relações reais de trabalho, poder, culto e hospitalidade. Ao aplicar uma passagem, não trate uma personagem como representante automática de todo um grupo nem suponha que as pressões antigas sejam idênticas às atuais. A comparação responsável pergunta quais aspectos são específicos do período e qual princípio o texto efetivamente desenvolve.",
+    "conclusao": "O cotidiano nos Evangelhos foi formado por trabalho variado, vida doméstica, práticas judaicas e governo romano. As experiências diferiam conforme lugar e condição social. Ler esse contexto amplia a compreensão das parábolas e dos encontros de Jesus, desde que não se transforme um relato particular em retrato completo de toda a sociedade.",
     "relacionados": [
       "cont_como_era_uma_ca_49",
       "cont_o_papel_dos_esc_51",
       "cont_os_fariseus_e_s_52"
+    ],
+    "referenciasBiblicas": [
+      "Marcos 1:14–20; 4:1–20; 6:1–6; 12:13–17",
+      "Lucas 2:41–52; 3:1; 7:36–50; 10:25–42",
+      "Atos 2:5–11"
     ]
   },
   {
@@ -1818,33 +2038,42 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "O papel dos escribas",
     "slug": "o-papel-dos-escribas",
     "imagem": "/images/conteudos/o-papel-dos-escribas.svg",
-    "resumo": "Um estudo aprofundado sobre O papel dos escribas, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Escribas eram pessoas associadas à escrita e, em certos contextos, ao conhecimento e à interpretação da Lei. O termo cobre funções diversas ao longo do tempo; os Evangelhos não descrevem um grupo uniforme.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "5 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"O papel dos escribas\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Esdras 7:6–10; Marcos 12:28–34; Lucas 5:17–26",
+    "introducao": "Em sociedades antigas, saber ler, escrever e preparar documentos era uma habilidade especializada, ligada a instituições, famílias e administração. A Bíblia usa termos traduzidos como “escriba” em contextos diferentes: um funcionário que registra assuntos oficiais, um mestre da Lei ou alguém que transmite documentos. No período do Segundo Templo, alguns escribas aparecem como intérpretes da Torá e participantes de debates religiosos. Não se deve imaginar todos como integrantes de uma profissão moderna padronizada, nem tomar os retratos polêmicos dos Evangelhos como descrição de cada escriba.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"O papel dos escribas\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Escrita e administração",
+        "conteudo": "Em Israel e nos impérios vizinhos, escribas podiam registrar decisões, correspondência, genealogias e assuntos administrativos. Jeremias 36 mostra Baruque escrevendo num rolo as palavras ditadas pelo profeta e lendo-as publicamente; a cena evidencia a relação entre escrita, preservação e circulação da mensagem. Em Esdras 7:6–10, Esdras é apresentado como escriba habilidoso na Lei de Moisés e como alguém que se dedica a estudá-la, praticá-la e ensiná-la. Esses exemplos não provam que toda pessoa chamada escriba realizava as mesmas tarefas; mostram a amplitude entre técnica escrita e conhecimento textual."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"O papel dos escribas\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. Ensino e interpretação da Lei",
+        "conteudo": "Nos Evangelhos, escribas frequentemente aparecem debatendo interpretação bíblica, autoridade e conduta. Em Marcos 12:28–34, um escriba pergunta a Jesus qual mandamento é o principal; a conversa termina em concordância parcial e não em condenação automática do interlocutor. Em Lucas 5:17–26, escribas e fariseus questionam a autoridade de Jesus para perdoar pecados, dentro de uma cena específica de cura e controvérsia. Esses textos revelam interlocutores e disputas particulares, não uma posição idêntica de todos os escribas em cada região. O estudo da Lei era parte de um judaísmo diverso, no qual diferentes grupos interpretavam tradição e Escritura."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. A crítica evangélica e seus limites",
+        "conteudo": "Mateus 23 contém fortes críticas a escribas e fariseus por práticas que, na avaliação de Jesus, contradizem o cuidado, a justiça e a humildade. O alvo é uma conduta e uma disputa concretas; transformar o capítulo numa condenação do judaísmo ou de todos os escribas é leitura anti-judaica e ignora os próprios diálogos positivos dos Evangelhos. Jesus, seus discípulos e primeiros seguidores eram judeus, e debates sobre a Lei aconteciam dentro da vida judaica do período. Atos 6:12 também menciona escribas associados a um conflito contra Estêvão, mas não estabelece que todos os escribas apoiavam essa ação."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"O papel dos escribas\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "O papel dos escribas lembra que interpretar textos exige competência, mas também responsabilidade diante das pessoas afetadas por uma interpretação. As críticas de Jesus podem levar comunidades cristãs a examinar o uso de autoridade religiosa e a coerência entre ensino e prática. Essa aplicação não deve ser usada para perpetuar estereótipos contra judeus; o contexto e a diversidade interna do judaísmo precisam permanecer visíveis.",
+    "conclusao": "“Escriba” não designa uma função idêntica em todas as épocas. Os textos mostram trabalho de escrita, administração e interpretação, além de debates específicos com Jesus. Os Evangelhos criticam determinadas condutas, mas também registram conversas respeitosas. Uma leitura histórica não confunde esses episódios com uma condenação geral do judaísmo.",
     "relacionados": [
       "cont_como_era_uma_ca_49",
       "cont_o_cotidiano_no__50",
       "cont_os_fariseus_e_s_52"
+    ],
+    "referenciasBiblicas": [
+      "2 Samuel 8:15–18",
+      "Jeremias 36:1–32",
+      "Esdras 7:6–10",
+      "Marcos 12:28–34",
+      "Lucas 5:17–26",
+      "Mateus 23:1–12",
+      "Atos 6:8–15"
     ]
   },
   {
@@ -1853,33 +2082,41 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "Os fariseus e seu contexto",
     "slug": "os-fariseus-e-seu-contexto",
     "imagem": "/images/conteudos/os-fariseus-e-seu-contexto.jpg",
-    "resumo": "Um estudo aprofundado sobre Os fariseus e seu contexto, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Os fariseus foram um movimento judaico do período do Segundo Templo ligado à interpretação e observância da Torá. As fontes são limitadas e disputadas; os Evangelhos registram conflitos com alguns fariseus, mas não autorizam generalizações sobre todos.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "8 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"Os fariseus e seu contexto\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Marcos 7:1–13; Atos 23:6–9; Filipenses 3:4–6",
+    "introducao": "Os fariseus aparecem com frequência nos Evangelhos, muitas vezes em controvérsia com Jesus, mas uma leitura histórica precisa evitar transformá-los em caricatura. Eram um dos grupos judaicos do período do Segundo Templo, ao lado de outros movimentos e correntes. As informações vêm principalmente de Josephus, dos Evangelhos, de Atos e de tradições rabínicas posteriores, fontes que têm contextos e interesses próprios. Não há base para reconstruir uma organização única, uniforme e idêntica em todas as cidades.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"Os fariseus e seu contexto\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Um movimento entre outros no judaísmo do Segundo Templo",
+        "conteudo": "Josephus distingue fariseus, saduceus e essênios como grupos com posições e práticas próprias, embora sua descrição seja escrita para leitores greco-romanos e não seja neutra. Os Evangelhos refletem debates entre Jesus e certos fariseus sobre sábado, pureza, tradição e interpretação da Lei. Em Marcos 7:1–13, a disputa envolve lavagem ritual e a tradição dos antepassados; Jesus critica a forma como uma tradição pode ser usada para evitar uma obrigação da Torá. A passagem não diz que todo fariseu agia assim, nem que a observância judaica em si era errada."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"Os fariseus e seu contexto\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. Lei, tradição e crenças",
+        "conteudo": "Atos 23:6–9 atribui aos fariseus crença na ressurreição e em anjos, em contraste com os saduceus na cena do conselho. Josephus também associa a eles crenças sobre destino, responsabilidade e vida após a morte, embora os termos de sua explicação precisem ser lidos no idioma e no público de sua obra. A tradição farisaica valorizava interpretação e aplicação da Torá em circunstâncias concretas; detalhes sobre sua origem e práticas variam segundo as fontes. Não se deve projetar de modo simples o judaísmo rabínico posterior sobre todos os fariseus do primeiro século, embora haja continuidades históricas discutidas."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Encontros com Jesus e a leitura cristã",
+        "conteudo": "Os Evangelhos apresentam diferentes encontros: alguns fariseus participam de confrontos, outros convidam Jesus para refeições (Lc 7:36; 14:1), e Nicodemos, chamado fariseu em João, conversa com ele (Jo 3:1–21). Em Mateus 23, a crítica de Jesus a escribas e fariseus denuncia hipocrisia e abuso de autoridade em contextos retóricos intensos. Paulo afirma em Filipenses 3:4–6 que viveu como fariseu e zeloso pela Lei antes de sua missão cristã. Esses testemunhos impedem identificar “fariseu” com uma única atitude moral. A crítica interna judaica de Jesus não pode ser convertida em desprezo cristão pelo povo judeu."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"Os fariseus e seu contexto\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Leia cada controvérsia perguntando qual prática está em debate e qual argumento Jesus apresenta. Evite usar “fariseu” como insulto genérico para qualquer pessoa religiosa, porque isso apaga a diversidade histórica e pode reforçar antijudaísmo. Os Evangelhos também desafiam leitores cristãos: zelo religioso não substitui justiça, misericórdia e fidelidade.",
+    "conclusao": "Os fariseus pertencem a um judaísmo plural, e as fontes disponíveis não descrevem todos da mesma forma. Os Evangelhos registram conflitos específicos e também conversas e refeições. Paulo se identifica como fariseu em sua trajetória. Compreender esse contexto permite levar a sério as críticas de Jesus sem transformá-las em julgamento coletivo contra o judaísmo.",
     "relacionados": [
       "cont_como_era_uma_ca_49",
       "cont_o_cotidiano_no__50",
       "cont_o_papel_dos_esc_51"
+    ],
+    "referenciasBiblicas": [
+      "Marcos 2:23–3:6; 7:1–13",
+      "Lucas 7:36–50; 14:1–6",
+      "Mateus 23:1–12",
+      "João 3:1–21",
+      "Atos 23:6–9",
+      "Filipenses 3:4–6"
     ]
   },
   {
@@ -1888,33 +2125,41 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "O sistema de peregrinações judaicas",
     "slug": "o-sistema-de-peregrinacoes-judaicas",
     "imagem": "/images/conteudos/o-sistema-de-peregrinacoes-judaicas.svg",
-    "resumo": "Um estudo aprofundado sobre O sistema de peregrinações judaicas, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "A Torá prescreve três festivais anuais de peregrinação ao lugar escolhido para o culto: Pães sem Fermento, Semanas e Tabernáculos. No período do Segundo Templo, as festas reuniam peregrinos, embora a participação variasse conforme distância e recursos.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "6 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"O sistema de peregrinações judaicas\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Êxodo 23:14–17; Deuteronômio 16:1–17; Lucas 2:41–52",
+    "introducao": "Na Bíblia, peregrinar a Jerusalém era uma prática ligada ao culto central e ao calendário agrícola e histórico de Israel. Êxodo 23, Deuteronômio 16 e outras passagens mencionam festas em que o povo comparece diante de Deus. O chamado não equivale a um sistema moderno de turismo religioso: envolve memória da libertação, oferta, reunião comunitária e dependência do santuário. No período do Segundo Templo, as festas também reuniam pessoas de regiões distantes, mas não é possível supor que todos os judeus pudessem viajar em cada ocasião.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"O sistema de peregrinações judaicas\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. As três festas de peregrinação na Torá",
+        "conteudo": "Deuteronômio 16:16–17 ordena que os homens compareçam três vezes ao ano no lugar escolhido: na Festa dos Pães sem Fermento, na Festa das Semanas e na Festa dos Tabernáculos. Êxodo 23:14–17 associa as celebrações à saída do Egito e às colheitas; Levítico 23 apresenta calendários e práticas de cada festa. A Páscoa e os Pães sem Fermento recordam o êxodo; Semanas se liga à colheita e às primícias; Tabernáculos reúne memória da vida em tendas e celebração da colheita. Os textos apresentam obrigações e ideais do culto, mas sua execução variou em períodos e condições históricas."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"O sistema de peregrinações judaicas\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. Jerusalém e as festas no período do Segundo Templo",
+        "conteudo": "Quando o templo de Jerusalém funcionava, as festas de peregrinação articulavam sacrifício, ensino, reunião e memória coletiva. Lucas 2:41–52 conta que a família de Jesus ia anualmente a Jerusalém para a Páscoa; Lucas 22 situa a última ceia no contexto pascal. Atos 2:1–11 descreve judeus de muitas regiões presentes em Jerusalém para a festa chamada Pentecostes, isto é, Semanas. Josephus relata grandes multidões, mas números antigos podem ser retóricos ou inflados e não devem ser repetidos sem crítica. Distância, custo, saúde e obrigações familiares afetavam a possibilidade de viajar; a norma textual não descreve automaticamente a experiência de cada pessoa."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Peregrinação, memória e limites históricos",
+        "conteudo": "Os Salmos de romagem (Sl 120–134) preservam linguagem de subida e louvor associada à viagem para Sião. A peregrinação também colocava em contato comunidades de diferentes regiões e línguas. O templo permaneceu central para o sacrifício, enquanto sinagogas e casas tinham outros papéis locais; não é correto dizer que as festas simplesmente substituíram instituições cotidianas. Depois da destruição do templo em 70 d.C., práticas judaicas se reorganizaram e as festas continuaram, mas sem o culto sacrificial no mesmo lugar. Essa mudança histórica ajuda a distinguir a prática bíblica antiga das formas posteriores de celebração judaica."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"O sistema de peregrinações judaicas\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "As festas bíblicas mostram a importância de memória, gratidão e reunião comunitária, mas sua aplicação cristã deve respeitar a diferença entre Israel antigo, o templo do Segundo Templo e as comunidades atuais. Não se deve pressionar pessoas a reproduzir peregrinações como se a lei bíblica se aplicasse sem mediação histórica. É possível aprender com a centralidade da memória e da partilha sem apagar a continuidade das práticas judaicas.",
+    "conclusao": "A Torá descreve três festas anuais de peregrinação associadas ao lugar escolhido para o culto. No período do Segundo Templo, Jerusalém recebia viajantes para celebrações que reuniam história, agricultura e culto. A participação era condicionada por possibilidades concretas, e a destruição do templo mudou a prática. A história exige distinguir mandamento, experiência e formas posteriores de celebração.",
     "relacionados": [
       "cont_como_era_uma_ca_49",
       "cont_o_cotidiano_no__50",
       "cont_o_papel_dos_esc_51"
+    ],
+    "referenciasBiblicas": [
+      "Êxodo 23:14–17; 34:18–24",
+      "Levítico 23:4–44",
+      "Deuteronômio 16:1–17",
+      "Salmos 120–134",
+      "Lucas 2:41–52; 22:7–20",
+      "Atos 2:1–11"
     ]
   },
   {
@@ -1923,33 +2168,39 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "O significado das sinagogas",
     "slug": "o-significado-das-sinagogas",
     "imagem": "/images/conteudos/o-significado-das-sinagogas.jpg",
-    "resumo": "Um estudo aprofundado sobre O significado das sinagogas, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "No período do Novo Testamento, sinagoga podia designar reunião e local comunitário judaico. Leitura e ensino das Escrituras aparecem nos textos; as origens e funções variaram, e a sinagoga não substituiu o templo enquanto ele existiu.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "5 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"O significado das sinagogas\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Marcos 1:21–28; Lucas 4:16–30; Atos 13:14–16",
+    "introducao": "A palavra “sinagoga” vem de um termo grego ligado a reunião, e nos textos do Novo Testamento pode nomear tanto a assembleia quanto o lugar em que ela se reúne. Sinagogas aparecem em aldeias da Galileia, cidades da Judeia e comunidades da diáspora. A história de sua origem é incerta: é simplista afirmar que surgiram de modo comprovado como substitutas do templo durante o exílio babilônico. No período do Segundo Templo, elas funcionavam ao lado do templo, com práticas e estruturas que podiam variar localmente.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"O significado das sinagogas\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Reunião local e leitura das Escrituras",
+        "conteudo": "Em Lucas 4:16–21, Jesus entra na sinagoga de Nazaré no sábado, lê uma passagem de Isaías e a interpreta diante da assembleia. Atos 13:14–16 mostra Paulo e seus companheiros numa sinagoga em Antioquia da Pisídia, onde líderes convidam visitantes a falar após a leitura da Lei e dos Profetas. Esses relatos atestam leitura e ensino como atividades importantes. Não fornecem, porém, um roteiro litúrgico completo para toda sinagoga. O edifício e a assembleia podiam servir também a funções comunitárias, e a organização variava segundo o lugar."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"O significado das sinagogas\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. Sinagogas no judaísmo do Segundo Templo",
+        "conteudo": "Inscrições e edifícios antigos ajudam a situar sinagogas antes da destruição do templo em 70 d.C., especialmente em comunidades da diáspora; o registro material para a Judeia é mais limitado e a interpretação de alguns espaços é discutida. A inscrição de Teódoto, em Jerusalém, menciona a construção de uma sinagoga para leitura da Lei, ensino dos mandamentos e hospedagem de estrangeiros. Isso indica funções religiosas e sociais, mas não permite generalizar a mesma planta ou prática para todos os locais. Enquanto o templo existia, continuava sendo o centro do sacrifício; sinagoga e templo não eram instituições concorrentes com funções idênticas."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Sinagoga nos Evangelhos e em Atos",
+        "conteudo": "Marcos relata Jesus ensinando em sinagogas da Galileia e registra admiração, cura e controvérsia (Mc 1:21–28; 3:1–6). Esses episódios fazem parte da missão de um mestre judeu dentro de comunidades judaicas; a disputa não deve ser convertida em condenação do judaísmo. Em Atos, Paulo costuma iniciar seu anúncio em sinagogas quando chega a uma cidade, dialogando com judeus e gentios simpatizantes (At 17:1–4). A presença desses espaços ajuda a explicar redes de encontro e transmissão, mas não significa que todos os ouvintes respondessem da mesma maneira."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"O significado das sinagogas\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Conhecer a sinagoga evita projetar sobre o primeiro século uma oposição simples entre “religião judaica” e “fé cristã”. Jesus e os primeiros anunciadores cristãos participavam de espaços judaicos de leitura, ensino e debate. Comunidades atuais podem aprender com a centralidade do estudo e do encontro, reconhecendo ao mesmo tempo que a sinagoga tem história e significado próprios no judaísmo.",
+    "conclusao": "No Novo Testamento, sinagoga pode designar reunião e espaço comunitário judaico, onde leitura e ensino das Escrituras aparecem com frequência. Sua história inicial não é totalmente conhecida e suas funções variavam. Durante a existência do templo, a sinagoga coexistia com ele; não era uma substituição simples do culto sacrificial.",
     "relacionados": [
       "cont_como_era_uma_ca_49",
       "cont_o_cotidiano_no__50",
       "cont_o_papel_dos_esc_51"
+    ],
+    "referenciasBiblicas": [
+      "Marcos 1:21–28; 3:1–6",
+      "Lucas 4:16–30",
+      "Atos 13:14–16; 17:1–4",
+      "Tiago 2:1–4"
     ]
   },
   {
@@ -1958,33 +2209,39 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "O contexto do templo de Herodes",
     "slug": "o-contexto-do-templo-de-herodes",
     "imagem": "/images/conteudos/o-contexto-do-templo-de-herodes.svg",
-    "resumo": "Um estudo aprofundado sobre O contexto do templo de Herodes, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Herodes, o Grande, ampliou e reformou o Segundo Templo em Jerusalém, um centro de culto, peregrinação e vida pública judaica. Os Evangelhos situam ali debates de Jesus e a expectativa de sua destruição.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "10 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"O contexto do templo de Herodes\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Marcos 11:15–19; 13:1–2; João 2:13–22",
+    "introducao": "O chamado templo de Herodes era o Segundo Templo, reconstruído após o exílio e profundamente ampliado durante o reinado de Herodes, o Grande, no fim do século I a.C. O nome destaca o projeto do rei, mas o santuário era o centro do culto judaico e não uma propriedade pessoal do governante. O complexo incluía áreas com diferentes níveis de acesso e recebia peregrinos, sacerdotes, ofertas e debates públicos. Os Evangelhos recorrem ao templo como espaço teológico e político; para compreendê-los, é preciso distinguir a obra arquitetônica, o culto e a interpretação narrativa de Jesus.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"O contexto do templo de Herodes\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Herodes e a ampliação do Segundo Templo",
+        "conteudo": "O templo reconstruído depois do exílio foi ampliado por Herodes em um grande projeto iniciado por volta de 20/19 a.C., conforme a cronologia discutida por historiadores. Josephus é uma fonte literária importante para suas dimensões e etapas, mas seus relatos devem ser lidos criticamente e comparados com os vestígios disponíveis, muitos deles fora do santuário propriamente dito. O trabalho transformou a plataforma e os pátios, enquanto a área mais sagrada tinha regras específicas de acesso. João 2:20 menciona quarenta e seis anos de construção; a frase pertence ao diálogo do Evangelho e não é um cronograma técnico completo da obra."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"O contexto do templo de Herodes\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. Culto, peregrinação e autoridade",
+        "conteudo": "O templo era lugar de sacrifício, festas, oração e atividade sacerdotal, e seu funcionamento mobilizava recursos e autoridade. As festas de peregrinação traziam visitantes a Jerusalém (Dt 16:16–17; At 2:5–11). Sacerdotes e outras elites tinham responsabilidades distintas, e a presença de Roma influenciava a política local sem controlar cada aspecto do culto da mesma forma em todos os momentos. Os Evangelhos mostram Jesus ensinando e debatendo no recinto do templo (Mc 11:27–33); a existência de disputas não autoriza concluir que todo o sistema sacerdotal ou todos os participantes fossem iguais."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Jesus, a crítica profética e a destruição",
+        "conteudo": "Em Marcos 11:15–19, Jesus interrompe a atividade de vendedores e cambistas e cita Isaías 56:7 e Jeremias 7:11. O gesto é uma ação profética que denuncia a transformação do espaço de oração em “covil de salteadores”; o texto não explica todos os detalhes administrativos das trocas. Em Marcos 13:1–2, Jesus anuncia a queda das construções, e João 2:19–22 interpreta a imagem do templo em relação ao corpo de Jesus. Historicamente, os romanos destruíram o templo em 70 d.C., durante a guerra judaico-romana; a destruição mudou profundamente a vida judaica, mas não encerrou a história do povo judeu nem de sua fé."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"O contexto do templo de Herodes\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "As narrativas do templo convidam a examinar como instituições religiosas lidam com autoridade, dinheiro, acesso e culto. A crítica profética de Jesus não deve ser usada para justificar hostilidade contra judeus ou contra qualquer comunidade religiosa; ela se dirige a práticas e poderes situados no relato. A história de 70 d.C. também exige falar da destruição sem tratar o judaísmo como religião ultrapassada.",
+    "conclusao": "O templo de Herodes era o Segundo Templo ampliado, centro de culto e vida pública judaica no período de Jesus. Herodes patrocinou a construção, mas o templo tinha significado comunitário e religioso mais amplo. Os Evangelhos apresentam ali ensino, conflito e crítica profética; sua destruição pelos romanos em 70 d.C. alterou o cenário, sem apagar a continuidade judaica.",
     "relacionados": [
       "cont_como_era_uma_ca_49",
       "cont_o_cotidiano_no__50",
       "cont_o_papel_dos_esc_51"
+    ],
+    "referenciasBiblicas": [
+      "Deuteronômio 16:16–17",
+      "Marcos 11:15–19, 27–33; 13:1–2",
+      "João 2:13–22",
+      "Atos 2:5–11"
     ]
   },
   {
@@ -1993,33 +2250,41 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "As rotas comerciais do Oriente Próximo",
     "slug": "as-rotas-comerciais-do-oriente-proximo",
     "imagem": "/images/conteudos/as-rotas-comerciais-do-oriente-proximo.jpg",
-    "resumo": "Um estudo aprofundado sobre As rotas comerciais do Oriente Próximo, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Textos bíblicos descrevem caravanas, portos, mercadorias e redes de troca no antigo Oriente Próximo. Rotas e centros mudaram ao longo dos séculos, por isso não se deve tratar mapas modernos como corredores fixos de toda a história bíblica.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "5 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"As rotas comerciais do Oriente Próximo\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Gênesis 37:25–28; 1 Reis 10:14–15; Ezequiel 27:12–25",
+    "introducao": "O comércio antigo conectava cidades, reinos e regiões por caminhos terrestres e marítimos. As Escrituras mencionam caravanas que atravessam o deserto, tributos, mercadorias e portos, mas não apresentam um mapa completo de todas as rotas. O termo “rota comercial” pode descrever redes que mudavam conforme poder político, segurança, clima e demanda. Ler essas referências com cuidado ajuda a imaginar a circulação de bens e pessoas sem atribuir a cada personagem uma viagem precisa que o texto não registra.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"As rotas comerciais do Oriente Próximo\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Caminhos, caravanas e geografia variável",
+        "conteudo": "As áreas entre Egito, Levante, Mesopotâmia e Arábia eram conectadas por caminhos terrestres e corredores marítimos. Gênesis 37:25–28 fala de uma caravana de ismaelitas que transportava especiarias, bálsamo e mirra rumo ao Egito; é uma cena narrativa, não uma cartografia de todas as caravanas. O relevo, os pontos de água e as fronteiras influenciavam trajetos, e diferentes períodos usaram caminhos e centros distintos. Expressões como “Via Maris” e “Estrada Real” aparecem em mapas e estudos modernos para organizar caminhos históricos; não devem ser entendidas como estradas pavimentadas, invariáveis e com sinalização equivalente às atuais."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"As rotas comerciais do Oriente Próximo\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. Mercadorias e redes de poder",
+        "conteudo": "Em 1 Reis 10:14–15, a riqueza de Salomão é descrita com tributos e comércio, enquanto Ezequiel 27 apresenta Tiro como centro de uma rede ampla de mercadores e produtos. Esses textos refletem gêneros e propósitos diferentes: o relato de Reis constrói uma imagem da riqueza real, e o poema de Ezequiel lamenta a queda de uma potência comercial. Incenso, metais, tecidos, animais e alimentos podiam circular entre regiões, mas as listas não garantem que todos os produtos seguiam uma única rota. O comércio estava ligado a tributos, diplomacia, trabalho e desigualdade; prosperidade de palácios e cidades não significa benefício igual para todos."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Comércio, viagens e histórias bíblicas",
+        "conteudo": "A circulação de mercadorias também movimentava pessoas. A família de Jacó depende de grãos vindos do Egito em Gênesis 42–47; Neemias 13:15–22 descreve comércio em Jerusalém durante o sábado; Atos 27 narra uma viagem marítima de Paulo sob condições perigosas. Cada passagem tem seu cenário histórico e finalidade narrativa. O transporte podia ocorrer por animais de carga, carroças, barcos fluviais ou navios, mas a Bíblia nem sempre especifica o meio. Rotas ajudam a compreender contato entre culturas e dependência econômica, sem reduzir as narrativas a um mapa ou pressupor que todo viajante fosse comerciante."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"As rotas comerciais do Oriente Próximo\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Contexto comercial ajuda a compreender como recursos, deslocamentos e poder atravessam narrativas bíblicas. Ao ler uma passagem sobre mercadorias, pergunte quem controla a troca, quem trabalha e quem assume os riscos. Evite apresentar como fato uma rota precisa quando a fonte só menciona uma direção ou produto; mapas históricos são modelos úteis, não substitutos do texto.",
+    "conclusao": "O Oriente Próximo antigo era conectado por redes comerciais terrestres e marítimas, mas seus caminhos mudavam no tempo. Gênesis, Reis, Ezequiel, Neemias e Atos mencionam trocas em gêneros e cenários distintos. A leitura cuidadosa mostra circulação, riqueza e desigualdade sem fabricar um sistema único de rotas para toda a Bíblia.",
     "relacionados": [
       "cont_como_era_uma_ca_49",
       "cont_o_cotidiano_no__50",
       "cont_o_papel_dos_esc_51"
+    ],
+    "referenciasBiblicas": [
+      "Gênesis 37:25–28; 42:1–5",
+      "1 Reis 10:14–15",
+      "Neemias 13:15–22",
+      "Ezequiel 27:12–25",
+      "Isaías 60:1–9",
+      "Atos 27:1–44"
     ]
   },
   {
@@ -2028,33 +2293,40 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "O período intertestamentário",
     "slug": "o-periodo-intertestamentario",
     "imagem": "/images/conteudos/o-periodo-intertestamentario.svg",
-    "resumo": "Um estudo aprofundado sobre O período intertestamentário, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "“Intertestamentário” é uma designação cristã para séculos entre os períodos cobertos pelos livros bíblicos e a era do Novo Testamento. Sob governos persas, helenísticos, hasmoneus e romanos, comunidades judaicas viveram mudanças políticas e religiosas diversas.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "5 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"O período intertestamentário\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Daniel 11:1–35; 1 Macabeus 1:1–64; Lucas 2:1–2",
+    "introducao": "A expressão “período intertestamentário” é usada por cristãos para falar de séculos entre os últimos contextos narrados nos livros do Antigo Testamento e o início do Novo Testamento. Ela pode dar a impressão errada de um intervalo vazio ou de silêncio absoluto. Na realidade, foi um período de produção literária, disputa política, mudança de impérios e desenvolvimento de correntes judaicas. Sua cronologia depende do que se considera o ponto final do Antigo Testamento, e diferentes tradições cristãs organizam seus cânones de maneira distinta.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"O período intertestamentário\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Da dominação persa à expansão helenística",
+        "conteudo": "Após a conquista da Babilônia por Ciro, comunidades judaítas viveram sob o Império Persa; livros como Esdras e Neemias situam retorno, reconstrução e reorganização de Judá nesse contexto, embora os processos tenham sido graduais. Alexandre da Macedônia conquistou a região no fim do século IV a.C.; depois de sua morte, os Ptolomeus do Egito e os Selêucidas da Síria disputaram o controle da Judeia. A língua e as instituições gregas se espalharam, mas isso não substituiu de uma vez o hebraico e o aramaico nem tornou todos os judeus culturalmente idênticos. A Septuaginta, tradução grega das Escrituras judaicas, cresceu em contexto de comunidades que usavam o grego."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"O período intertestamentário\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. Revolta macabeia e governo hasmoneu",
+        "conteudo": "No reinado de Antíoco IV, conflitos sobre governo e práticas religiosas culminaram em repressão e na revolta liderada pela família de Matatias e seus filhos. 1 Macabeus 1–4 narra a profanação do templo, a resistência e sua rededicação; 2 Macabeus oferece outra apresentação teológica dos acontecimentos. A festa de Hanukkah se relaciona à memória da rededicação do templo. Após vitórias militares e mudanças diplomáticas, os Hasmoneus governaram como dinastia sacerdotal e política. O período foi marcado por disputas internas e expansão territorial; não deve ser contado como simples independência nacional contínua e consensual."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Domínio romano e cenário do Novo Testamento",
+        "conteudo": "Pompeu tomou Jerusalém em 63 a.C., e a região passou por formas de governo romano e por governantes clientes. Herodes, o Grande, foi estabelecido como rei da Judeia com apoio romano e patrocinou grandes construções, inclusive a ampliação do templo. Após sua morte, os territórios foram divididos entre herdeiros; posteriormente, Judeia ficou sob administração direta romana em determinados períodos. Josephus e os livros de 1 e 2 Macabeus são fontes importantes para partes dessa história, mas têm perspectivas e cronologias próprias. Daniel 11 oferece uma interpretação profética de conflitos entre reinos, e Lucas 2:1–2 situa o nascimento de Jesus sob autoridade imperial; esses textos não são o mesmo tipo de fonte histórica."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"O período intertestamentário\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "O estudo desse período ajuda a ler o Novo Testamento como parte de uma história judaica viva, atravessada por impérios e disputas, e não como se Jesus surgisse num vazio cultural. Também ensina a separar fontes: livros bíblicos, obras deuterocanônicas e relatos de Josephus têm gêneros, perspectivas e status canônico diferentes entre tradições cristãs. Uma cronologia útil deve reconhecer essas diferenças e evitar a expressão “anos de silêncio” como descrição histórica literal.",
+    "conclusao": "Entre os períodos cobertos pelos Testamentos, o mundo judaico passou por governos persas, helenísticos, hasmoneus e romanos, com transformações culturais, políticas e religiosas. Livros de Macabeus e Josephus preservam relatos importantes, enquanto Daniel e os Evangelhos apresentam interpretações próprias da história. “Intertestamentário” é um recorte cristão convencional, não um período vazio nem uma cronologia igual para todas as tradições.",
     "relacionados": [
       "cont_a_ascensao_do_i_58",
       "cont_a_queda_de_jeru_59",
       "cont_a_dinastia_dos__60"
+    ],
+    "referenciasBiblicas": [
+      "Esdras 1:1–4; 4:1–24; Neemias 2:1–8",
+      "Daniel 11:1–35",
+      "1 Macabeus 1:1–4:59; 2 Macabeus 6:1–7:42",
+      "João 10:22–23",
+      "Lucas 2:1–2; 3:1–2"
     ]
   },
   {
@@ -2063,29 +2335,37 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "A ascensão do Império Romano",
     "slug": "a-ascensao-do-imperio-romano",
     "imagem": "/images/conteudos/a-ascensao-do-imperio-romano.jpg",
-    "resumo": "Um estudo aprofundado sobre A ascensão do Império Romano, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Da expansão republicana à consolidação do principado de Augusto, este estudo acompanha a formação do poder romano e explica o cenário político em que se desenrolam os relatos do Novo Testamento.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "11 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"A ascensão do Império Romano\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Lucas 2:1–2; Atos 25:10–12",
+    "referenciasBiblicas": [
+      "Daniel 2:31–45",
+      "Lucas 2:1–2",
+      "Lucas 3:1–2",
+      "João 19:12–16",
+      "Atos 25:10–12",
+      "Romanos 13:1–7"
+    ],
+    "introducao": "O domínio romano não surgiu de uma única conquista nem começou de repente com o nascimento de Jesus. Ao longo de séculos, Roma passou de cidade-estado a potência mediterrânea; depois de guerras civis, Otaviano concentrou autoridade e recebeu o título de Augusto em 27 a.C. O Novo Testamento foi escrito nesse mundo imperial, mas não é uma crônica da formação de Roma. Distinguir a história política das afirmações teológicas dos autores bíblicos ajuda a ler com precisão referências a imperadores, governadores, tributos e cidadania.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"A ascensão do Império Romano\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Da República à concentração do poder",
+        "conteudo": "A expansão romana ocorreu durante a República, por meio de alianças, campanhas militares e incorporação progressiva de territórios. A conquista de regiões helenísticas ampliou riqueza e influência, mas também acentuou conflitos sociais e disputas entre comandantes. As guerras civis do século I a.C. culminaram na vitória de Otaviano sobre Marco Antônio e Cleópatra. Em 27 a.C., o Senado concedeu a Otaviano o nome Augusto. Ele preservou instituições republicanas, mas reuniu poderes militares e políticos duradouros: por isso, historiadores descrevem esse arranjo como principado. A transição foi gradual, e chamar Roma de “império” pode indicar tanto o vasto território dominado quanto o regime imperial consolidado."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"A ascensão do Império Romano\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. Roma no cenário do Novo Testamento",
+        "conteudo": "Lucas situa o nascimento de Jesus no contexto de um decreto atribuído a César Augusto e nomeia autoridades para datar o começo da pregação de João (Lc 2:1–2; 3:1–2). Atos mostra Paulo apelando a César e comparecendo diante de autoridades romanas (At 25:10–12). Esses textos revelam instituições e hierarquias que moldavam a vida provincial; não fornecem, por si, uma história completa do governo romano. A chamada Pax Romana significou relativa estabilidade em partes do império, sustentada também por exército, tributação e coerção. A execução de Jesus sob autoridade romana lembra que a mensagem cristã nasceu em meio a poderes concretos, não num cenário abstrato."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Poder político, fidelidade e limites",
+        "conteudo": "O Novo Testamento reconhece a existência de autoridades civis e orienta os cristãos a agir com responsabilidade (Rm 13:1–7), mas não identifica o Estado com o Reino de Deus. Em João 19, Pilatos exerce poder judicial, enquanto Jesus afirma que sua realeza não tem origem nos sistemas deste mundo (Jo 18:36–37; 19:10–16). Daniel 2 apresenta impérios humanos dentro de uma visão teológica da história, subordinados ao governo divino; sua imagem não deve ser convertida numa tabela simples de datas sem atenção ao gênero apocalíptico. A leitura cristã pode reconhecer a função da ordem pública e, ao mesmo tempo, recusar idolatria política e denunciar injustiça."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"A ascensão do Império Romano\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Conhecer o contexto romano impede que leiamos os Evangelhos como se seus personagens vivessem em sociedades modernas. Também nos ajuda a perguntar como a fé convive com instituições políticas sem lhes entregar lealdade absoluta. A submissão civil, quando discutida à luz de Romanos 13, precisa ser lida junto da obediência a Deus e do testemunho profético das Escrituras (At 5:29).",
+    "conclusao": "A ascensão de Roma explica parte do cenário em que Jesus e os primeiros cristãos viveram, mas a Bíblia não atribui ao império a palavra final sobre a história. O contraste entre a autoridade imperial e o Reino anunciado por Jesus convida o leitor a compreender a política sem transformar poder humano em objeto de fé.",
     "relacionados": [
       "cont_o_periodo_inter_57",
       "cont_a_queda_de_jeru_59",
@@ -2098,29 +2378,37 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "A queda de Jerusalém em 70 d.C.",
     "slug": "a-queda-de-jerusalem-em-70-d-c",
     "imagem": "/images/conteudos/a-queda-de-jerusalem-em-70-d-c.svg",
-    "resumo": "Um estudo aprofundado sobre A queda de Jerusalém em 70 d.C., analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "A destruição de Jerusalém e do Segundo Templo em 70 d.C. é examinada no contexto da revolta contra Roma, das fontes antigas e das consequências para a vida judaica e para a leitura cristã dos Evangelhos.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "4 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"A queda de Jerusalém em 70 d.C.\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Marcos 13:1–2; Lucas 21:20–24",
+    "referenciasBiblicas": [
+      "2 Reis 25:8–21",
+      "Salmos 137:1–6",
+      "Marcos 13:1–2",
+      "Lucas 19:41–44",
+      "Lucas 21:20–24",
+      "Atos 2:46"
+    ],
+    "introducao": "Jerusalém já havia sido destruída pelos babilônios séculos antes de 70 d.C.; a queda tratada aqui foi a destruição romana da cidade e do Segundo Templo. A revolta começou em 66 d.C., em meio a tensões locais e ao governo romano, e terminou com o cerco conduzido por Tito. O acontecimento alterou profundamente a vida religiosa e política judaica. Para estudá-lo com responsabilidade, é preciso distinguir o relato bíblico, as fontes históricas posteriores e as interpretações teológicas que cristãos fazem das palavras de Jesus.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"A queda de Jerusalém em 70 d.C.\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. A revolta e o cerco romano",
+        "conteudo": "Em 66 d.C., conflitos entre habitantes da Judeia e representantes de Roma se transformaram numa revolta ampla. O historiador judeu Flávio Josefo, que participou inicialmente do conflito e depois passou para o lado romano, é uma das fontes narrativas mais extensas; sua posição exige leitura crítica. Após campanhas na Galileia e na Judeia, Tito cercou Jerusalém. Em 70, o Templo foi incendiado e a cidade sofreu devastação. Os detalhes e números transmitidos pelas fontes antigas variam, portanto não convém repetir estimativas como dados exatos. A perda do santuário central não significou o desaparecimento do judaísmo: comunidades judaicas continuaram a reorganizar sua vida e suas práticas."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"A queda de Jerusalém em 70 d.C.\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. O Templo nas palavras de Jesus",
+        "conteudo": "Marcos 13 começa com a admiração dos discípulos pela construção do Templo e a declaração de Jesus de que suas pedras seriam derrubadas (Mc 13:1–2). Em Lucas, a fala se articula a uma advertência sobre cerco, fuga e sofrimento em Jerusalém (Lc 21:20–24). Lucas 19:41–44 também apresenta Jesus lamentando a cidade. Os textos pertencem ao gênero apocalíptico e profético, que combina denúncia, imagens de crise e esperança; sua interpretação e datação são debatidas. O fato histórico de 70 d.C. é relevante para leitores, mas não autoriza reduzir cada imagem escatológica a um relato jornalístico daquele cerco nem encerrar todas as expectativas bíblicas nessa data."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Memória, culto e leitura cristã",
+        "conteudo": "A destruição do Templo transformou as possibilidades do culto sacrificial em Jerusalém e marcou a memória judaica. O Salmo 137, embora ligado a outra catástrofe, expressa a dor de uma comunidade exilada diante da perda da cidade; sua linguagem ajuda a perceber que ruínas são também feridas coletivas. Os cristãos não devem usar 70 d.C. para culpar os judeus como povo: a revolta e a repressão ocorreram sob circunstâncias políticas complexas, e o próprio Jesus, seus discípulos e a igreja nascente eram judeus. A reflexão teológica cristã sobre o Templo deve preservar esse vínculo histórico e evitar triunfalismo ou desprezo religioso."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"A queda de Jerusalém em 70 d.C.\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "A queda de Jerusalém chama a atenção para o custo humano da guerra e para a fragilidade de instituições que parecem permanentes. A leitura cristã pode acolher a advertência profética contra a violência e a falsa segurança, sem transformar a tragédia de um povo em instrumento de acusação. Memória, compaixão e honestidade histórica são respostas coerentes com o lamento de Jesus pela cidade.",
+    "conclusao": "Em 70 d.C., Roma destruiu Jerusalém e o Segundo Templo, mas não apagou a história nem a fé judaicas. Os Evangelhos relacionam a cidade à advertência e ao lamento de Jesus; ler esses textos junto do contexto histórico permite reconhecer a gravidade da guerra sem confundir interpretação teológica com explicação total do acontecimento.",
     "relacionados": [
       "cont_o_periodo_inter_57",
       "cont_a_ascensao_do_i_58",
@@ -2133,29 +2421,37 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "A dinastia dos macabeus",
     "slug": "a-dinastia-dos-macabeus",
     "imagem": "/images/conteudos/a-dinastia-dos-macabeus.jpg",
-    "resumo": "Um estudo aprofundado sobre A dinastia dos macabeus, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Da revolta contra as medidas de Antíoco IV à ascensão dos governantes hasmoneus, o artigo explica a luta por culto, autonomia e poder na Judeia antes do domínio romano.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "7 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"A dinastia dos macabeus\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "1 Macabeus 1:41–64; 4:36–59",
+    "referenciasBiblicas": [
+      "Daniel 11:21–35",
+      "1 Macabeus 1:41–64",
+      "1 Macabeus 2:1–28",
+      "1 Macabeus 4:36–59",
+      "2 Macabeus 6:1–11",
+      "João 10:22–23"
+    ],
+    "introducao": "Depois das conquistas de Alexandre, a Judeia passou por disputas entre reinos helenísticos. No século II a.C., o governo selêucida de Antíoco IV entrou em conflito com práticas e instituições judaicas. A resistência iniciada por Matatias e continuada por seus filhos, entre eles Judas conhecido como Macabeu, está registrada sobretudo em 1 e 2 Macabeus, livros incluídos em algumas tradições cristãs e não em outras. A história posterior da família, chamada hasmoneia, combina a defesa de autonomia religiosa com disputas dinásticas e expansão política.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"A dinastia dos macabeus\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Antíoco IV e a resistência judaica",
+        "conteudo": "1 Macabeus descreve medidas que atingiram a observância judaica e a profanação do santuário em Jerusalém (1Mc 1:41–64). A narrativa apresenta a revolta como reação à imposição de práticas e à perseguição religiosa; 2 Macabeus também enfatiza martírio e fidelidade à Lei (2Mc 6–7). Esses livros são fontes antigas importantes, mas possuem perspectiva teológica e linguagem própria, não devendo ser tratados como transcrição neutra. Daniel 11:21–35 é frequentemente relacionado por estudiosos ao período selêucida, embora a interpretação da passagem varie conforme a tradição. O contexto mostra que “helenização” não foi um processo uniforme: houve apropriações culturais e conflitos sobre poder, culto e identidade."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"A dinastia dos macabeus\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. Da purificação do Templo ao governo hasmoneu",
+        "conteudo": "Após vitórias militares, Judas e seus companheiros purificaram e rededicaram o altar de Jerusalém, acontecimento comemorado na festa de Hanukkah (1Mc 4:36–59; compare Jo 10:22–23). A celebração recorda a recuperação do culto, não simplesmente a fundação de uma dinastia. A família de Matatias consolidou gradualmente autoridade política; seus descendentes, os hasmoneus, governaram a Judeia e reuniram funções que antes se distinguiam, incluindo liderança política e sumo sacerdotal. A autonomia se ampliou em etapas, e as fontes divergem em detalhes sobre datas e títulos. Assim, é mais preciso falar de uma trajetória do que imaginar uma independência instantânea após a rededicação."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Herança religiosa e ambivalência do poder",
+        "conteudo": "A resistência macabeia preservou a possibilidade de vida judaica segundo a Lei em circunstâncias de coerção. Ao mesmo tempo, os governantes hasmoneus enfrentaram rivalidades internas, conflitos com grupos judaicos e expansão territorial por conquista. A narrativa bíblica não fornece um julgamento direto e completo sobre toda a dinastia; para reconstruir o período, comparam-se 1 e 2 Macabeus, Josefo e outras evidências, reconhecendo suas diferenças. João 10:22 situa Jesus durante a Dedicação, indicando que a memória do Templo restaurado continuava presente no século I. A história impede tanto idealizar todo poder exercido em nome da religião quanto desprezar a resistência de comunidades que buscavam preservar sua identidade."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"A dinastia dos macabeus\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "A história hasmoneia convida comunidades de fé a defender convicções sem confundir fidelidade religiosa com poder político irrestrito. Também ensina a respeitar as diferenças entre cânones cristãos: 1 e 2 Macabeus são Escritura em tradições católicas e ortodoxas, enquanto muitas tradições protestantes os leem como livros históricos ou apócrifos, não como parte do cânon.",
+    "conclusao": "A dinastia dos macabeus nasceu de uma resistência à coerção religiosa, mas sua história posterior revela as tensões entre liberdade, governo e ambição. A rededicação do Templo deixou uma memória duradoura; a avaliação da dinastia, porém, exige atenção às fontes e não cabe em um retrato simples de heróis sem conflitos.",
     "relacionados": [
       "cont_o_periodo_inter_57",
       "cont_a_ascensao_do_i_58",
@@ -2168,29 +2464,37 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "O cativeiro babilônico",
     "slug": "o-cativeiro-babilonico",
     "imagem": "/images/conteudos/o-cativeiro-babilonico.svg",
-    "resumo": "Um estudo aprofundado sobre O cativeiro babilônico, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "O exílio de Judá é apresentado como processo de derrotas, deportações e vida na Babilônia, seguido pela possibilidade de retorno sob domínio persa e por uma profunda releitura da aliança.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "7 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"O cativeiro babilônico\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "2 Reis 24:10–17; 25:1–21",
+    "referenciasBiblicas": [
+      "2 Reis 24:10–17",
+      "2 Reis 25:1–21",
+      "Salmos 137:1–6",
+      "Jeremias 29:1–14",
+      "Ezequiel 1:1–3",
+      "Esdras 1:1–4"
+    ],
+    "introducao": "“Cativeiro babilônico” é uma expressão útil, mas pode dar a impressão de um único deslocamento de toda a população de Judá. As fontes bíblicas descrevem crises sucessivas: uma deportação importante ocorreu em 597 a.C., e Jerusalém e o Templo foram destruídos em 586 a.C., com novas deportações. Parte da população permaneceu na terra, enquanto deportados viveram em diferentes lugares da Babilônia. Em 539 a.C., os persas conquistaram Babilônia; depois, políticas persas permitiram retornos e reconstruções. O exílio foi crise política e também problema teológico para uma comunidade que precisava compreender derrota, aliança e esperança.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"O cativeiro babilônico\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Queda de Judá e deportações",
+        "conteudo": "A expansão babilônica sucedeu a longa pressão dos impérios sobre a região. Em 597 a.C., Nabucodonosor tomou Jerusalém e deportou o rei Joaquim e setores da elite (2Rs 24:10–17). Após nova revolta, o cerco terminou em 586 a.C. com a destruição da cidade e do Templo, a prisão de Zedequias e outras deportações (2Rs 25:1–21). As datas são reconstruídas pela comparação entre textos bíblicos e cronologias antigas; a narrativa de Reis organiza esses fatos também como interpretação da infidelidade política e religiosa dos governantes. Não se deve concluir que todos os habitantes foram removidos: o próprio relato registra pessoas deixadas na terra."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"O cativeiro babilônico\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. Fé e identidade longe de Jerusalém",
+        "conteudo": "O Salmo 137 dá voz à dor de exilados que recordam Sião junto aos rios da Babilônia. Ezequiel, apresentado entre os deportados junto ao canal Quebar, recebe visões fora da terra, sinal de que a presença divina não estava confinada ao Templo destruído (Ez 1:1–3). Jeremias orienta os exilados a construir casas, formar famílias e buscar o bem da cidade onde vivem, sem abandonar a esperança de retorno (Jr 29:1–14). Esses textos não oferecem uma única reação emocional: lamento, disciplina, contestação e confiança coexistem. A experiência do exílio reformulou práticas comunitárias e a maneira de falar sobre Deus, terra, templo e aliança."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Retorno persa e esperança profética",
+        "conteudo": "Ciro, rei da Pérsia, conquistou Babilônia em 539 a.C. e sua política imperial incluiu a possibilidade de restaurar cultos locais. Esdras 1 apresenta um decreto que permite o retorno e a reconstrução do Templo; o processo foi gradual e nem todos os judeus voltaram. Profetas como Isaías 40–55 anunciam consolo e um novo êxodo em linguagem poética, enquanto Ageu e Zacarias tratam das dificuldades da reconstrução. A restauração não apagou as perdas nem restabeleceu imediatamente a antiga monarquia. Na leitura cristã, a esperança do retorno pode dialogar com a redenção em Cristo, mas essa aplicação não deve substituir o sentido histórico da promessa para a comunidade exilada."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"O cativeiro babilônico\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "A experiência dos exilados oferece linguagem para comunidades que atravessam perda e deslocamento: é possível lamentar sem abandonar a fé, procurar o bem comum onde se vive e conservar esperança sem negar a realidade. A aplicação precisa respeitar a diferença entre o exílio histórico de Judá e dificuldades pessoais atuais; não se deve chamar toda crise de “cativeiro” nem prometer um retorno material equivalente.",
+    "conclusao": "O exílio babilônico foi um processo histórico marcado por deportações, ruína e adaptação, não uma remoção total e uniforme. Nas Escrituras, a perda de Jerusalém gera lamento e exame da aliança, mas também novas formas de esperança. O retorno persa encerrou a supremacia babilônica, sem desfazer a memória da catástrofe.",
     "relacionados": [
       "cont_o_periodo_inter_57",
       "cont_a_ascensao_do_i_58",
@@ -2203,29 +2507,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "A divisão do reino de Israel",
     "slug": "a-divisao-do-reino-de-israel",
     "imagem": "/images/conteudos/a-divisao-do-reino-de-israel.jpg",
-    "resumo": "Um estudo aprofundado sobre A divisão do reino de Israel, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "A separação entre os reinos de Israel e Judá é examinada a partir da sucessão de Salomão, das tensões tribais e das trajetórias distintas do Norte e do Sul.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "10 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"A divisão do reino de Israel\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "1 Reis 12:1–24",
+    "referenciasBiblicas": [
+      "1 Reis 11:26–40",
+      "1 Reis 12:1–24",
+      "1 Reis 14:21–31",
+      "2 Reis 17:1–23",
+      "2 Crônicas 10:1–19"
+    ],
+    "introducao": "Após a morte de Salomão, as tribos não permaneceram sob um único rei. A narrativa de 1 Reis associa a ruptura à recusa de Roboão em aliviar o trabalho e os tributos, mas também preserva a memória de tensões políticas anteriores. O resultado foi a formação do reino do Norte, chamado Israel, e do reino do Sul, Judá, com Jerusalém como centro davídico. A Bíblia oferece uma leitura teológica da cisão, enquanto a história regional e a arqueologia ajudam a compreender a formação gradual dos estados. Datas exatas e alguns detalhes permanecem discutidos.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"A divisão do reino de Israel\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. A crise de sucessão e a ruptura",
+        "conteudo": "Em Siquém, as tribos pedem a Roboão que alivie o jugo imposto durante o reinado anterior. Ele rejeita o conselho dos anciãos e responde com dureza; as tribos do Norte se afastam e proclamam Jeroboão como rei (1Rs 12:1–20). A passagem apresenta a decisão de Roboão como causa imediata, mas 1 Reis 11 já relaciona a ruptura às políticas de Salomão e à palavra profética contra a casa real (1Rs 11:26–40). O relato, portanto, combina conflito fiscal, legitimidade dinástica e interpretação religiosa. Não se trata apenas de uma divisão administrativa: os dois reinos passam a competir por lealdade, território e centros de culto."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"A divisão do reino de Israel\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. Israel e Judá em trajetórias próprias",
+        "conteudo": "O reino do Norte reuniu a maior parte das tribos e estabeleceu centros políticos que mudaram ao longo do tempo, até Samaria se tornar sua capital. Judá manteve Jerusalém e a dinastia davídica por mais tempo. A divisão não significou isolamento contínuo: houve guerras, alianças, comércio e parentesco entre as cortes. 1 Reis e 2 Reis narram sucessões do Norte e do Sul em paralelo, avaliando reis segundo critérios de culto e fidelidade à aliança. A queda de Samaria diante da Assíria, geralmente situada no fim do século VIII a.C., encerrou o reino do Norte como entidade política independente (2Rs 17:1–23). Judá continuou existindo por mais tempo e caiu diante da Babilônia em outra conjuntura."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Unidade, culto e leitura teológica",
+        "conteudo": "A divisão afetou o culto porque Jeroboão instituiu santuários em Betel e Dã, temendo que peregrinações a Jerusalém enfraquecessem seu reino (1Rs 12:26–33). O narrador avalia essa decisão criticamente, mas também descreve uma disputa concreta por segurança e legitimidade. As narrativas proféticas confrontam reis do Norte e do Sul por idolatria, injustiça e confiança militar; não atribuem todo desastre a uma única causa política. Em 2 Crônicas 10, a cena é recontada com ênfase na ruptura da casa de Davi. Ler esses testemunhos juntos mostra que a unidade bíblica não apaga conflitos históricos, e que a avaliação teológica da liderança precisa considerar culto, justiça e cuidado com o povo."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"A divisão do reino de Israel\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "O episódio de Roboão alerta líderes para o dano causado quando autoridade ignora escuta e serviço. Essa aplicação decorre do conflito narrado, mas não transforma a divisão de Israel numa fórmula simples para explicar qualquer desacordo contemporâneo. A narrativa também chama comunidades a examinarem como interesses políticos e religiosos podem se misturar e produzir exclusão.",
+    "conclusao": "A cisão após Salomão foi resultado de tensões acumuladas, decisões de liderança e disputas por poder e culto. Israel e Judá compartilharam raízes, mas seguiram histórias diferentes até as conquistas assíria e babilônica. A própria Bíblia preserva mais de uma ênfase narrativa para que a ruptura seja lida como acontecimento político e como crise de fidelidade.",
     "relacionados": [
       "cont_o_periodo_inter_57",
       "cont_a_ascensao_do_i_58",
@@ -2238,29 +2549,37 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "O tempo dos juízes",
     "slug": "o-tempo-dos-juizes",
     "imagem": "/images/conteudos/o-tempo-dos-juizes.svg",
-    "resumo": "Um estudo aprofundado sobre O tempo dos juízes, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "O período dos juízes é estudado por meio das narrativas de libertadores tribais, seus ciclos literários e a representação bíblica de uma sociedade sem monarquia centralizada.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "7 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"O tempo dos juízes\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Juízes 2:11–23",
+    "referenciasBiblicas": [
+      "Juízes 2:11–23",
+      "Juízes 4:1–24",
+      "Juízes 6:1–24",
+      "Juízes 11:1–11, 29–40",
+      "Juízes 13:1–16:31",
+      "Juízes 17:6; 21:25"
+    ],
+    "introducao": "O livro de Juízes apresenta histórias situadas entre a geração de Josué e a ascensão da monarquia, embora não ofereça uma cronologia contínua que permita datar cada episódio com precisão. A palavra “juiz” pode induzir o leitor moderno a imaginar magistrados de tribunal. No livro, muitos desses líderes atuam sobretudo como libertadores ou chefes locais em tempos de ameaça. A obra reúne narrativas de diferentes regiões e épocas, organizadas por um padrão teológico recorrente, mas também exibe violência, conflitos internos e deterioração social.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"O tempo dos juízes\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. O ciclo narrativo e suas variações",
+        "conteudo": "Juízes 2:11–23 apresenta um esquema: Israel se afasta, sofre opressão, clama e recebe um libertador; depois da morte do líder, o ciclo retorna. Esse padrão é uma chave literária para a leitura, não necessariamente um registro uniforme de todos os acontecimentos. O livro menciona figuras como Otniel, Eúde, Débora, Gideão, Jefté e Sansão, cujas histórias têm extensão e caráter distintos. Débora atua como profetisa e juíza, e Baraque lidera a campanha narrada em Juízes 4–5. As tradições foram reunidas e editadas ao longo do tempo; estudiosos divergem sobre a história de sua composição e sobre como relacionar as narrativas à cronologia arqueológica."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"O tempo dos juízes\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. Lideranças locais e uma sociedade tribal",
+        "conteudo": "Os relatos refletem comunidades distribuídas por regiões e tribos, sem o tipo de administração central que caracterizaria uma monarquia. Juízes não descreve um “governo dos juízes” nacional, com sucessão regular. Em certas narrativas, uma pessoa mobiliza grupos diante de ameaça específica; em outras, a autoridade é limitada e contestada. Gideão hesita diante do chamado e depois sua história se torna ambivalente (Jz 6–8). Jefté é apresentado num conflito militar e numa promessa trágica (Jz 11). Esses episódios não devem ser usados para legitimar automaticamente toda decisão dos personagens: o texto frequentemente registra comportamentos sem aprová-los."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Violência, crise e crítica da monarquia",
+        "conteudo": "As seções finais do livro retratam disputas religiosas e violência contra mulheres e comunidades, culminando em guerra civil (Jz 17–21). O refrão “cada um fazia o que parecia certo aos seus olhos” interpreta literariamente a desordem e prepara a transição narrativa para os livros de Samuel. Ainda assim, não é correto concluir que toda monarquia seria apresentada como solução perfeita: os livros seguintes também criticam reis. A estrutura de Juízes conduz o leitor a perguntar o que acontece quando a comunidade perde referências de justiça e responsabilidade. O texto permite uma reflexão teológica sobre pecado coletivo, mas não apaga a complexidade das vítimas e da violência representada."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"O tempo dos juízes\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Juízes pede leitura atenta e ética: uma narrativa pode expor ações de líderes sem convertê-las em modelos. O livro incentiva comunidades a identificar ciclos de opressão e a responsabilidade de quem exerce autoridade, e também exige que leitores reconheçam a dor das pessoas atingidas pela violência, em vez de tratá-la como mero cenário para uma lição espiritual.",
+    "conclusao": "O período dos juízes, tal como narrado, não é uma sequência organizada de magistrados nacionais, mas um conjunto de histórias sobre libertação, liderança local e crise comunitária. Sua forma literária repete padrões e, ao mesmo tempo, termina em cenas perturbadoras. Essa tensão é parte do argumento do livro e deve permanecer visível na interpretação.",
     "relacionados": [
       "cont_o_periodo_inter_57",
       "cont_a_ascensao_do_i_58",
@@ -2273,29 +2592,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "As revoltas judaicas",
     "slug": "as-revoltas-judaicas",
     "imagem": "/images/conteudos/as-revoltas-judaicas.jpg",
-    "resumo": "Um estudo aprofundado sobre As revoltas judaicas, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "O artigo diferencia as revoltas judaicas contra poderes helenísticos e romanos, situando cada conflito em seu contexto e evitando tratá-los como um único acontecimento.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "4 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"As revoltas judaicas\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Marcos 13:1–2; Lucas 21:20–24",
+    "referenciasBiblicas": [
+      "1 Macabeus 1:41–64; 2:1–28",
+      "Marcos 13:1–2",
+      "Lucas 19:41–44",
+      "Lucas 21:20–24",
+      "Atos 5:36–37"
+    ],
+    "introducao": "A expressão “revoltas judaicas” pode abranger conflitos separados por séculos, contra poderes distintos e com objetivos variados. A resistência macabeia do século II a.C. ocorreu sob os selêucidas; a grande revolta contra Roma começou em 66 d.C.; e a rebelião de Bar Kokhba ocorreu em 132–135 d.C. A Bíblia canônica cristã não narra integralmente esses três conflitos. Para compreender os episódios posteriores ao Novo Testamento, historiadores recorrem a fontes como Josefo, autores romanos, inscrições e moedas, cada qual com limites próprios.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"As revoltas judaicas\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Resistência sob os selêucidas",
+        "conteudo": "No século II a.C., medidas associadas a Antíoco IV provocaram oposição em setores judaicos. 1 Macabeus narra a revolta iniciada pela família de Matatias e liderada militarmente por Judas Macabeu, além da purificação do Templo em 164 a.C. (1Mc 1–4). O conflito permitiu o surgimento gradual de autonomia hasmoneia. É necessário distinguir esse episódio da luta contra Roma: o império, os governantes e o contexto religioso eram diferentes. Como 1 Macabeus integra os cânones católico e ortodoxo, mas não o protestante, leitores cristãos podem atribuir-lhe estatuto canônico distinto, sem deixar de reconhecer seu valor para o estudo histórico."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"As revoltas judaicas\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. A revolta de 66–70 d.C.",
+        "conteudo": "A revolta contra Roma teve início em 66 d.C. após tensões políticas e fiscais na Judeia e acabou em derrota militar. O cerco de Jerusalém culminou em 70 com a destruição do Segundo Templo. Josefo é testemunha e fonte central, mas escreveu sob patronato flaviano depois de se aliar aos romanos; sua narrativa deve ser examinada com atenção à posição do autor. Marcos 13 e Lucas 21 preservam palavras de Jesus sobre a destruição do Templo e o cerco da cidade (Mc 13:1–2; Lc 21:20–24), porém a relação entre esses textos e os acontecimentos é discutida. Eles são literatura profética e apocalíptica, não relatórios militares."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Bar Kokhba e as consequências romanas",
+        "conteudo": "Entre 132 e 135 d.C., uma nova revolta eclodiu na Judeia sob a liderança de Simão ben Kosiba, conhecido como Bar Kokhba em tradições posteriores. As razões exatas são debatidas; fatores políticos, medidas romanas e expectativas religiosas aparecem nas discussões históricas. O conflito foi esmagado, com graves consequências para a população e para a organização da província. As fontes são menos extensas do que as relativas à revolta de 66–70, e detalhes como a extensão territorial dos combates permanecem controversos. Não se deve projetar retrospectivamente sobre todos os judeus uma posição única: grupos e indivíduos tinham respostas diversas ao domínio imperial."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"As revoltas judaicas\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "O estudo dessas revoltas exige cuidado com a linguagem. Uma leitura cristã responsável evita transformar resistência judaica em estereótipo de violência ou usar a derrota como prova de inferioridade religiosa. Os textos sobre Jesus podem inspirar reflexão sobre sofrimento e poder, mas aplicações atuais precisam respeitar as diferenças entre os contextos e não glorificar a guerra.",
+    "conclusao": "As revoltas judaicas formam episódios distintos: a resistência aos selêucidas, a guerra contra Roma que levou à queda de Jerusalém e a rebelião de Bar Kokhba. Separar cronologias e fontes ajuda a compreender suas motivações e consequências sem reduzir uma história complexa a uma única narrativa.",
     "relacionados": [
       "cont_o_periodo_inter_57",
       "cont_a_ascensao_do_i_58",
@@ -2308,29 +2634,38 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "A planície de Megido",
     "slug": "a-planicie-de-megido",
     "imagem": "/images/conteudos/a-planicie-de-megido.svg",
-    "resumo": "Um estudo aprofundado sobre A planície de Megido, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "Megido é situada na borda ocidental do vale de Jezreel e examinada como cidade e entroncamento estratégico, além de lugar de memórias bíblicas distintas.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "9 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": true,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"A planície de Megido\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Juízes 5:19; 2 Reis 23:29–30",
+    "referenciasBiblicas": [
+      "Josué 12:7, 21",
+      "Juízes 5:19–21",
+      "1 Reis 9:15",
+      "2 Reis 9:27",
+      "2 Reis 23:29–30",
+      "Zacarias 12:11",
+      "Apocalipse 16:16"
+    ],
+    "introducao": "Megido é conhecida na Bíblia como cidade antiga e, no uso moderno, como sítio arqueológico Tel Megiddo. Ela se encontra junto à borda ocidental do vale de Jezreel, numa zona de passagem entre planícies costeiras e rotas interiores. A Bíblia menciona batalhas, obras de fortificação e a morte do rei Josias associadas à cidade. É importante distinguir a cidade antiga do vale mais amplo e não atribuir a cada referência o mesmo cenário geográfico ou significado teológico.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"A planície de Megido\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. A posição de Megido nas rotas regionais",
+        "conteudo": "A localização elevada do tell próximo a corredores naturais de circulação ajudava a explicar o valor estratégico de Megido. A região do Jezreel facilitava deslocamentos entre o litoral, a Galileia e o vale do Jordão, embora as rotas e fronteiras variassem conforme o período. Josué 12:21 inclui Megido numa lista de reis vencidos, enquanto 1 Reis 9:15 a relaciona a um programa de construções atribuído a Salomão. Escavações identificaram fases sucessivas de ocupação urbana, mas a datação e a interpretação de certas estruturas seguem debatidas. A arqueologia confirma a longa importância do sítio sem provar automaticamente cada detalhe da narrativa bíblica."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"A planície de Megido\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. Batalhas e memórias bíblicas",
+        "conteudo": "Juízes 5 situa a batalha cantada por Débora e Baraque junto às águas de Megido (Jz 5:19–21); o poema celebra a derrota dos reis de Canaã e atribui papel decisivo à intervenção divina. Em 2 Reis 23:29–30, Josias morre após enfrentar o faraó Neco em Megido; o texto não detalha todos os movimentos militares, e fontes paralelas oferecem nuances. Outras referências, como 2 Reis 9:27, usam Megido em episódios diferentes. Esses textos registram memórias de conflito em épocas distintas: não devem ser fundidos numa única batalha nem lidos como descrição contínua de uma planície específica."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Megido, Armagedom e linguagem profética",
+        "conteudo": "Zacarias 12:11 evoca um grande lamento em Hadade-Rimom, na planície de Megido, dentro de um oráculo sobre Jerusalém e as nações. Apocalipse 16:16 emprega a forma grega “Harmagedom” (Armagedom), geralmente relacionada ao nome Megido, mas o sentido preciso da composição e sua referência geográfica são discutidos. O Apocalipse usa imagens simbólicas para representar o confronto final entre poderes; por isso, não é seguro afirmar que o texto identifica uma batalha futura num ponto cartográfico moderno. A cidade histórica, o vale e o símbolo apocalíptico se relacionam, mas não são categorias intercambiáveis."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"A planície de Megido\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "Megido mostra como lugares reais podem carregar camadas de memória, política e teologia. Ao ler profecias, o estudante deve respeitar a geografia sem reduzir imagens simbólicas a previsões geopolíticas simplistas. A atenção ao contexto também ajuda a perceber que as Escrituras recordam vencedores, derrotas e lamentos, convidando a uma leitura que não glorifique a guerra.",
+    "conclusao": "Megido foi uma cidade estratégica na borda do vale de Jezreel e aparece em episódios bíblicos separados por séculos. Sua associação posterior com Armagedom ampliou sua força simbólica, mas não elimina as diferenças entre o sítio arqueológico, as memórias históricas e a linguagem apocalíptica.",
     "relacionados": [
       "cont_o_vale_de_josaf_66",
       "cont_as_montanhas_de_67",
@@ -2343,29 +2678,36 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "O Vale de Josafá",
     "slug": "o-vale-de-josafa",
     "imagem": "/images/conteudos/o-vale-de-josafa.jpg",
-    "resumo": "Um estudo aprofundado sobre O Vale de Josafá, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "O chamado Vale de Josafá aparece em Joel como cenário de julgamento das nações; sua localização permanece incerta, apesar da associação tradicional com o vale do Cedrom.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "7 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"O Vale de Josafá\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Joel 3:1–17",
+    "referenciasBiblicas": [
+      "Joel 3:1–17",
+      "2 Crônicas 20:1–30",
+      "Salmos 96:10–13",
+      "Isaías 2:2–4",
+      "Mateus 25:31–46"
+    ],
+    "introducao": "O “Vale de Josafá” é mencionado nominalmente em Joel 3, num oráculo sobre a reunião e o julgamento das nações. O nome pode ser entendido como “YHWH julga”, o que combina com o argumento do texto, mas não resolve onde ficava o vale. A tradição judaica e cristã passou a associá-lo ao vale do Cedrom, a leste de Jerusalém; essa identificação não é explicitada por Joel e sua história é posterior. Também é preciso distingui-lo do vale de Beraca em 2 Crônicas 20, ligado à vitória de Josafá.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"O Vale de Josafá\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. O vale no contexto do livro de Joel",
+        "conteudo": "Joel 3 (ou capítulo 4 em algumas formas de numeração) trata da restauração de Judá e da convocação das nações para julgamento. O texto recorda a dispersão do povo, a divisão da terra e a violência contra habitantes de Judá e Jerusalém (Jl 3:1–8). Em seguida, usa linguagem de guerra e colheita para retratar a decisão divina (Jl 3:9–17). A imagem do vale funciona como cenário literário de justiça: Deus responde às nações por seus atos. A data e o contexto histórico exatos do livro de Joel são discutidos; o capítulo deve ser lido primeiro como profecia, e não como mapa detalhado de uma batalha já identificada."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"O Vale de Josafá\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. Nome, localização e tradição",
+        "conteudo": "A expressão hebraica “vale de Jeosafá” pode ser traduzida como “vale onde YHWH julga” ou entendida como referência ao rei Josafá, dependendo da leitura do nome. O texto de Joel não oferece coordenadas, limites ou pontos de referência que permitam fixar a localização com segurança. A associação com o Cedrom, entre Jerusalém e o monte das Oliveiras, tornou-se tradicional em períodos posteriores. O vale de Beraca, em 2 Crônicas 20:26, é outro lugar nomeado na narrativa da vitória de Josafá e não deve ser confundido automaticamente com o cenário de Joel. A tradição topográfica merece registro, mas não deve ser apresentada como dado bíblico explícito."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. Justiça divina e esperança",
+        "conteudo": "O julgamento de Joel não é simples celebração de violência. O profeta denuncia a exploração e a dispersão de um povo e apresenta Deus como juiz das nações; ao final, descreve Sião como lugar de refúgio e presença divina (Jl 3:16–21). Salmos 96 também associa o governo de Deus à justiça e à retidão. Leituras cristãs podem relacionar esse horizonte ao juízo final anunciado por Jesus (Mt 25:31–46), mas devem reconhecer que cada passagem tem seu contexto e imagens próprias. O propósito teológico não é fornecer autorização para vingança humana, e sim afirmar que a injustiça não está fora do alcance da avaliação de Deus."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"O Vale de Josafá\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "O Vale de Josafá convida à esperança de que opressão e violência sejam julgadas, mas também alerta contra transformar linguagem profética em licença para hostilidade contra povos atuais. A aplicação cristã é buscar justiça, proteger vulneráveis e deixar o juízo último a Deus, sem alegar que uma geografia disputada sustenta previsões categóricas.",
+    "conclusao": "Em Joel, o Vale de Josafá é sobretudo o cenário profético do julgamento divino das nações. A identificação tradicional com o Cedrom é importante para a história da interpretação, mas a localização não pode ser afirmada como certa a partir do texto. Preservar essa distinção fortalece a leitura da mensagem de justiça e esperança.",
     "relacionados": [
       "cont_a_planicie_de_m_65",
       "cont_as_montanhas_de_67",
@@ -2378,29 +2720,37 @@ const CONTEUDOS_SOURCE: ConteudoItem[] = [
     "titulo": "As montanhas de Israel",
     "slug": "as-montanhas-de-israel",
     "imagem": "/images/conteudos/as-montanhas-de-israel.svg",
-    "resumo": "Um estudo aprofundado sobre As montanhas de Israel, analisando seu contexto bíblico, princípios teológicos e aplicação prática para a vida cristã de hoje.",
+    "resumo": "As terras altas de Israel são consideradas em sua diversidade geográfica e em seu uso bíblico, que pode designar regiões reais ou funcionar como imagem profética.",
     "data": "10 de Setembro, 2026",
     "tempoLeitura": "7 min de leitura",
     "autor": "Equipe BH Digital",
     "destaque": false,
-    "referencia": "Múltiplas Referências",
-    "introducao": "O tema \"As montanhas de Israel\" é de suma importância para compreendermos as Escrituras e a nossa jornada de fé. Muitas vezes lemos passagens relacionadas a este assunto sem nos aprofundarmos no que de fato estava acontecendo no texto original. Neste estudo, vamos mergulhar nos detalhes históricos, geográficos e espirituais, extraindo lições ricas e atemporais para a Igreja contemporânea. Ao final desta leitura, esperamos que seu entendimento bíblico seja expandido e sua fé, fortalecida.",
+    "referencia": "Ezequiel 36:1–15",
+    "referenciasBiblicas": [
+      "Josué 11:16–21",
+      "1 Reis 20:23–28",
+      "Salmos 125:1–2",
+      "Ezequiel 6:1–7",
+      "Ezequiel 36:1–15",
+      "Lucas 1:39–45"
+    ],
+    "introducao": "A expressão “montanhas de Israel” não descreve necessariamente uma única cadeia montanhosa com fronteiras modernas. As terras altas do antigo Israel incluem zonas distintas, como as montanhas da Galileia, Samaria e Judá, separadas por vales e sujeitas a diferentes condições de relevo e clima. Na Bíblia, “montes de Israel” pode indicar territórios concretos; em Ezequiel, a expressão também se torna uma forma de dirigir um oráculo à terra e à comunidade. A leitura geográfica é útil, desde que não transforme a variedade regional numa paisagem uniforme.",
     "desenvolvimento": [
       {
-        "titulo": "1. Contexto Histórico e Cultural",
-        "conteudo": "Para entender \"As montanhas de Israel\", precisamos nos transportar para o mundo antigo. O contexto em que as narrativas bíblicas se desenvolvem não é o nosso contexto moderno ocidental. Práticas comuns, valores sociais, e até a geografia da região moldavam a maneira como a mensagem era transmitida e recebida. Entender a fundo os costumes da época revela as entrelinhas e a profundidade do texto, evitando que apliquemos significados anacrônicos. A cultura judaica e o pano de fundo do antigo Oriente Próximo são a base sobre a qual essa verdade foi construída."
+        "titulo": "1. Relevo e regiões das terras altas",
+        "conteudo": "As elevações do interior do Levante formam uma espinha dorsal de norte a sul, interrompida por vales e mudanças de altitude. As áreas montanhosas da Galileia, Samaria e Judá diferem em extensão, acesso à água e conexão com planícies costeiras ou com o vale do Jordão. Essa configuração influenciou rotas, assentamentos e formas de cultivo, mas não determinou por si só o destino de cada povo. Salmos 125 compara a segurança de Jerusalém às montanhas que a cercam, imagem poética que pressupõe uma paisagem reconhecível. O texto bíblico menciona lugares e regiões, não oferece um mapa topográfico completo segundo categorias cartográficas atuais."
       },
       {
-        "titulo": "2. Explicação e Análise Bíblica",
-        "conteudo": "Ao analisarmos os textos que tratam desse assunto, vemos uma riqueza de detalhes. A revelação bíblica é progressiva, e o tema \"As montanhas de Israel\" ganha contornos definitivos à luz de toda a Escritura, desde os primeiros livros até o Novo Testamento. O vocabulário utilizado no original (hebraico, aramaico ou grego) carrega nuances que as traduções às vezes não conseguem captar integralmente. Esta exegese nos mostra que Deus tem um propósito deliberado na forma como registra Suas palavras e atos na história humana."
+        "titulo": "2. As montanhas na narrativa histórica",
+        "conteudo": "Josué 11:16–21 resume áreas conquistadas e menciona as montanhas de Israel, Judá e outras zonas; a passagem integra uma síntese literária das campanhas e não deve ser tomada como descrição exaustiva de fronteiras modernas. Em 1 Reis 20:23–28, inimigos de Israel interpretam a derrota anterior como vantagem dos israelitas nas montanhas e planejam lutar na planície. O episódio revela uma percepção militar do terreno dentro da narrativa, embora não permita generalizar sobre toda guerra antiga. Relevo, fortificações, água e vias de acesso eram fatores interligados. O estudo geográfico ajuda a visualizar o relato sem fazer da geografia a única explicação dos acontecimentos."
       },
       {
-        "titulo": "3. Principais Ensinamentos",
-        "conteudo": "Quais as verdades teológicas centrais aqui? Primeiramente, observamos a fidelidade e a soberania de Deus em meio às circunstâncias humanas. Em segundo lugar, o texto aponta para a necessidade de arrependimento, alinhamento e obediência. Em última análise, todo tema bíblico verdadeiro reverbera o plano da redenção cósmica que culmina em Cristo. A beleza deste ensinamento é que ele não é apenas uma informação acadêmica, mas uma verdade espiritual viva e ativa."
+        "titulo": "3. A linguagem profética de Ezequiel",
+        "conteudo": "Em Ezequiel 6, o profeta se dirige às montanhas, colinas, ravinas e vales para denunciar santuários idólatras; em Ezequiel 36, as montanhas de Israel são convocadas a ouvir uma promessa de restauração (Ez 6:1–7; 36:1–15). Essa personificação não significa que o relevo seja destinatário literal, mas amplia a denúncia e a esperança para a própria terra. O profeta fala a uma comunidade deslocada que vê sua herança devastada e submetida a outros povos. Interpretações cristãs podem relacionar restauração à esperança mais ampla das Escrituras, mas não devem apagar a referência histórica de Ezequiel à terra de Israel e ao povo exilado."
       }
     ],
-    "aplicacaoPratica": "A maior prova de que absorvemos este estudo sobre \"As montanhas de Israel\" é a mudança de atitude. Precisamos aplicar esses princípios em nossos lares, em nossas igrejas e no nosso local de trabalho. Seja na paciência diante das tribulações, na dedicação ao ensino ou na firmeza moral, o texto nos chama à ação. Você está disposto a viver essa realidade na sua rotina diária?",
-    "conclusao": "Concluímos, portanto, que a mensagem central por trás deste tema continua transformando vidas ainda hoje. Que o Espírito Santo ilumine seu entendimento e fixe essa Palavra em seu coração para sempre.",
+    "aplicacaoPratica": "A geografia bíblica ensina a ler com atenção o lugar e a imagem. Uma montanha pode ser cenário de deslocamento ou metáfora de estabilidade, dependendo do texto. Para a vida cristã, isso recomenda que aplicações espirituais surjam do sentido da passagem e não de simbolismos atribuídos automaticamente a qualquer elevação.",
+    "conclusao": "As montanhas de Israel constituem um conjunto variado de terras altas e, na linguagem bíblica, podem nomear regiões ou participar de imagens proféticas. A geografia esclarece rotas e cenários, enquanto a leitura literária explica por que profetas e poetas fazem a paisagem falar. Manter essas dimensões juntas evita transformar uma expressão ampla num local único ou num símbolo sem contexto.",
     "relacionados": [
       "cont_a_planicie_de_m_65",
       "cont_o_vale_de_josaf_66",
